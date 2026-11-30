@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from . import geo
 from .http import Client
 
 BASE = "https://clinicaltrials.gov/api/v2/studies"
@@ -13,6 +14,11 @@ def _parse(study: dict) -> dict:
     status = p.get("statusModule", {})
     design = p.get("designModule", {})
     nct = ident.get("nctId", "")
+    countries = []
+    for loc in (p.get("contactsLocationsModule") or {}).get("locations", []):
+        iso = geo.country_code(loc.get("country", ""))
+        if iso and iso not in countries:
+            countries.append(iso)
     return {
         "id": nct,
         "title": ident.get("officialTitle") or ident.get("briefTitle", ""),
@@ -28,6 +34,7 @@ def _parse(study: dict) -> dict:
         "sponsor": ((p.get("sponsorCollaboratorsModule") or {}).get("leadSponsor") or {}).get("name", ""),
         "summary": (p.get("descriptionModule") or {}).get("briefSummary", ""),
         "has_results": bool(study.get("hasResults")),
+        "countries": countries,   # countries with a study site
         "url": f"https://clinicaltrials.gov/study/{nct}",
     }
 

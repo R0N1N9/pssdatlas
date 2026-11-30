@@ -1,7 +1,7 @@
 import math
 import unittest
 
-from pssd_atlas import classify, community, config, faers, forumpage, pubmed, reddit, targets
+from pssd_atlas import classify, community, config, faers, forumpage, geo, pubmed, reddit, targets, trials
 
 CFG = config.load()
 
@@ -193,7 +193,9 @@ class PubmedParse(unittest.TestCase):
         <ISOAbbreviation>J Test</ISOAbbreviation></Journal>
         <ArticleTitle>Post-SSRI <i>sexual</i> dysfunction.</ArticleTitle>
         <Abstract><AbstractText Label="AIM">One.</AbstractText><AbstractText>Two.</AbstractText></Abstract>
-        <AuthorList><Author><LastName>Doe</LastName><Initials>J</Initials></Author></AuthorList>
+        <AuthorList><Author><LastName>Doe</LastName><Initials>J</Initials>
+        <AffiliationInfo><Affiliation>University of Milan, Milan, Italy; and Karolinska, Stockholm, Sweden.</Affiliation></AffiliationInfo></Author>
+        <Author><LastName>Roe</LastName><Initials>A</Initials><AffiliationInfo><Affiliation>Emory, Atlanta, Georgia, USA.</Affiliation></AffiliationInfo></Author></AuthorList>
         <PublicationTypeList><PublicationType>Case Reports</PublicationType></PublicationTypeList></Article>
         <MeshHeadingList><MeshHeading><DescriptorName>Humans</DescriptorName></MeshHeading></MeshHeadingList>
         </MedlineCitation><PubmedData><ArticleIdList><ArticleId IdType="doi">10.1/x</ArticleId></ArticleIdList>
@@ -202,7 +204,8 @@ class PubmedParse(unittest.TestCase):
         self.assertEqual(p["id"], "PMID:123")
         self.assertEqual(p["title"], "Post-SSRI sexual dysfunction.")
         self.assertEqual(p["abstract"], "AIM: One. Two.")
-        self.assertEqual((p["year"], p["doi"], p["authors"], p["mesh"]), (2019, "10.1/x", ["Doe J"], ["Humans"]))
+        self.assertEqual((p["year"], p["doi"], p["authors"], p["mesh"]), (2019, "10.1/x", ["Doe J", "Roe A"], ["Humans"]))
+        self.assertEqual(p["countries"], ["IT", "SE", "US"])
         self.assertEqual(p["date"], "2019-01")
 
     def test_dates(self):
@@ -213,6 +216,71 @@ class PubmedParse(unittest.TestCase):
         self.assertEqual(d("<D><Year>2021</Year></D>"), "2021")
         self.assertEqual(d("<D><MedlineDate>2004 Winter</MedlineDate></D>"), "2004")
         self.assertEqual(d("<D></D>"), "")
+
+
+class Countries(unittest.TestCase):
+    def test_affiliations(self):
+        cases = {
+            "Dept of Psychiatry, University of Milan, Milano, Italy. x@unimi.it": "IT",
+            "Seoul National University, Seoul, Republic of Korea": "KR",
+            "King's College London, London, UK.": "GB",
+            "School of Medicine, Sydney, New South Wales, Australia": "AU",
+            "University of New Mexico, Albuquerque, NM 87131": "US",
+            "Dartmouth, Lebanon, NH 03756, USA": "US",
+            "Medical College of Georgia, Augusta 30912.": "US",
+            "Tbilisi State Medical University, Tbilisi, Georgia": "GE",
+            "Port Moresby, Papua New Guinea": "PG",
+            "University of Toronto, Ontario.": "CA",
+            "Klinik fuer Psychosomatik. someone@uki.at": "AT",
+            "Beijing, P.R. China": "CN",
+            "Ankara, Türkiye": "TR",
+            "Department of Medicine": None,
+        }
+        for text, iso in cases.items():
+            self.assertEqual(geo.affiliation_country(text), iso, text)
+
+    def test_registry_names(self):
+        for name, iso in {"Korea, Republic of": "KR", "United States": "US", "Russian Federation": "RU",
+                          "Iran, Islamic Republic of": "IR", "GB": "GB", "Czechia": "CZ", "Turkey": "TR",
+                          "Congo, The Democratic Republic of the": "CD", "COUNTRY NOT SPECIFIED": None, "": None}.items():
+            self.assertEqual(geo.country_code(name), iso, name)
+
+    def test_trial_sites(self):
+        study = {"protocolSection": {"identificationModule": {"nctId": "NCT1"}, "contactsLocationsModule": {"locations": [
+            {"country": "Italy"}, {"country": "United States"}, {"country": "Italy"}, {"country": "Atlantis"}]}}}
+        self.assertEqual(trials._parse(study)["countries"], ["IT", "US"])
+
+    def test_world_outlines(self):
+        import json
+        from pathlib import Path
+        w = json.loads((Path(geo.__file__).with_name("world.json")).read_text(encoding="utf-8"))
+        isos = {c["iso"] for c in w["countries"]}
+        self.assertGreater(len(isos), 170)
+        self.assertTrue(isos <= set(geo.NAMES), sorted(isos - set(geo.NAMES)))
+
+
+class ReportsByCountry(unittest.TestCase):
+    def test_counts(self):
+        import json
+        calls = []
+
+        class Fake:
+            def get(self, url, params=None, ok_statuses=(), **kw):
+                calls.append(params)
+                sexual = "reactionmeddrapt" in params["search"]
+                if params.get("count") == "occurcountry.exact":
+                    return json.dumps({"error": {"code": "BAD_REQUEST", "message": "field not found"}})
+                if params.get("count") == "occurcountry":
+                    rows = [{"term": "US", "count": 40 if sexual else 4000}, {"term": "GB", "count": 5 if sexual else 300},
+                            {"term": "COUNTRY NOT SPECIFIED", "count": 9}]
+                    return json.dumps({"results": rows})
+                return json.dumps({"meta": {"results": {"total": 50 if sexual else 4500}}})
+
+        out = geo.reports_by_country(Fake(), {"ssri": ["sertraline", "paroxetine"]}, ["ANORGASMIA", "LIBIDO DECREASED"])
+        self.assertEqual(out["ssri"]["countries"], {"GB": {"reports": 5, "all_reports": 300},
+                                                    "US": {"reports": 40, "all_reports": 4000}})
+        self.assertEqual((out["ssri"]["reports"], out["ssri"]["all_reports"]), (50, 4500))
+        self.assertIn('generic_name:"paroxetine" OR', calls[0]["search"])
 
 
 if __name__ == "__main__":

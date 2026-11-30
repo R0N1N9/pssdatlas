@@ -155,7 +155,7 @@
   $('yearLegend').append(...SCOPES.map(([, l, col]) => h('span', null, h('i', { style: `background:var(${col})` }), l)));
 
   // ---- paper explorer --------------------------------------------------
-  const F = { q: $('q'), scope: $('fScope'), type: $('fType'), hyp: $('fHyp'), tx: $('fTx'), drug: $('fDrug'), sym: $('fSym') };
+  const F = { q: $('q'), scope: $('fScope'), type: $('fType'), hyp: $('fHyp'), tx: $('fTx'), drug: $('fDrug'), sym: $('fSym'), country: $('fCountry') };
   function fill(sel, first, opts) { sel.append(h('option', { value: '' }, first), ...opts.map(([v, l]) => h('option', { value: v }, l))); }
   fill(F.scope, 'All scopes', SCOPES.map(([k]) => [k, cap(k)]));
   fill(F.type, 'All study designs', D.studyTypes.map(t => [t.id, t.label]).concat([['__human', 'Any original human data']]));
@@ -163,6 +163,7 @@
   fill(F.tx, 'All treatments', D.interventions.map(x => [x.id, x.label]));
   fill(F.drug, 'All drugs mentioned', [...new Set(D.papers.flatMap(p => p.drugs))].sort().map(d => [d, cap(d)]));
   fill(F.sym, 'All symptoms', D.symptoms.map(x => [x.id, x.label]));
+  fill(F.country, 'All author countries', [...new Set(D.papers.flatMap(p => p.countries || []))].map(c => [c, (D.countryNames || {})[c] || c]).sort((a, b) => a[1].localeCompare(b[1])));
   let scopeOverride = null, shown = 40, current = [];
   function matches(p) {
     if (scopeOverride ? !scopeOverride.includes(p.scope) : (F.scope.value && p.scope !== F.scope.value)) return false;
@@ -171,6 +172,7 @@
     if (F.tx.value && !p.interventions.includes(F.tx.value)) return false;
     if (F.drug.value && !p.drugs.includes(F.drug.value)) return false;
     if (F.sym.value && !(p.symptoms || []).includes(F.sym.value)) return false;
+    if (F.country.value && !(p.countries || []).includes(F.country.value)) return false;
     const q = F.q.value.trim().toLowerCase();
     if (q) { const hay = (p.title + ' ' + p.abstract + ' ' + p.authors.join(' ')).toLowerCase(); if (!q.split(/\s+/).every(w => hay.includes(w))) return false; }
     return true;
@@ -196,7 +198,7 @@
   }
   function setFilters(v) {
     scopeOverride = v.scopes || null;
-    F.scope.value = v.scope || ''; F.type.value = v.type || ''; F.hyp.value = v.hyp || ''; F.tx.value = v.tx || ''; F.drug.value = v.drug || ''; F.sym.value = v.sym || ''; F.q.value = '';
+    F.scope.value = v.scope || ''; F.type.value = v.type || ''; F.hyp.value = v.hyp || ''; F.tx.value = v.tx || ''; F.drug.value = v.drug || ''; F.sym.value = v.sym || ''; F.country.value = v.country || ''; F.q.value = '';
     shown = 40; render(); $('explore').scrollIntoView({ behavior: 'smooth' });
   }
   for (const k in F) F[k].addEventListener('input', () => { if (k === 'scope') scopeOverride = null; shown = 40; render(); });
@@ -204,7 +206,7 @@
   $('more').addEventListener('click', () => { shown += 60; render(); });
   $('reset').addEventListener('click', () => { for (const k in F) F[k].value = ''; scopeOverride = null; shown = 40; render(); });
   $('csv').addEventListener('click', () => {
-    const cols = ['id', 'scope', 'date', 'year', 'study_type', 'title', 'journal', 'authors', 'doi', 'url', 'hypotheses', 'interventions', 'drugs'];
+    const cols = ['id', 'scope', 'date', 'year', 'study_type', 'title', 'journal', 'authors', 'countries', 'doi', 'url', 'hypotheses', 'interventions', 'drugs'];
     const esc = v => '"' + String(Array.isArray(v) ? v.join('; ') : v == null ? '' : v).replace(/"/g, '""') + '"';
     const csv = [cols.join(',')].concat(current.map(p => cols.map(c => esc(p[c])).join(','))).join('\n');
     const a = h('a', { href: URL.createObjectURL(new Blob([csv], { type: 'text/csv' })), download: 'pssd-atlas-papers.csv' });
@@ -343,6 +345,135 @@
     box.append(svg);
   }
   fx.addEventListener('input', drawForest);
+
+  // ---- world map -------------------------------------------------------
+  const W0 = D.world || { countries: [] }, CN = D.countryNames || {};
+  const cname = iso => CN[iso] || (W0.countries.find(c => c.iso === iso) || {}).name || iso;
+  const MIN_SHARE = 200;   // countries with fewer reports in total get no share
+  const LAYERS = [['faers', 'Adverse-event reports'], ['research', 'Research'], ['trials', 'Trials']];
+  let layer = LAYERS.some(([id]) => id === store.get('pssd-map')) ? store.get('pssd-map') : Object.keys(D.faersGeo || {}).length ? 'faers' : 'research', picked = null;
+  const pct = v => (v * 100 < 1 ? (v * 100).toFixed(2) : (v * 100).toFixed(1)) + '%';
+  function geoFaers() { const G = D.faersGeo || {}; return G[PART.id] || (PART.everything ? G.all : null) || null; }
+  function tally(recs) {
+    const out = {};
+    for (const r of recs) for (const c of (r.countries || [])) out[c] = (out[c] || 0) + 1;
+    return out;
+  }
+  function layerData() {
+    const research = papers().filter(p => p.scope !== 'adjacent'), TR = trials(), g = geoFaers();
+    return {
+      faers: g ? Object.fromEntries(Object.entries(g.countries).map(([k, v]) => [k, v])) : {},
+      research: tally(research), trials: tally(TR),
+      meta: { g, nResearch: research.length, placed: research.filter(p => (p.countries || []).length).length,
+        nTrials: TR.length, trialsPlaced: TR.filter(t => (t.countries || []).length).length,
+        hasTrialSites: D.trials.some(t => 'countries' in t), hasAffil: D.papers.some(p => 'countries' in p) },
+    };
+  }
+  // Up to four class boundaries on a 1-2-5 log ladder between the smallest and largest value.
+  function niceBreaks(vals) {
+    const v = vals.filter(x => x > 0);
+    if (v.length < 2) return [];
+    const lo = Math.min(...v), hi = Math.max(...v), ladder = [];
+    for (let e = Math.floor(Math.log10(lo)) - 1; e <= Math.ceil(Math.log10(hi)); e++)
+      for (const m of [1, 2, 5]) { const x = +(m * Math.pow(10, e)).toPrecision(1); if (x > lo && x <= hi) ladder.push(x); }
+    if (ladder.length <= 4) return ladder;
+    return [0, 1, 2, 3].map(i => ladder[Math.round(i * (ladder.length - 1) / 3)]).filter((x, i, a) => a.indexOf(x) === i);
+  }
+  const ALPHA = [0.22, 0.38, 0.54, 0.72, 0.92];
+  function binOf(x, breaks) { let i = 0; while (i < breaks.length && x >= breaks[i]) i++; return Math.round(i * (ALPHA.length - 1) / Math.max(1, breaks.length)); }
+  function drawMap() {
+    const box = $('worldMap'); box.replaceChildren();
+    for (const b of $('mapLayer').children) b.setAttribute('aria-pressed', b.dataset.id === layer);
+    const L = layerData(), M = L.meta, share = layer === 'faers' && $('mapMetric').value === 'share';
+    $('mapMetricBox').style.display = layer === 'faers' ? '' : 'none';
+    const val = {};
+    if (layer === 'faers') for (const [k, v] of Object.entries(L.faers)) { if (share) { if (v.all_reports >= MIN_SHARE) val[k] = v.reports / v.all_reports; } else if (v.reports) val[k] = v.reports; }
+    else for (const [k, v] of Object.entries(L[layer])) val[k] = v;
+    const breaks = niceBreaks(Object.values(val)), fmtV = share ? pct : fmt;
+    const fillFor = x => x == null ? 'var(--grid)' : x === 0 ? 'rgba(var(--seq),0.06)' : `rgba(var(--seq),${ALPHA[binOf(x, breaks)]})`;
+
+    const intro = {
+      faers: 'Reports of sexual dysfunction to the FDA adverse-event database for the drugs in this view, by the country where the event happened.',
+      research: 'Papers on persistent or related post-drug dysfunction (core and related scope) with at least one author working in each country. A paper with authors in three countries counts once in each.',
+      trials: 'Registered studies in this view with at least one site in each country.',
+    };
+    $('mapIntro').textContent = intro[layer] + ' Hover or select a country for all three counts.';
+    const empty = layer === 'faers' && !M.g ? 'No country data for adverse-event reports yet. It is fetched with the FDA data on the next full update.'
+      : layer === 'trials' && !M.hasTrialSites ? 'Trial sites are fetched on the next update.'
+      : layer === 'research' && !M.hasAffil ? 'Author affiliations are fetched on the next update.' : '';
+    const coverage = {
+      faers: M.g ? `${fmt(M.g.reports)} sexual-dysfunction reports for these drugs, ${fmt(M.g.reports - Object.values(M.g.countries).reduce((a, c) => a + c.reports, 0))} of them with no country recorded.` : '',
+      research: `${fmt(M.placed)} of ${fmt(M.nResearch)} papers have an author affiliation that could be placed in a country. Older PubMed records list only the first author's affiliation; preprints list none.`,
+      trials: `${fmt(M.trialsPlaced)} of ${fmt(M.nTrials)} studies list a site country.`,
+    };
+    const caveat = {
+      faers: 'This is a US database. US reports come from patients, clinicians and manufacturers; reports from elsewhere mostly reach it through manufacturers and are weighted towards serious cases. Counts therefore track the reporting system and how widely the drugs are used, not how common the condition is. The share view divides by all reports for the same drugs from the same country, which removes some of this bias; it is shown only for countries with at least ' + MIN_SHARE + ' reports in total. Reports do not say whether symptoms persisted.',
+      research: 'Shows where researchers work, not where patients are. Affiliations are matched to countries by name and a few will be wrong.',
+      trials: 'ClinicalTrials.gov only. EU, UK and other registries are not searched, so European studies are under-counted.',
+    };
+    $('mapNote').textContent = 'None of these layers shows where the condition is most common: no data source measures that. ' + caveat[layer];
+
+    if (!W0.countries.length) { box.textContent = 'Map outlines missing from this build.'; return; }
+    const svg = s('svg', { viewBox: `0 0 ${W0.width} ${W0.height}`, role: 'img', 'aria-label': `World map: ${LAYERS.find(l => l[0] === layer)[1].toLowerCase()} by country. The table beside it lists the same values.` });
+    const describe = iso => {
+      const f = L.faers[iso], r = L.research[iso] || 0, t = L.trials[iso] || 0, lines = [cname(iso)];
+      lines.push(f ? `${fmt(f.reports)} sexual-dysfunction report${f.reports === 1 ? '' : 's'}` + (f.all_reports >= MIN_SHARE ? ` (${pct(f.reports / f.all_reports)} of ${fmt(f.all_reports)} reports for these drugs)` : ` of ${fmt(f.all_reports)} reports`) : 'No adverse-event reports for these drugs');
+      lines.push(`${fmt(r)} paper${r === 1 ? '' : 's'} · ${fmt(t)} trial${t === 1 ? '' : 's'}`);
+      return lines;
+    };
+    const select = iso => { picked = picked === iso ? null : iso; tip.style.display = 'none'; showPick(); };
+    for (const c of W0.countries) {
+      const x = val[c.iso], on = x != null;
+      // Countries with reports for these drugs but none of sexual dysfunction (or too few for a share) get the palest tint.
+      const p = s('path', { d: c.d, fill: fillFor(on ? x : layer === 'faers' && L.faers[c.iso] ? 0 : null), class: on ? 'on' : '' });
+      if (on) { p.setAttribute('tabindex', '0'); p.setAttribute('aria-label', describe(c.iso).join('. ')); }
+      hover(p, () => describe(c.iso).join('\n'));
+      p.addEventListener('click', () => select(c.iso));
+      p.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); select(c.iso); } });
+      svg.append(p);
+    }
+    box.append(svg);
+    const info = h('p', { class: 'small', id: 'mapPick', role: 'status', 'aria-live': 'polite' });
+    box.append(info);
+    if (empty) box.append(h('p', { class: 'small' }, empty)); else box.append(h('p', { class: 'small' }, coverage[layer]));
+
+    // Legend: no data, then each class with its lower bound.
+    const ramp = h('div', { class: 'ramp' }, h('span', null, h('i', { style: 'background:var(--grid)' }), 'no data'));
+    if (layer === 'faers') ramp.append(h('span', null, h('i', { style: 'background:rgba(var(--seq),0.06)' }), share ? 'too few' : '0'));
+    const bounds = [Math.min(...Object.values(val).filter(x => x > 0)), ...breaks];
+    if (isFinite(bounds[0])) bounds.forEach((b, i) => ramp.append(h('span', null, h('i', { style: `background:rgba(var(--seq),${ALPHA[Math.round(i * (ALPHA.length - 1) / Math.max(1, breaks.length))]})` }), (i === bounds.length - 1 ? '≥ ' : '') + fmtV(b))));
+    $('mapLegend').replaceChildren(ramp);
+
+    // Table: the same values, all countries including ones too small to draw.
+    const rows = Object.entries(val).filter(([, x]) => x > 0).sort((a, b) => b[1] - a[1]);
+    const t = $('mapTable'); t.replaceChildren();
+    const head = layer === 'faers' ? (share ? ['Country', 'Share', 'Reports'] : ['Country', 'Reports', 'Share']) : ['Country', layer === 'research' ? 'Papers' : 'Studies'];
+    t.append(h('tr', null, head.map((c, i) => h('th', { class: i ? 'num' : '' }, c))));
+    const top = rows.slice(0, 15);
+    for (const [iso, x] of top) {
+      const f = L.faers[iso];
+      const cells = layer === 'faers' ? (share ? [pct(x), fmt(f.reports)] : [fmt(x), f.all_reports >= MIN_SHARE ? pct(f.reports / f.all_reports) : '–']) : [fmt(x)];
+      const nameCell = layer === 'research' ? h('a', { href: '#explore', onclick: e => { e.preventDefault(); setFilters({ country: iso, scopes: ['core', 'related'] }); } }, cname(iso)) : cname(iso);
+      const tr = h('tr', { 'data-iso': iso }, h('td', null, nameCell), cells.map(c => h('td', { class: 'num' }, c)));
+      t.append(tr);
+    }
+    if (rows.length > top.length) t.append(h('tr', null, h('td', { colspan: head.length, class: 'small' }, `and ${rows.length - top.length} more`)));
+    if (!rows.length) t.append(h('tr', null, h('td', { colspan: head.length }, 'No data in this view.')));
+    showPick();
+    function showPick() {
+      for (const r of t.querySelectorAll('tr[data-iso]')) r.classList.toggle('sel', r.dataset.iso === picked);
+      if (!picked) { info.textContent = ''; return; }
+      const [n, ...rest] = describe(picked);
+      info.replaceChildren(h('b', null, n + ': '), rest.join(' · ') + ' ');
+      if ((L.research[picked] || 0) > 0) info.append(h('a', { href: '#explore', onclick: e => { e.preventDefault(); setFilters({ country: picked, scopes: ['core', 'related'] }); } }, 'List its papers'));
+    }
+  }
+  $('mapLayer').append(...LAYERS.map(([id, l]) => {
+    const b = h('button', { 'aria-pressed': 'false' }, l); b.dataset.id = id;
+    b.addEventListener('click', () => { layer = id; store.set('pssd-map', id); drawMap(); });
+    return b;
+  }));
+  $('mapMetric').addEventListener('input', drawMap);
 
   // ---- background guide -----------------------------------------------
   function drawGuide() {
@@ -524,11 +655,11 @@
     for (const b of $('seg').children) b.setAttribute('aria-pressed', b.dataset.id === PART.id);
     $('partNote').textContent = PART.everything ? PART.description
       : `${PART.description} A record is included when its title, abstract or post names one of these drugs, so some records are only partly about them.`;
-    drawTiles(); drawGuide(); drawTimeline(); drawMatrix(); drawGaps(); drawSymptoms(); drawTreatments(); drawTrials(); drawForest(); drawTargets(); drawPatients(); render();
+    drawTiles(); drawGuide(); drawTimeline(); drawMatrix(); drawGaps(); drawSymptoms(); drawTreatments(); drawTrials(); drawForest(); drawMap(); drawTargets(); drawPatients(); render();
   }
   $('seg').append(...PARTS.map(p => {
     const b = h('button', { 'aria-pressed': 'false' }, p.label); b.dataset.id = p.id;
-    b.addEventListener('click', () => { PART = p; store.set('pssd-part', p.id); scopeOverride = null; shown = 40; ptShown = 25; ptTx = ''; blShown = 15; blSrc = ''; drawAll(); });
+    b.addEventListener('click', () => { PART = p; store.set('pssd-part', p.id); scopeOverride = null; shown = 40; ptShown = 25; ptTx = ''; blShown = 15; blSrc = ''; picked = null; drawAll(); });
     return b;
   }));
   drawAll();

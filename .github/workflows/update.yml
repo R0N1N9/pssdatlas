@@ -1,0 +1,45 @@
+# Refreshes the data and report once a week and commits them, so docs/index.html
+# (and the world map in it) stays current without anyone running the tool.
+# Publish docs/ with GitHub Pages to get a live URL.
+name: Weekly data update
+
+on:
+  schedule:
+    - cron: "17 4 * * 1"   # Mondays 04:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests
+        run: python -m unittest
+      - name: Fetch sources and rebuild the report
+        # Patient posts are skipped: their text lives only in the maintainer's local,
+        # git-ignored data_raw/, and re-deriving tags without it would drop them.
+        # A source that fails keeps its previous snapshot and is flagged in the report,
+        # so the run still commits whatever did refresh.
+        run: python -m pssd_atlas update --skip reddit blogs || echo "::warning::Some sources could not be refreshed"
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs/index.html
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Weekly data update $(date -u +%F)"
+            git push
+          fi

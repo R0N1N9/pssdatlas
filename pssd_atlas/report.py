@@ -6,7 +6,7 @@ import json
 import tomllib
 from pathlib import Path
 
-from . import classify
+from . import classify, geo
 from .config import Config
 
 TEMPLATE = Path(__file__).with_name("template.html")
@@ -26,6 +26,9 @@ def payload(cfg: Config, data: Path) -> dict:
         "targets": _read(data / "targets.json", {"targets": [], "binding": {}}),
         "drugClasses": {d["name"]: d.get("class", "") for d in cfg.faers_drugs},
         "community": _read(data / "community.json", []),
+        "faersGeo": _read(data / "faers_geo.json", {}),
+        "world": _read(TEMPLATE.with_name("world.json"), {"countries": []}),
+        "countryNames": geo.NAMES,
         "partitions": [{"id": p.id, "label": p.label, "description": p.description, "drugs": sorted(p.drugs),
                         "everything": p.everything} for p in cfg.partitions],
         "symptoms": [{"id": s.id, "label": s.label} for s in cfg.symptoms],

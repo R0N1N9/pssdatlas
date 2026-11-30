@@ -8,6 +8,9 @@
    "Guerreiro DD",
    "Moura AA"
   ],
+  "countries": [
+   "BR"
+  ],
   "date": "2026-11-17",
   "doi": "10.1093/biolre/ioag183",
   "drugs": [],
@@ -61,6 +64,10 @@
    "Leucht S",
    "Caraci F"
   ],
+  "countries": [
+   "IT",
+   "DE"
+  ],
   "date": "2026-10-14",
   "doi": "10.1007/s00406-026-02398-5",
   "drugs": [],
@@ -71,13 +78,24 @@
   "id": "PMID:42869998",
   "interventions": [],
   "journal": "Eur Arch Psychiatry Clin Neurosci",
-  "mesh": [],
+  "mesh": [
+   "Humans",
+   "Schizophrenia",
+   "Sexuality",
+   "Qualitative Research",
+   "Antipsychotic Agents",
+   "Psychological Well-Being",
+   "Interpersonal Relations",
+   "Sexual Behavior",
+   "Sexual Dysfunctions, Psychological"
+  ],
   "partitions": [
    "all",
    "ap_mirt"
   ],
   "pub_types": [
    "Journal Article",
+   "Systematic Review",
    "Review"
   ],
   "queries": [
@@ -107,6 +125,10 @@
    "Cardoner N",
    "Portella MJ",
    "de Diego-Adeliño J"
+  ],
+  "countries": [
+   "ES",
+   "IE"
   ],
   "date": "2026-10-07",
   "doi": "10.1016/j.sjpmh.2026.08.002",
@@ -146,6 +168,9 @@
   "abstract": "OBJECTIVES: Retrograde ejaculation is a rare but distressing adverse effect of antipsychotic treatment, primarily mediated by alpha-1 adrenergic receptor antagonism. While this complication has been widely reported with risperidone, reports associated with paliperidone palmitate are extremely limited. This report aims to present a case of paliperidone palmitate-induced retrograde ejaculation and to highlight its clinical implications. METHODS: This report describes a 49-year-old male who developed retrograde ejaculation during treatment with paliperidone palmitate. Clinical evaluation, including urological assessment, was conducted to exclude organic causes. The temporal relationship between medication exposure, dose adjustment, and symptom progression was carefully assessed. RESULTS: Retrograde ejaculation emerged under paliperidone palmitate monotherapy, persisted despite dose reduction, and resolved only after discontinuation and switch to aripiprazole. No organic etiology was identified. Partial improvement was observed during cross-titration, with complete resolution following discontinuation. CONCLUSIONS: Paliperidone palmitate can induce retrograde ejaculation despite its lower alpha-1 adrenergic affinity compared with risperidone. This adverse effect may be underrecognized in clinical practice and can contribute to treatment nonadherence. Proactive assessment and appropriate treatment modification are essential to improve clinical outcomes.",
   "authors": [
    "Yavuzlar Civan H"
+  ],
+  "countries": [
+   "TR"
   ],
   "date": "2026-09-07",
   "doi": "10.1097/WNF.0000000000000704",
@@ -194,6 +219,9 @@
    "Langmaierová K",
    "Albrecht J"
   ],
+  "countries": [
+   "CZ"
+  ],
   "date": "2026-09-02",
   "doi": "10.1080/0092623X.2026.2726480",
   "drugs": [],
@@ -238,6 +266,9 @@
    "Goodman P",
    "Unger JM",
    "Thompson IM"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2026-08-22",
   "doi": "10.1016/j.urology.2026.08.020",
@@ -288,6 +319,9 @@
    "Budd B",
    "Mackie C",
    "Fish S"
+  ],
+  "countries": [
+   "GB"
   ],
   "date": "2026-08-13",
   "doi": "10.1080/17482631.2026.2717470",
@@ -340,6 +374,9 @@
    "Gao J",
    "Fu CY",
    "Yang Z"
+  ],
+  "countries": [
+   "CN"
   ],
   "date": "2026-07-31",
   "doi": "10.3389/fnut.2026.1894055",
@@ -427,6 +464,9 @@
    "Branca C",
    "Bortolato M"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2026-07-23",
   "doi": "10.1016/j.yfrne.2026.101272",
   "drugs": [
@@ -475,6 +515,9 @@
    "Çevik A",
    "Canpolat S"
   ],
+  "countries": [
+   "TR"
+  ],
   "date": "2026-07-21",
   "doi": "10.1016/j.repbio.2026.101254",
   "drugs": [
@@ -521,6 +564,9 @@
    "Ma J",
    "Zeng Y",
    "Sun J"
+  ],
+  "countries": [
+   "CN"
   ],
   "date": "2026-07-10",
   "doi": "10.1177/09246479261468499",
@@ -577,6 +623,9 @@
    "Zini J",
    "Turecki G"
   ],
+  "countries": [
+   "CA"
+  ],
   "date": "2026-06-24",
   "doi": "10.1097/JCP.0000000000002210",
   "drugs": [
@@ -632,6 +681,9 @@
    "Krawczyk E",
    "Plencler-Turakiewicz I",
    "Siwek M"
+  ],
+  "countries": [
+   "PL"
   ],
   "date": "2026-06-17",
   "doi": "10.3389/fphar.2026.1770558",
@@ -694,6 +746,10 @@
    "Totten A",
    "Sandhu JS"
   ],
+  "countries": [
+   "US",
+   "AU"
+  ],
   "date": "2026-05-07",
   "doi": "10.1097/JU.0000000000005098",
   "drugs": [],
@@ -744,6 +800,9 @@
    "Aparicio E",
    "García-Ullán L"
   ],
+  "countries": [
+   "ES"
+  ],
   "date": "2026-04-27",
   "doi": "10.3390/jcm15093320",
   "drugs": [],
@@ -787,6 +846,10 @@
    "Uciechowski P",
    "Syryło T"
   ],
+  "countries": [
+   "PL",
+   "US"
+  ],
   "date": "2026-04-13",
   "doi": "10.3390/jcm15082947",
   "drugs": [
@@ -828,6 +891,10 @@
    "Hashemimohammadabad N",
    "Hashemimohammadabad Z",
    "Bazarganipour F"
+  ],
+  "countries": [
+   "IR",
+   "CN"
   ],
   "date": "2026-04-09",
   "doi": "10.1093/jsxmed/qdag043",
@@ -893,6 +960,9 @@
    "Yilmaz B",
    "Kelestimur H"
   ],
+  "countries": [
+   "TR"
+  ],
   "date": "2026-04-05",
   "doi": "10.1093/reprod/xaag036",
   "drugs": [
@@ -948,6 +1018,9 @@
   "authors": [
    "Nazari Taloki Z"
   ],
+  "countries": [
+   "IR"
+  ],
   "date": "2026-04",
   "doi": "10.18502/ijps.v21i2.21217",
   "drugs": [],
@@ -980,6 +1053,9 @@
   "authors": [
    "Horowitz M",
    "Perry TL"
+  ],
+  "countries": [
+   "GB"
   ],
   "date": "2026-03-31",
   "doi": "10.4102/phcfm.v18i1.5431",
@@ -1030,6 +1106,9 @@
    "Zeng D",
    "Li Y",
    "Li H"
+  ],
+  "countries": [
+   "CN"
   ],
   "date": "2026-03-23",
   "doi": "10.1093/sexmed/qfag008",
@@ -1086,6 +1165,9 @@
    "Fernández E",
    "Vañó-Galván S",
    "Spanish Working Group on Trichology"
+  ],
+  "countries": [
+   "ES"
   ],
   "date": "2026-03-20",
   "doi": "10.1016/j.ad.2026.104638",
@@ -1148,6 +1230,9 @@
    "Farvid P",
    "Todman M"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2026-03-17",
   "doi": "10.1177/00332941261436742",
   "drugs": [],
@@ -1187,6 +1272,10 @@
    "D'Elia SD",
    "Rizzo FL",
    "Tafuri A"
+  ],
+  "countries": [
+   "IT",
+   "ES"
   ],
   "date": "2026-03-10",
   "doi": "10.1007/s11255-026-05092-6",
@@ -1234,6 +1323,9 @@
   "authors": [
    "Calabrò RS"
   ],
+  "countries": [
+   "IT"
+  ],
   "date": "2026-03-01",
   "doi": "",
   "drugs": [],
@@ -1271,6 +1363,10 @@
    "Giatti S",
    "Scheggia D",
    "Melcangi RC"
+  ],
+  "countries": [
+   "IT",
+   "ES"
   ],
   "date": "2026-03",
   "doi": "10.1111/jne.70150",
@@ -1322,6 +1418,9 @@
   "authors": [
    "Rodriguez-Cerdeira C"
   ],
+  "countries": [
+   "ES"
+  ],
   "date": "2026-02-02",
   "doi": "10.3390/neurosci7010020",
   "drugs": [
@@ -1367,6 +1466,9 @@
    "Onaka A",
    "Takeuchi H"
   ],
+  "countries": [
+   "JP"
+  ],
   "date": "2026-02-02",
   "doi": "10.1097/YCT.0000000000001243",
   "drugs": [],
@@ -1404,6 +1506,9 @@
    "Borghesi Y",
    "Fulcrand J",
    "Lemaire A"
+  ],
+  "countries": [
+   "FR"
   ],
   "date": "2026-01-30",
   "doi": "10.1016/j.curtheres.2026.100823",
@@ -1448,6 +1553,11 @@
    "Talukder M",
    "Williams G",
    "Bamimore MA"
+  ],
+  "countries": [
+   "CA",
+   "BD",
+   "GB"
   ],
   "date": "2026-01-12",
   "doi": "10.1080/09546634.2025.2611703",
@@ -1513,6 +1623,9 @@
    "Gensini GF",
    "Firenzuoli F"
   ],
+  "countries": [
+   "IT"
+  ],
   "date": "2026-01-08",
   "doi": "10.1002/bcp.70442",
   "drugs": [
@@ -1566,6 +1679,7 @@
   "authors": [
    "Chan ACY"
   ],
+  "countries": [],
   "date": "2026-01-03",
   "doi": "10.7759/cureus.100719",
   "drugs": [],
@@ -1642,6 +1756,10 @@
    "Wang J",
    "Cosci F"
   ],
+  "countries": [
+   "CN",
+   "IT"
+  ],
   "date": "2025-12-22",
   "doi": "10.1177/20451253251404780",
   "drugs": [],
@@ -1681,6 +1799,9 @@
    "Wei S",
    "Wang H",
    "Li W"
+  ],
+  "countries": [
+   "CN"
   ],
   "date": "2025-12",
   "doi": "10.1111/jocd.70579",
@@ -1734,6 +1855,9 @@
    "Cohen D",
    "Strassle CL",
    "Badre N"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2025-11-13",
   "doi": "10.1016/j.psc.2025.10.002",
@@ -1821,6 +1945,9 @@
    "Lehane MJ",
    "Sartor GC"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2025-10-04",
   "doi": "10.1007/s00213-025-06924-6",
   "drugs": [],
@@ -1875,6 +2002,9 @@
    "Tran T",
    "Allee T"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2025-09-25",
   "doi": "10.3390/healthcare13192433",
   "drugs": [],
@@ -1917,6 +2047,10 @@
    "Akhtar SO",
    "Bin Mobin M",
    "Samadi A"
+  ],
+  "countries": [
+   "PK",
+   "AF"
   ],
   "date": "2025-09-16",
   "doi": "10.2147/NDT.S548944",
@@ -2004,6 +2138,9 @@
    "Kravetz Z",
    "Meriden Z"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2025-08-15",
   "doi": "10.7759/cureus.90170",
   "drugs": [
@@ -2064,6 +2201,9 @@
    "Giatti S",
    "Melcangi RC"
   ],
+  "countries": [
+   "IT"
+  ],
   "date": "2025-07-18",
   "doi": "10.3390/biom15071044",
   "drugs": [
@@ -2122,6 +2262,11 @@
    "Talukder M",
    "Keene SA",
    "Bamimore MA"
+  ],
+  "countries": [
+   "CA",
+   "BD",
+   "US"
   ],
   "date": "2025-07-15",
   "doi": "10.1111/ijd.17957",
@@ -2182,6 +2327,9 @@
   "authors": [
    "Perelman MA"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2025-06",
   "doi": "10.1038/s41443-024-00916-4",
   "drugs": [
@@ -2215,6 +2363,9 @@
   "authors": [
    "Rennwald A",
    "Hengartner MP"
+  ],
+  "countries": [
+   "CH"
   ],
   "date": "2025-05-13",
   "doi": "10.1017/S204579602500023X",
@@ -2263,6 +2414,9 @@
   "authors": [
    "Yakubu RO",
    "Akanji MA"
+  ],
+  "countries": [
+   "NG"
   ],
   "date": "2025-05-08",
   "doi": "10.1016/j.jep.2025.119931",
@@ -2321,6 +2475,9 @@
   "authors": [
    "Rivetti N"
   ],
+  "countries": [
+   "IT"
+  ],
   "date": "2025-05",
   "doi": "10.1111/jocd.70243",
   "drugs": [
@@ -2359,6 +2516,9 @@
    "D'souza K",
    "Charest M",
    "Rosen L"
+  ],
+  "countries": [
+   "CA"
   ],
   "date": "2025-04-23",
   "doi": "10.1080/0092623X.2025.2495959",
@@ -2410,6 +2570,9 @@
    "Kılıçtutan A",
    "Ay H",
    "Burhan HS"
+  ],
+  "countries": [
+   "TR"
   ],
   "date": "2025-04-02",
   "doi": "10.1186/s12888-025-06751-1",
@@ -2471,6 +2634,9 @@
    "Cheng F",
    "Zhang J",
    "Zhu X"
+  ],
+  "countries": [
+   "CN"
   ],
   "date": "2025-03-09",
   "doi": "10.1016/j.jad.2025.03.017",
@@ -2535,6 +2701,11 @@
    "Williams G",
    "Talukder M"
   ],
+  "countries": [
+   "CA",
+   "GB",
+   "BD"
+  ],
   "date": "2025-03",
   "doi": "10.1111/jocd.70102",
   "drugs": [
@@ -2595,6 +2766,9 @@
    "Wang T",
    "Economopoulos V"
   ],
+  "countries": [
+   "CA"
+  ],
   "date": "2025-02-27",
   "doi": "10.1371/journal.pone.0319040",
   "drugs": [
@@ -2653,6 +2827,10 @@
    "Lara LAS",
    "Gonçalves AK"
   ],
+  "countries": [
+   "BR",
+   "ES"
+  ],
   "date": "2025-02-21",
   "doi": "10.1016/j.clinsp.2025.100602",
   "drugs": [
@@ -2709,6 +2887,11 @@
    "Ramos P",
    "Minhas S"
   ],
+  "countries": [
+   "IT",
+   "GB",
+   "PT"
+  ],
   "date": "2025-02-14",
   "doi": "10.1038/s41443-025-01025-6",
   "drugs": [
@@ -2759,6 +2942,9 @@
    "Zwaans BMM",
    "Shtein R",
    "Peters KM"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2025-02-12",
   "doi": "10.1007/s11255-025-04373-w",
@@ -2820,6 +3006,9 @@
    "Chrostek G",
    "Melcangi RC"
   ],
+  "countries": [
+   "IT"
+  ],
   "date": "2024-11-22",
   "doi": "10.1111/jne.13471",
   "drugs": [],
@@ -2869,6 +3058,9 @@
    "Chrostek G",
    "Piazza R",
    "Melcangi RC"
+  ],
+  "countries": [
+   "IT"
   ],
   "date": "2024-11-04",
   "doi": "10.1007/s12035-024-04592-9",
@@ -2922,6 +3114,9 @@
    "Gargul K",
    "Pastwa-Wojciechowska B"
   ],
+  "countries": [
+   "PL"
+  ],
   "date": "2024-10-22",
   "doi": "10.5114/cipp/193244",
   "drugs": [],
@@ -2955,6 +3150,9 @@
    "Lorenz TK",
    "Johnson MF",
    "Clayton AH"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2024-10-21",
   "doi": "10.4088/JCP.24m15357",
@@ -3010,6 +3208,9 @@
    "MacKinnon KR",
    "Salway T"
   ],
+  "countries": [
+   "CA"
+  ],
   "date": "2024-09-20",
   "doi": "10.1007/s00127-024-02769-0",
   "drugs": [],
@@ -3062,6 +3263,11 @@
    "Healy D",
    "Mangin D"
   ],
+  "countries": [
+   "GB",
+   "CA",
+   "NZ"
+  ],
   "date": "2024-09-18",
   "doi": "10.1017/S2045796024000441",
   "drugs": [],
@@ -3113,6 +3319,9 @@
    "Grover S",
    "Chaurasia N",
    "Chakrabarti S"
+  ],
+  "countries": [
+   "IN"
   ],
   "date": "2024-09-13",
   "doi": "10.1016/j.ajp.2024.104245",
@@ -3172,6 +3381,9 @@
    "Thompson AN",
    "Ward KM"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2024-08-02",
   "doi": "10.9740/mhc.2024.08.236",
   "drugs": [],
@@ -3207,6 +3419,9 @@
    "Gahr M",
    "Durner V",
    "Graf H"
+  ],
+  "countries": [
+   "DE"
   ],
   "date": "2024-06-24",
   "doi": "10.3390/ph17070826",
@@ -3253,6 +3468,9 @@
   "authors": [
    "Perelman MA"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2024-04-12",
   "doi": "10.1038/s41443-024-00886-7",
   "drugs": [
@@ -3288,6 +3506,9 @@
    "Lipman K",
    "Betterly H",
    "Botros M"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2024-04-10",
   "doi": "10.7759/cureus.57981",
@@ -3332,6 +3553,9 @@
    "Agrawal A",
    "Joshi M"
   ],
+  "countries": [
+   "IN"
+  ],
   "date": "2024-03-18",
   "doi": "10.4103/indianjpsychiatry.indianjpsychiatry_784_23",
   "drugs": [],
@@ -3370,6 +3594,9 @@
    "Diviccaro S",
    "Piazza R",
    "Melcangi RC"
+  ],
+  "countries": [
+   "IT"
   ],
   "date": "2024-03-17",
   "doi": "10.1007/s40618-024-02345-y",
@@ -3428,6 +3655,9 @@
    "Jørgensen MB",
    "Frokjaer VG"
   ],
+  "countries": [
+   "DK"
+  ],
   "date": "2024-02-23",
   "doi": "10.1016/j.nsa.2024.104050",
   "drugs": [
@@ -3473,6 +3703,9 @@
    "Papeta D",
    "Rousseau A",
    "Javelot H"
+  ],
+  "countries": [
+   "FR"
   ],
   "date": "2024-02-03",
   "doi": "10.1016/j.encep.2023.11.025",
@@ -3521,6 +3754,9 @@
    "Soraya S",
    "Askari S",
    "Shalbafan M"
+  ],
+  "countries": [
+   "IR"
   ],
   "date": "2024-01-23",
   "doi": "10.1186/s12888-024-05507-7",
@@ -3586,6 +3822,9 @@
    "González-García N",
    "Acosta JM"
   ],
+  "countries": [
+   "ES"
+  ],
   "date": "2024-01-18",
   "doi": "10.3390/jcm13020546",
   "drugs": [
@@ -3631,6 +3870,10 @@
    "Dias RG",
    "Rezende HD"
   ],
+  "countries": [
+   "CH",
+   "BR"
+  ],
   "date": "2024",
   "doi": "10.4103/ijt.ijt_122_21",
   "drugs": [
@@ -3667,6 +3910,10 @@
   "authors": [
    "Romanazzo S",
    "Cosci F"
+  ],
+  "countries": [
+   "IT",
+   "NL"
   ],
   "date": "2024",
   "doi": "10.1007/978-981-97-4402-2_14",
@@ -3712,6 +3959,9 @@
    "Silva C",
    "Rebelo M",
    "Chendo I"
+  ],
+  "countries": [
+   "PT"
   ],
   "date": "2023-12-15",
   "doi": "10.1080/14737175.2023.2281399",
@@ -3763,6 +4013,9 @@
    "Diviccaro S",
    "Cioffi L",
    "Cosimo Melcangi R"
+  ],
+  "countries": [
+   "IT"
   ],
   "date": "2023-11-21",
   "doi": "10.1016/j.yfrne.2023.101114",
@@ -3836,6 +4089,11 @@
    "Kennedy SH",
    "Müller DJ"
   ],
+  "countries": [
+   "CA",
+   "US",
+   "DE"
+  ],
   "date": "2023-10-05",
   "doi": "10.1177/07067437231203433",
   "drugs": [
@@ -3900,6 +4158,10 @@
    "Orsolini L",
    "Soraya S"
   ],
+  "countries": [
+   "IR",
+   "IT"
+  ],
   "date": "2023-09-30",
   "doi": "10.3390/brainsci13101397",
   "drugs": [
@@ -3941,6 +4203,10 @@
    "Davarinejad O",
    "Brühl AB",
    "Brand S"
+  ],
+  "countries": [
+   "IR",
+   "CH"
   ],
   "date": "2023-09-14",
   "doi": "10.3390/medicina59091663",
@@ -3992,6 +4258,9 @@
    "Leliefeld HHJ",
    "Debruyne FMJ",
    "Reisman Y"
+  ],
+  "countries": [
+   "NL"
   ],
   "date": "2023-09-11",
   "doi": "10.1038/s41443-023-00759-5",
@@ -4053,6 +4322,16 @@
    "Russo GI",
    "Serefoglu EC"
   ],
+  "countries": [
+   "TR",
+   "DK",
+   "US",
+   "IT",
+   "GR",
+   "PT",
+   "RU",
+   "BE"
+  ],
   "date": "2023-09-05",
   "doi": "10.1038/s41585-023-00803-5",
   "drugs": [
@@ -4111,6 +4390,9 @@
    "Giatti S",
    "Melcangi RC"
   ],
+  "countries": [
+   "IT"
+  ],
   "date": "2023-08-24",
   "doi": "10.1111/andr.13515",
   "drugs": [
@@ -4166,6 +4448,9 @@
    "Tan N",
    "Dommasch E"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2023-08-04",
   "doi": "10.1038/s41443-023-00750-0",
   "drugs": [
@@ -4220,6 +4505,7 @@
   "authors": [
    "Marks S"
   ],
+  "countries": [],
   "date": "2023-07-27",
   "doi": "10.12968/bjon.2023.32.14.678",
   "drugs": [],
@@ -4271,6 +4557,11 @@
    "Baldwin DS",
    "Ricca V",
    "Castellini G"
+  ],
+  "countries": [
+   "IT",
+   "GB",
+   "ZA"
   ],
   "date": "2023-06-23",
   "doi": "10.1002/pds.5653",
@@ -4328,6 +4619,11 @@
    "Asif MT",
    "Shad MU"
   ],
+  "countries": [
+   "CA",
+   "PK",
+   "US"
+  ],
   "date": "2023-05-15",
   "doi": "10.1002/hup.2871",
   "drugs": [],
@@ -4380,6 +4676,9 @@
    "Murphy DG",
    "Lawrentschuk N"
   ],
+  "countries": [
+   "AU"
+  ],
   "date": "2023-04-29",
   "doi": "10.1016/j.euros.2023.04.009",
   "drugs": [
@@ -4422,6 +4721,10 @@
    "Csoka AB",
    "Toren P"
   ],
+  "countries": [
+   "IL",
+   "US"
+  ],
   "date": "2023-04-21",
   "doi": "10.1186/s12991-023-00447-0",
   "drugs": [],
@@ -4463,6 +4766,9 @@
    "Bak M",
    "Govers M",
    "Schreiber R"
+  ],
+  "countries": [
+   "NL"
   ],
   "date": "2023-03-08",
   "doi": "10.1016/j.biopha.2022.114166",
@@ -4523,6 +4829,10 @@
    "Bolton D",
    "Qu LG"
   ],
+  "countries": [
+   "AU",
+   "US"
+  ],
   "date": "2023-03-06",
   "doi": "10.21037/tau-22-690",
   "drugs": [
@@ -4565,6 +4875,9 @@
    "Herian M",
    "Caruso D",
    "Melcangi RC"
+  ],
+  "countries": [
+   "IT"
   ],
   "date": "2022-10-26",
   "doi": "10.3390/biom12111567",
@@ -4619,6 +4932,9 @@
    "Shirakawa H",
    "Kaneko S"
   ],
+  "countries": [
+   "JP"
+  ],
   "date": "2022-10-20",
   "doi": "10.1016/j.jphs.2022.10.006",
   "drugs": [
@@ -4668,6 +4984,9 @@
   "authors": [
    "Waters K"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2022-10",
   "doi": "10.9740/mhc.2022.10.309",
   "drugs": [
@@ -4713,6 +5032,9 @@
    "Li H",
    "Li Y"
   ],
+  "countries": [
+   "CN"
+  ],
   "date": "2022-10",
   "doi": "10.21037/tau-22-92",
   "drugs": [
@@ -4756,6 +5078,9 @@
    "Krishnegowda S",
    "Udaykumar P",
    "Yadiyal A"
+  ],
+  "countries": [
+   "IN"
   ],
   "date": "2022-09-15",
   "doi": "10.1002/jcph.2131",
@@ -4814,6 +5139,9 @@
    "Samplaski MK",
    "Cacciamani GE"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2022-09-13",
   "doi": "10.1038/s41443-022-00612-1",
   "drugs": [
@@ -4869,6 +5197,9 @@
    "Manuli A",
    "Calabrò RS"
   ],
+  "countries": [
+   "IT"
+  ],
   "date": "2022-09-01",
   "doi": "10.3390/medicines9090045",
   "drugs": [
@@ -4913,6 +5244,9 @@
   "abstract": "INTRODUCTION AND OBJECTIVES: Post-finasteride syndrome (PFS) is a little known adverse effect of 5α-reductase inhibitor (5-ARI) drugs used in benign prostatic hyperplasia (BPH) and androgenetic alopecia. Five articles on the syndrome have been published in Spain, although no review has been published.The objectives of this article are to review the world literature, including the Spanish literature. MATERIAL AND METHODS: A retrospective review on post-finasteride syndrome was performed between 2011 and 2020. The search for information in PubMed/Medline was performed using the English terms \"post-finasteride, post-finasteride syndrome\" and in Google with the Spanish \"post-finasteride, síndrome post-finasteride\". The results of the variables studied were analyzed using descriptive statistics. RESULTS: A total of 64 worldwide articles on post-finasteride syndrome were found, discarding 24 (37.5%) that did not deal with the symptoms of the syndrome, and 40 articles (62.5%) by 37 authors were included for study, corresponding to 29 publications on case series (72.5%) and 11 reviews (27.5%). Of the 40 articles, 37 referred to male post-finasteride syndrome (92.5%) and 3 to female (7.5%), the number of patients studied in the review was 87,887 corresponding to 87,224 men (99.2%) and 663 women (0.7%), with the number of articles on general symptoms being 23 (57.5%), male sexual symptoms 20 (50%) and female sexual symptoms 1 (2.5%). The articles came from 14 specialties, with Dermatology 14 publications (35%), Urology-Andrology 7 (17.5%) and Pharmacology 6 (15%). The countries with the highest number of publications were the USA 15 (37.5%), Italy 7 (17.5%) and Spain 5 (12.5%). CONCLUSIONS: Finasteride is rarely associated with sexual and systemic adverse effects that constitute the so-called post-finasteride syndrome. There are still few studies on this syndrome in the world. This is the first review of this syndrome in Spain.",
   "authors": [
    "Romero Pérez P"
+  ],
+  "countries": [
+   "ES"
   ],
   "date": "2022-06",
   "doi": "10.56434/j.arch.esp.urol.20227505.56",
@@ -4976,6 +5310,10 @@
    "Montorsi F",
    "Salonia A"
   ],
+  "countries": [
+   "IT",
+   "GB"
+  ],
   "date": "2022-05-05",
   "doi": "10.1038/s41443-022-00568-2",
   "drugs": [
@@ -5029,6 +5367,9 @@
    "Hu B",
    "Clayton AH"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2022-04-19",
   "doi": "10.1080/14740338.2022.2049753",
   "drugs": [],
@@ -5076,6 +5417,9 @@
    "Vanacore D",
    "Weisler RH"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2022-04-12",
   "doi": "10.2147/NDT.S337703",
   "drugs": [
@@ -5117,6 +5461,9 @@
    "Mestre-Bach G",
    "Hurtado-Murillo F",
    "Chiclana-Actis C"
+  ],
+  "countries": [
+   "ES"
   ],
   "date": "2022-04-06",
   "doi": "10.1016/j.jsxm.2022.03.220",
@@ -5171,6 +5518,9 @@
   "authors": [
    "Terevnikov V",
    "Joffe G"
+  ],
+  "countries": [
+   "FI"
   ],
   "date": "2022-03-31",
   "doi": "10.1097/YIC.0000000000000404",
@@ -5252,6 +5602,18 @@
    "Vašečková B",
    "Waraich A"
   ],
+  "countries": [
+   "CA",
+   "US",
+   "NL",
+   "IT",
+   "DE",
+   "IN",
+   "GB",
+   "PL",
+   "ES",
+   "SK"
+  ],
   "date": "2022",
   "doi": "10.3233/JRS-210023",
   "drugs": [
@@ -5316,6 +5678,9 @@
    "Jannini EA",
    "Siracusano A"
   ],
+  "countries": [
+   "IT"
+  ],
   "date": "2022",
   "doi": "10.2174/1570159X19666210517150418",
   "drugs": [
@@ -5368,6 +5733,9 @@
    "Shaw NM",
    "Breyer BN"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2021-12-30",
   "doi": "10.1111/andr.13145",
   "drugs": [
@@ -5416,6 +5784,9 @@
    "Chinchilla Alfaro K",
    "van Hunsel F",
    "Ekhart C"
+  ],
+  "countries": [
+   "NL"
   ],
   "date": "2021-11-27",
   "doi": "10.1080/14740338.2022.2007883",
@@ -5474,6 +5845,9 @@
    "Alver A",
    "Ozcan M"
   ],
+  "countries": [
+   "TR"
+  ],
   "date": "2021-11-24",
   "doi": "10.1016/j.psyneuen.2021.105597",
   "drugs": [
@@ -5523,6 +5897,9 @@
   "authors": [
    "Irwig MS"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2021-11-09",
   "doi": "10.1111/andr.13122",
   "drugs": [
@@ -5569,6 +5946,9 @@
    "Hurd YL",
    "Salsitz E",
    "Wang AL"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2021-10-22",
   "doi": "10.1089/can.2021.0089",
@@ -5624,6 +6004,10 @@
    "Horowitz I",
    "Fruchter E",
    "Gruenwald I"
+  ],
+  "countries": [
+   "IL",
+   "EG"
   ],
   "date": "2021-10-07",
   "doi": "10.1016/j.sxmr.2021.07.001",
@@ -5682,6 +6066,9 @@
    "Sattur SS",
    "Sattur IS"
   ],
+  "countries": [
+   "IN"
+  ],
   "date": "2021-10",
   "doi": "10.1055/s-0041-1739254",
   "drugs": [
@@ -5717,6 +6104,10 @@
    "Trüeb RM",
    "Gavazzoni Dias MFR",
    "Dutra Rezende H"
+  ],
+  "countries": [
+   "CH",
+   "BR"
   ],
   "date": "2021-09-16",
   "doi": "10.1159/000514365",
@@ -5755,6 +6146,9 @@
    "Lojanapiwat B",
    "Chattipakorn N",
    "Chattipakorn S"
+  ],
+  "countries": [
+   "TH"
   ],
   "date": "2021-08-31",
   "doi": "10.1016/j.biopha.2021.112100",
@@ -5820,6 +6214,9 @@
    "Finney R",
    "Avram M"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2021-08-08",
   "doi": "10.1016/j.clindermatol.2021.08.013",
   "drugs": [
@@ -5865,6 +6262,9 @@
    "Venkataraman M",
    "Talukder M",
    "Bamimore MA"
+  ],
+  "countries": [
+   "CA"
   ],
   "date": "2021-08-02",
   "doi": "10.1080/09546634.2021.1959506",
@@ -5920,6 +6320,9 @@
    "Caruso D",
    "Melcangi RC"
   ],
+  "countries": [
+   "IT"
+  ],
   "date": "2021-07-21",
   "doi": "10.1016/j.psyneuen.2021.105364",
   "drugs": [
@@ -5969,6 +6372,9 @@
    "Song W",
    "Pastuszak A",
    "Khera M"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2021-07-08",
   "doi": "10.1016/j.jsxm.2021.05.009",
@@ -6021,6 +6427,7 @@
    "Andersen CU",
    "Steffensen C"
   ],
+  "countries": [],
   "date": "2021-05-24",
   "doi": "",
   "drugs": [],
@@ -6068,6 +6475,10 @@
    "Hussain ST",
    "Siddiqui JH"
   ],
+  "countries": [
+   "US",
+   "PK"
+  ],
   "date": "2021-05-14",
   "doi": "",
   "drugs": [
@@ -6111,6 +6522,9 @@
    "Croarkin PE",
    "Strawn JR"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2021-04-12",
   "doi": "10.1017/S1092852921000377",
   "drugs": [
@@ -6149,6 +6563,9 @@
   "abstract": "Although psychiatric drug withdrawal syndromes have been recognized since the 1950s - recent studies confirm antidepressant withdrawal syndrome incidence upwards of 40% - medical information about how to safely go off the drugs has been lacking. To fill this gap, over the last 25 years, patients have developed a robust Internet-based subculture of peer support for tapering off psychiatric drugs and recovering from withdrawal syndrome. This account from the founder of such an online community covers lessons learned from thousands of patients regarding common experiences with medical providers, identification of adverse drug reactions, risk factors for withdrawal, tapering techniques, withdrawal symptoms, protracted withdrawal syndrome, and strategies to cope with symptoms, in the context of the existing scientific literature.",
   "authors": [
    "Framer A"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2021-03-16",
   "doi": "10.1177/2045125321991274",
@@ -6189,6 +6606,11 @@
    "Alexiou E",
    "Alevizopoulos G"
   ],
+  "countries": [
+   "GR",
+   "GB",
+   "SE"
+  ],
   "date": "2021-03-12",
   "doi": "10.1016/j.esxm.2021.100334",
   "drugs": [],
@@ -6227,6 +6649,9 @@
    "Acosta JM",
    "Buch B",
    "Montejo L"
+  ],
+  "countries": [
+   "ES"
   ],
   "date": "2021-01-15",
   "doi": "10.3390/jcm10020308",
@@ -6275,6 +6700,9 @@
    "Vaughan A",
    "Pearlman AM"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2021",
   "doi": "10.3233/JRS-210039",
   "drugs": [],
@@ -6316,6 +6744,10 @@
   "authors": [
    "Mansueto G",
    "Cosci F"
+  ],
+  "countries": [
+   "IT",
+   "NL"
   ],
   "date": "2021",
   "doi": "10.1007/978-981-33-6044-0_19",
@@ -6359,6 +6791,10 @@
   "authors": [
    "Patacchini A",
    "Cosci F"
+  ],
+  "countries": [
+   "IT",
+   "NL"
   ],
   "date": "2021",
   "doi": "10.3233/JRS-200074",
@@ -6407,6 +6843,10 @@
    "Sorensen A",
    "Framer A"
   ],
+  "countries": [
+   "CH",
+   "DK"
+  ],
   "date": "2020-12-24",
   "doi": "10.1177/2045125320980573",
   "drugs": [],
@@ -6445,6 +6885,9 @@
   "authors": [
    "Fava GA"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2020-11-02",
   "doi": "10.1177/2045125320970325",
   "drugs": [],
@@ -6482,6 +6925,9 @@
    "Giatti S",
    "Cavaletti G",
    "Melcangi RC"
+  ],
+  "countries": [
+   "IT"
   ],
   "date": "2020-09-19",
   "doi": "10.1007/s40618-020-01424-0",
@@ -6541,6 +6987,9 @@
    "Al-Nimer MS",
    "Al-Maqbali M"
   ],
+  "countries": [
+   "IQ"
+  ],
   "date": "2020-07",
   "doi": "10.17712/nsj.2020.3.20200047",
   "drugs": [],
@@ -6585,6 +7034,9 @@
    "Te AE",
    "Kaplan SA",
    "Chughtai B"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2020-06-28",
   "doi": "10.1007/s00345-020-03314-9",
@@ -6638,6 +7090,7 @@
   "authors": [
    "Niederberger C"
   ],
+  "countries": [],
   "date": "2020-06-26",
   "doi": "10.1097/JU.0000000000001168.01",
   "drugs": [
@@ -6686,6 +7139,9 @@
    "Kohn T",
    "Mirabal JR"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2020-06",
   "doi": "10.21037/tau.2020.03.21",
   "drugs": [
@@ -6729,6 +7185,9 @@
    "Gupta MA",
    "Vujcic B",
    "Gupta AK"
+  ],
+  "countries": [
+   "CA"
   ],
   "date": "2020-05-01",
   "doi": "",
@@ -6788,6 +7247,9 @@
   "authors": [
    "Atmaca M"
   ],
+  "countries": [
+   "TR"
+  ],
   "date": "2020-04-20",
   "doi": "10.2147/NDT.S185757",
   "drugs": [],
@@ -6825,6 +7287,11 @@
   "authors": [
    "Cosci F",
    "Chouinard G"
+  ],
+  "countries": [
+   "IT",
+   "NL",
+   "CA"
   ],
   "date": "2020-04-07",
   "doi": "10.1159/000506868",
@@ -6877,6 +7344,11 @@
    "Olivier B",
    "Olivier JDA"
   ],
+  "countries": [
+   "NL",
+   "MX",
+   "US"
+  ],
   "date": "2020-03-31",
   "doi": "10.3389/fnbeh.2020.00040",
   "drugs": [],
@@ -6914,6 +7386,9 @@
   "authors": [
    "Elnazer HY",
    "Baldwin DS"
+  ],
+  "countries": [
+   "GB"
   ],
   "date": "2020-03-31",
   "doi": "10.1002/hup.2730",
@@ -6974,6 +7449,9 @@
    "Hong J",
    "Chung BC"
   ],
+  "countries": [
+   "KR"
+  ],
   "date": "2020-03-30",
   "doi": "10.3390/metabo10040131",
   "drugs": [
@@ -7012,6 +7490,9 @@
   "authors": [
    "Pereira AFJR",
    "Coelho TOA"
+  ],
+  "countries": [
+   "BR"
   ],
   "date": "2020-03-25",
   "doi": "10.1016/j.abd.2020.02.001",
@@ -7062,6 +7543,7 @@
   "authors": [
    "Rothmore J"
   ],
+  "countries": [],
   "date": "2020-03-15",
   "doi": "10.5694/mja2.50522",
   "drugs": [
@@ -7112,6 +7594,10 @@
    "LaPalme J",
    "Levin M"
   ],
+  "countries": [
+   "GB",
+   "US"
+  ],
   "date": "2020-03-01",
   "doi": "10.1089/bioe.2019.0010",
   "drugs": [],
@@ -7143,6 +7629,9 @@
   "abstract": "",
   "authors": [
    "Reisman Y"
+  ],
+  "countries": [
+   "NL"
   ],
   "date": "2020-02-27",
   "doi": "10.1136/bmj.m754",
@@ -7187,6 +7676,9 @@
    "Cutler AJ",
    "Affinito J",
    "Clayton A"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2020-02",
   "doi": "10.1017/S1092852919000750",
@@ -7246,6 +7738,9 @@
   "authors": [
    "Irwig MS"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2020-01-14",
   "doi": "10.1159/000505151",
   "drugs": [
@@ -7300,6 +7795,9 @@
   "authors": [
    "Sigman M"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2020-01",
   "doi": "10.1016/j.fertnstert.2019.11.031",
   "drugs": [
@@ -7346,6 +7844,9 @@
   "abstract": "Post-finasteride syndrome (PFS) is a constellation of serious adverse side effects manifested in clinical symptoms that develop and persist in patients during and/or after discontinuing finasteride treatment in men with pattern hair loss (androgenetic alopecia) or benign prostatic hyperplasia. These serious adverse side effects include persistent or irreversible sexual, neurological, physical and mental side effects. To date, there are no evidence-based effective treatments for PFS. Although increasing number of men report persistent side effects, the medical community has yet to recognize this syndrome nor are there any specific measures to address this serious and debilitating symptoms. Here we evaluate the scientific and clinical evidence in the contemporary medical literature to address the very fundamental question: Is PFS a real clinical condition caused by finasteride use or are the reported symptoms only incidentally associated with but not caused by finasteride use? One key indisputable clinical evidence noted in all reported studies with finasteride and dutasteride was that use of these drugs is associated with development of sexual dysfunction, which may persist in a subset of men, irrespective of age, drug dose or duration of study. Also, increased depression, anxiety and suicidal ideation in a subset of men treated with these drugs were commonly reported in a number of studies. It is important to note that many clinical studies suffer from incomplete or inadequate assessment of adverse events and often limited or inaccurate data reporting regarding harm. Based on the existing body of evidence in the contemporary clinical literature, the author believes that finasteride and dutasteride induce a constellation of persistent sexual, neurological and physical adverse side effects, in a subset of men. These constellations of symptoms constitute the basis for PFS in individuals predisposed to epigenetic susceptibility. Indeed, delineating the pathophysiological mechanisms underlying PFS will be of paramount importance to the understanding of this syndrome and to development of potential novel therapeutic modalities.",
   "authors": [
    "Traish AM"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2020-01",
   "doi": "10.1016/j.fertnstert.2019.11.030",
@@ -7403,6 +7904,9 @@
    "AlSinawi H",
    "Al Balushi M",
    "Al Zakwani W"
+  ],
+  "countries": [
+   "OM"
   ],
   "date": "2020-01",
   "doi": "10.17712/nsj.2020.1.20190058",
@@ -7468,6 +7972,7 @@
    "Anderson S",
    "Kalen Flynn S"
   ],
+  "countries": [],
   "date": "2020",
   "doi": "",
   "drugs": [],
@@ -7517,6 +8022,9 @@
    "Melcangi RC",
    "Giatti S"
   ],
+  "countries": [
+   "IT"
+  ],
   "date": "2019-12-26",
   "doi": "10.1016/j.ynstr.2019.100209",
   "drugs": [
@@ -7562,6 +8070,9 @@
    "Karthik MS",
    "Ramanathan S"
   ],
+  "countries": [
+   "IN"
+  ],
   "date": "2019-12-11",
   "doi": "10.4103/ipj.ipj_8_19",
   "drugs": [
@@ -7602,6 +8113,9 @@
    "Ranjan R",
    "Mohapatra D",
    "Nath S"
+  ],
+  "countries": [
+   "IN"
   ],
   "date": "2019-10-25",
   "doi": "10.4103/aian.AIAN_111_18",
@@ -7644,6 +8158,9 @@
    "Casado-Espada N",
    "de la Iglesia J",
    "Montejo L"
+  ],
+  "countries": [
+   "ES"
   ],
   "date": "2019-10-07",
   "doi": "10.3390/jcm8101640",
@@ -7705,6 +8222,9 @@
    "Willey P",
    "Greaves F",
    "Taylor S"
+  ],
+  "countries": [
+   "GB"
   ],
   "date": "2019-10-03",
   "doi": "10.1016/S2215-0366(19)30331-1",
@@ -7770,6 +8290,9 @@
    "Munjiza J",
    "Pappa S"
   ],
+  "countries": [
+   "GB"
+  ],
   "date": "2019-10-01",
   "doi": "10.1016/j.jsxm.2019.08.022",
   "drugs": [
@@ -7822,6 +8345,9 @@
   "authors": [
    "Healy D"
   ],
+  "countries": [
+   "GB"
+  ],
   "date": "2019-09-23",
   "doi": "10.1017/S2045796019000519",
   "drugs": [],
@@ -7860,6 +8386,9 @@
   "abstract": "This report presents a case of drug-induced severe tardive akathisia developing after the combination of a selective serotonin reuptake inhibitor and an antipsychotic, in a woman with severe major depression. The trial and combination of multiple medications is common practice in treatment-resistant patients with depression. With the increase in the prevalence of treatment-resistant depression, adverse effects of medication such as tardive akathisia are becoming more common. Tardive akathisia persists even after the withdrawal of the causative agent and is very challenging to treat. The patient did not respond to any standard medications indicated for drug-induced akathisia. As a result, the patient became suicidal and extremely distressed with all treatment options exhausted. Guidelines on the management of drug-induced tardive akathisia are non-existent. This reflects the importance of this case study, which reveals the complete remission of both tardive akathisia and all the patient's depressive symptoms after electroconvulsive therapy . This report provides evidence of an established treatment intervention used in a new situation.",
   "authors": [
    "Emmanuel T"
+  ],
+  "countries": [
+   "GB"
   ],
   "date": "2019-09-18",
   "doi": "10.1136/bcr-2019-229714",
@@ -7914,6 +8443,9 @@
    "Zhong W",
    "Nomikos G",
    "Clayton A"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2019-08-09",
   "doi": "10.1016/j.jsxm.2019.06.018",
@@ -7976,6 +8508,9 @@
    "Gray SL",
    "Semla TP"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2019-08-09",
   "doi": "10.1136/bmj.l5047",
   "drugs": [
@@ -8028,6 +8563,9 @@
    "Cavaletti G",
    "Simoni M"
   ],
+  "countries": [
+   "IT"
+  ],
   "date": "2019-08-01",
   "doi": "10.1530/EC-19-0199",
   "drugs": [
@@ -8070,6 +8608,9 @@
    "Scorr L",
    "Guardiani E",
    "Factor SA"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2019-07-24",
   "doi": "10.1002/mdc3.12812",
@@ -8118,6 +8659,10 @@
    "Diaconu CC",
    "Paunica S",
    "Georgescu SR"
+  ],
+  "countries": [
+   "RO",
+   "US"
   ],
   "date": "2019-04-02",
   "doi": "10.1080/09546634.2019.1595507",
@@ -8169,6 +8714,10 @@
    "Dutra Rezende H",
    "Gavazzoni Dias MFR"
   ],
+  "countries": [
+   "CH",
+   "BR"
+  ],
   "date": "2019-03-22",
   "doi": "10.1159/000497362",
   "drugs": [
@@ -8208,6 +8757,9 @@
    "Zoghbi M",
    "Bou Khalil R",
    "Richa S"
+  ],
+  "countries": [
+   "LB"
   ],
   "date": "2019-03-12",
   "doi": "10.1080/09638237.2019.1581333",
@@ -8255,6 +8807,9 @@
    "Farsky I",
    "Tonhajzerova I",
    "Ondrejka I"
+  ],
+  "countries": [
+   "SK"
   ],
   "date": "2019-03-01",
   "doi": "10.1556/2060.106.2019.02",
@@ -8320,6 +8875,10 @@
    "Pérez J",
    "SALSEX Working Study Group"
   ],
+  "countries": [
+   "ES",
+   "GB"
+  ],
   "date": "2019-02-21",
   "doi": "10.1007/s10508-018-1365-6",
   "drugs": [],
@@ -8374,6 +8933,9 @@
    "Naro A",
    "Quattrini F"
   ],
+  "countries": [
+   "IT"
+  ],
   "date": "2019-02-13",
   "doi": "10.1080/0092623X.2018.1556755",
   "drugs": [],
@@ -8426,6 +8988,9 @@
    "Bueno G",
    "Blázquez JL"
   ],
+  "countries": [
+   "ES"
+  ],
   "date": "2019-01-23",
   "doi": "10.3390/jcm8020133",
   "drugs": [
@@ -8465,6 +9030,9 @@
    "Maksym RB",
    "Kajdy A",
    "Rabijewski M"
+  ],
+  "countries": [
+   "PL"
   ],
   "date": "2019-01-16",
   "doi": "10.1080/13685538.2018.1548589",
@@ -8520,6 +9088,10 @@
    "Le Noury J",
    "Mangin D"
   ],
+  "countries": [
+   "GB",
+   "CA"
+  ],
   "date": "2019",
   "doi": "10.3233/JRS-191005",
   "drugs": [],
@@ -8566,6 +9138,9 @@
   "authors": [
    "Truong DD",
    "Frei K"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2018-11-28",
   "doi": "10.1016/j.parkreldis.2018.11.025",
@@ -8617,6 +9192,9 @@
    "Borda LJ",
    "Miteva M"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2018-07-04",
   "doi": "10.1111/bjd.16658",
   "drugs": [
@@ -8663,6 +9241,9 @@
   "authors": [
    "Said MA",
    "Mehta A"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2018-06-16",
   "doi": "10.1007/s11934-018-0814-z",
@@ -8725,6 +9306,9 @@
    "Frye MA",
    "Sperry JA"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2018-06-11",
   "doi": "10.1007/s40596-018-0949-8",
   "drugs": [],
@@ -8777,6 +9361,10 @@
    "Munhoz RP",
    "Akhoundi FH"
   ],
+  "countries": [
+   "IR",
+   "CA"
+  ],
   "date": "2018-05-29",
   "doi": "10.7916/D8224B00",
   "drugs": [],
@@ -8826,6 +9414,9 @@
    "Diviccaro S",
    "Panzica G",
    "Melcangi RC"
+  ],
+  "countries": [
+   "IT"
   ],
   "date": "2018-04-19",
   "doi": "10.1007/s12020-018-1593-5",
@@ -8887,6 +9478,9 @@
    "Ozkan B",
    "Kaleagasi EO"
   ],
+  "countries": [
+   "TR"
+  ],
   "date": "2018-02-17",
   "doi": "10.1016/j.sxmr.2017.11.004",
   "drugs": [],
@@ -8938,6 +9532,9 @@
    "Jankovic J",
    "Hauser RA"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2018-02-06",
   "doi": "10.1016/j.jns.2018.02.008",
   "drugs": [],
@@ -8982,6 +9579,10 @@
    "Montejo L",
    "Baldwin DS"
   ],
+  "countries": [
+   "ES",
+   "GB"
+  ],
   "date": "2018-02",
   "doi": "10.1002/wps.20509",
   "drugs": [],
@@ -9023,6 +9624,9 @@
    "Walf AA",
    "Kaurejo S",
    "Frye CA"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2018-01-10",
   "doi": "10.1177/1557988317750989",
@@ -9081,6 +9685,10 @@
    "Dias MFRG",
    "Trüeb RM"
   ],
+  "countries": [
+   "CH",
+   "BR"
+  ],
   "date": "2018",
   "doi": "10.4103/ijt.ijt_61_18",
   "drugs": [
@@ -9118,6 +9726,9 @@
    "Odegbaro D",
    "Timimi S",
    "Moncrieff J"
+  ],
+  "countries": [
+   "GB"
   ],
   "date": "2018",
   "doi": "10.3233/JRS-180018",
@@ -9161,6 +9772,10 @@
    "Healy D",
    "Le Noury J",
    "Mangin D"
+  ],
+  "countries": [
+   "GB",
+   "CA"
   ],
   "date": "2018",
   "doi": "10.3233/JRS-180744",
@@ -9227,6 +9842,11 @@
    "Chouinard VA",
    "Fava GA"
   ],
+  "countries": [
+   "NL",
+   "CA",
+   "US"
+  ],
   "date": "2018",
   "doi": "10.1708/2891.29158",
   "drugs": [],
@@ -9279,6 +9899,9 @@
    "Basson R",
    "Gilks T"
   ],
+  "countries": [
+   "CA"
+  ],
   "date": "2018",
   "doi": "10.1177/1745506518762664",
   "drugs": [],
@@ -9329,6 +9952,9 @@
    "Bala A",
    "Nguyen HMT",
    "Hellstrom WJG"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2017-08-01",
   "doi": "10.1016/j.sxmr.2017.07.002",
@@ -9387,6 +10013,9 @@
    "Chokka PR",
    "Hankey JR"
   ],
+  "countries": [
+   "CA"
+  ],
   "date": "2017-07-31",
   "doi": "10.1177/2045125317720642",
   "drugs": [
@@ -9437,6 +10066,12 @@
    "Diamand F",
    "Jacobsen PL",
    "Vieta E"
+  ],
+  "countries": [
+   "US",
+   "FR",
+   "DK",
+   "ES"
   ],
   "date": "2017-06-27",
   "doi": "10.1016/j.euroneuro.2017.05.009",
@@ -9502,6 +10137,9 @@
   "authors": [
    "Reisman Y"
   ],
+  "countries": [
+   "NL"
+  ],
   "date": "2017-06-20",
   "doi": "10.1016/j.sxmr.2017.05.002",
   "drugs": [],
@@ -9555,6 +10193,9 @@
    "Chang CC",
    "Lee Y"
   ],
+  "countries": [
+   "TW"
+  ],
   "date": "2017-06-05",
   "doi": "10.1186/s40360-017-0148-3",
   "drugs": [],
@@ -9600,6 +10241,9 @@
    "Stern E",
    "Basaria S"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2017-06-01",
   "doi": "10.1210/jc.2016-3682",
   "drugs": [
@@ -9641,6 +10285,9 @@
   "abstract": "",
   "authors": [
    "Santmann J"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2017-06-01",
   "doi": "10.1210/jc.2016-3491",
@@ -9688,6 +10335,10 @@
    "Georgescu SR",
    "Păunică I",
    "Sinescu I"
+  ],
+  "countries": [
+   "RO",
+   "US"
   ],
   "date": "2017-06",
   "doi": "10.1007/s40261-017-0501-8",
@@ -9746,6 +10397,9 @@
    "Caruso D",
    "Simoni M",
    "Cavaletti G"
+  ],
+  "countries": [
+   "IT"
   ],
   "date": "2017-04-10",
   "doi": "10.1016/j.jsbmb.2017.04.003",
@@ -9823,6 +10477,10 @@
    "West DP",
    "Belknap SM"
   ],
+  "countries": [
+   "US",
+   "IT"
+  ],
   "date": "2017-03-09",
   "doi": "10.7717/peerj.3020",
   "drugs": [
@@ -9875,6 +10533,9 @@
    "Baleanu BC",
    "Sinescu I"
   ],
+  "countries": [
+   "RO"
+  ],
   "date": "2017-02-22",
   "doi": "10.1159/000455972",
   "drugs": [
@@ -9926,6 +10587,9 @@
    "Stinco G",
    "Trombetta C"
   ],
+  "countries": [
+   "IT"
+  ],
   "date": "2016-12-23",
   "doi": "10.1016/j.esxm.2016.11.001",
   "drugs": [
@@ -9967,6 +10631,9 @@
    "Flannigan R",
    "Kezouh A",
    "Etminan M"
+  ],
+  "countries": [
+   "CA"
   ],
   "date": "2016-10-20",
   "doi": "10.1002/phar.1837",
@@ -10021,6 +10688,11 @@
    "Tiihonen J",
    "Burkin M",
    "Joffe G"
+  ],
+  "countries": [
+   "FI",
+   "SE",
+   "RU"
   ],
   "date": "2016-10-05",
   "doi": "10.1080/08039488.2016.1233996",
@@ -10091,6 +10763,10 @@
    "Stern E",
    "Bhasin S"
   ],
+  "countries": [
+   "US",
+   "CA"
+  ],
   "date": "2016-09-23",
   "doi": "10.1210/jc.2016-2726",
   "drugs": [
@@ -10150,6 +10826,9 @@
    "Parikh NB",
    "Votta JG"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2016-07-02",
   "doi": "10.1016/j.psc.2016.04.006",
   "drugs": [],
@@ -10196,6 +10875,9 @@
    "Gavino AC",
    "Reichenberg JS"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2016-07-01",
   "doi": "",
   "drugs": [
@@ -10239,6 +10921,9 @@
   "authors": [
    "Jing E",
    "Straw-Wilson K"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2016-06-29",
   "doi": "10.9740/mhc.2016.07.191",
@@ -10288,6 +10973,7 @@
    "Danborg PB",
    "Gøtzsche PC"
   ],
+  "countries": [],
   "date": "2016-03-16",
   "doi": "10.3233/JRS-160668",
   "drugs": [],
@@ -10332,6 +11018,9 @@
   "authors": [
    "Ganzer CA",
    "Jacobs AR"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2016-02-11",
   "doi": "10.1177/1557988316631624",
@@ -10394,6 +11083,9 @@
    "Mazzon G",
    "Trombetta C"
   ],
+  "countries": [
+   "IT"
+  ],
   "date": "2016-01-13",
   "doi": "10.1111/andr.12147",
   "drugs": [
@@ -10450,6 +11142,10 @@
    "Banerjee P",
    "Choi YK",
    "Tarazi F"
+  ],
+  "countries": [
+   "NL",
+   "US"
   ],
   "date": "2016-01-13",
   "doi": "10.1007/s00213-015-4198-1",
@@ -10512,6 +11208,11 @@
    "Mann K",
    "Aubin HJ"
   ],
+  "countries": [
+   "FR",
+   "DE",
+   "ES"
+  ],
   "date": "2016-01",
   "doi": "10.1111/cns.12489",
   "drugs": [],
@@ -10564,6 +11265,9 @@
    "Kashyap K",
    "Ramnath R"
   ],
+  "countries": [
+   "IN"
+  ],
   "date": "2016",
   "doi": "10.4103/0253-7176.185942",
   "drugs": [],
@@ -10601,6 +11305,9 @@
    "Gupta AK",
    "Sharma N",
    "Shukla P"
+  ],
+  "countries": [
+   "IN"
   ],
   "date": "2016",
   "doi": "10.4103/0253-7613.182898",
@@ -10649,6 +11356,9 @@
    "Zamani A",
    "Shahini N"
   ],
+  "countries": [
+   "IR"
+  ],
   "date": "2015-12-05",
   "doi": "10.5812/ircmj.24998",
   "drugs": [
@@ -10690,6 +11400,10 @@
    "Chen Y",
    "Dragheim M",
    "Clayton AH"
+  ],
+  "countries": [
+   "US",
+   "DK"
   ],
   "date": "2015-11-17",
   "doi": "10.1017/S1092852915000553",
@@ -10751,6 +11465,9 @@
    "Cai T",
    "Scardigli A"
   ],
+  "countries": [
+   "IT"
+  ],
   "date": "2015-11-16",
   "doi": "10.1055/s-0035-1565100",
   "drugs": [
@@ -10806,6 +11523,9 @@
   "authors": [
    "Segraves RT"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2015-10-06",
   "doi": "10.1111/jsm.13000",
   "drugs": [
@@ -10847,6 +11567,9 @@
    "Baade D",
    "Solano C",
    "Onaiwu B"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2015-10",
   "doi": "10.1097/FBP.0000000000000177",
@@ -10911,6 +11634,9 @@
    "Chen Y",
    "Chrones L",
    "Clayton AH"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2015-08-31",
   "doi": "10.1111/jsm.12980",
@@ -10982,6 +11708,9 @@
   "authors": [
    "Just MJ"
   ],
+  "countries": [
+   "PL"
+  ],
   "date": "2015-07-08",
   "doi": "10.2147/NDT.S84528",
   "drugs": [],
@@ -11024,6 +11753,10 @@
    "Ali AK",
    "Heran BS",
    "Etminan M"
+  ],
+  "countries": [
+   "US",
+   "CA"
   ],
   "date": "2015-07-01",
   "doi": "10.1002/phar.1612",
@@ -11084,6 +11817,10 @@
    "Holsboer-Trachsler E",
    "Brand S"
   ],
+  "countries": [
+   "IR",
+   "CH"
+  ],
   "date": "2015-06-22",
   "doi": "10.1055/s-0035-1554712",
   "drugs": [],
@@ -11131,6 +11868,9 @@
   "abstract": "PURPOSE OF REVIEW: To examine the clinical and basic studies regarding persistent adverse effects associated with 5α reductase inhibitor treatment for androgenetic alopecia. RECENT FINDINGS: Recent postmarketing reports and a US Food and Drug Administration analysis have documented uncommon persistent sexual and nonsexual side-effects in a subset of younger men who have taken finasteride 1 mg for androgenic alopecia. While the mechanisms of the sexual side-effects in humans is incompletely understood, one study found lower cerebrospinal fluid concentrations of dihydrotestosterone, progesterone, dihydroprogesterone and allopregnanolone, and higher levels of testosterone, 5α-androstane-3α,17β-diol and pregnenolone. Another study found up-regulation of the androgen receptor in the human foreskin with a mean of 5 years after finasteride discontinuation. Studies of erectile dysfunction in finasteride-treated rats showed fewer autophagosomes in smooth muscle on transmission electron microscopy, increased apoptosis, decreased smooth muscle, increased collagen deposition and decreased endothelial nitric oxide synthase. Finally, 5α reductase inhibitors have also been found to alter semen parameters in healthy men. SUMMARY: Multiple animal studies provide a biological basis for many of the persistent effects seen in humans such as erectile dysfunction, depression and decreased alcohol consumption. Prescribers of 5α reductase inhibitors should discuss the potential risks with their patients seeking treatment for androgenetic alopecia.",
   "authors": [
    "Irwig MS"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2015-06",
   "doi": "10.1097/MED.0000000000000158",
@@ -11183,6 +11923,10 @@
    "Csoka AB",
    "Weizman A",
    "Hermesh H"
+  ],
+  "countries": [
+   "IL",
+   "US"
   ],
   "date": "2015-06",
   "doi": "10.1097/JCP.0000000000000300",
@@ -11240,6 +11984,9 @@
    "Fava M",
    "Mischoulon D"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2015-04-14",
   "doi": "10.1155/2015/949036",
   "drugs": [],
@@ -11275,6 +12022,9 @@
    "Härmark L",
    "van Hunsel F",
    "Grundmark B"
+  ],
+  "countries": [
+   "NL"
   ],
   "date": "2015-04",
   "doi": "10.1007/s40264-015-0264-1",
@@ -11327,6 +12077,11 @@
    "Holsboer-Trachsler E",
    "Brand S"
   ],
+  "countries": [
+   "IR",
+   "TH",
+   "CH"
+  ],
   "date": "2015-03-09",
   "doi": "10.2147/NDT.S78696",
   "drugs": [],
@@ -11361,6 +12116,9 @@
   "authors": [
    "Wright JJ",
    "O'Connor KM"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2015-03-06",
   "doi": "10.1016/j.mcna.2015.01.011",
@@ -11413,6 +12171,9 @@
    "Wiersma D",
    "Schoevers RA",
    "Knegtering H"
+  ],
+  "countries": [
+   "NL"
   ],
   "date": "2015-02-25",
   "doi": "10.1093/schbul/sbv001",
@@ -11473,6 +12234,9 @@
    "Sampson A",
    "Baldwin D"
   ],
+  "countries": [
+   "GB"
+  ],
   "date": "2015-01-26",
   "doi": "10.1002/hup.2457",
   "drugs": [],
@@ -11524,6 +12288,9 @@
    "Chen Y",
    "Serenko M",
    "Trivedi MH"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2015-01-11",
   "doi": "10.1007/s00213-014-3839-0",
@@ -11594,6 +12361,9 @@
   "authors": [
    "Waldinger MD"
   ],
+  "countries": [
+   "NL"
+  ],
   "date": "2015",
   "doi": "10.1016/B978-0-444-63247-0.00027-4",
   "drugs": [
@@ -11654,6 +12424,9 @@
    "Trombetta C",
    "Toffoli G"
   ],
+  "countries": [
+   "IT"
+  ],
   "date": "2014-12-09",
   "doi": "10.5301/jbm.5000095",
   "drugs": [
@@ -11710,6 +12483,9 @@
    "Schweitzer DH",
    "Georgiadis J"
   ],
+  "countries": [
+   "NL"
+  ],
   "date": "2014-12-04",
   "doi": "10.1016/j.ejphar.2014.11.031",
   "drugs": [
@@ -11765,6 +12541,9 @@
    "Singh MK",
    "Avram M"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2014-12",
   "doi": "",
   "drugs": [
@@ -11799,6 +12578,9 @@
    "Yim E",
    "Nole KL",
    "Tosti A"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2014-12",
   "doi": "10.1097/MED.0000000000000112",
@@ -11851,6 +12633,9 @@
   "abstract": "",
   "authors": [
    "Irwig MS"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2014-12",
   "doi": "10.1001/jamadermatol.2014.1830",
@@ -11906,6 +12691,10 @@
    "Goldstein A",
    "Olivier B",
    "Tuiten A"
+  ],
+  "countries": [
+   "NL",
+   "US"
   ],
   "date": "2014-11-24",
   "doi": "10.1016/j.ejphar.2014.10.061",
@@ -11975,6 +12764,9 @@
    "Conca A",
    "Catanzariti D"
   ],
+  "countries": [
+   "IT"
+  ],
   "date": "2014-11-18",
   "doi": "10.1055/s-0034-1395515",
   "drugs": [],
@@ -12022,6 +12814,9 @@
    "Rezaie L",
    "Rezaei Payam N",
    "Najafi F"
+  ],
+  "countries": [
+   "IR"
   ],
   "date": "2014-10-30",
   "doi": "10.1016/j.genhosppsych.2014.10.010",
@@ -12082,6 +12877,9 @@
    "Hope J",
    "Culhane C"
   ],
+  "countries": [
+   "AU"
+  ],
   "date": "2014-10-21",
   "doi": "10.1177/1039856214556323",
   "drugs": [
@@ -12127,6 +12925,9 @@
   "abstract": "Vortioxetine (Brintellix(®)) is a serotonin (5-HT) transporter inhibitor that also acts on several 5-HT receptors, such as the 5-HT3 and 5-HT1A receptors. It is approved in the US and the EU for the treatment of adult patients with major depressive disorder (MDD); this article reviews the pharmacological properties of oral vortioxetine and its clinical efficacy and tolerability in these patients. Vortioxetine is generally efficacious in patients with MDD in acute treatment trials (including elderly patients), in a relapse-prevention trial, and in open-label extension trials. It is associated with improved cognitive function in patients with MDD; this does not occur solely via improvement in depressive symptom severity. It is well tolerated, but is associated with significantly increased sexual dysfunction at the highest dosage; however, vortioxetine was shown to improve previous-treatment-emergent sexual dysfunction in patients with well-treated MDD to a greater degree than escitalopram. Vortioxetine extends the available treatment options for patients with MDD, and further investigation into its comparative efficacy versus other antidepressants will allow for more accurate placement among these treatment options.",
   "authors": [
    "Garnock-Jones KP"
+  ],
+  "countries": [
+   "NZ"
   ],
   "date": "2014-09",
   "doi": "10.1007/s40263-014-0195-x",
@@ -12182,6 +12983,9 @@
    "Iluonakhamhe JP",
    "Ponce Martinez C",
    "Schuck AE"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2014-08-22",
   "doi": "10.1517/14740338.2014.951324",
@@ -12245,6 +13049,9 @@
    "Trombetta C",
    "Cauci S"
   ],
+  "countries": [
+   "IT"
+  ],
   "date": "2014-06-24",
   "doi": "10.1371/journal.pone.0100237",
   "drugs": [
@@ -12303,6 +13110,9 @@
    "Ganzer CA",
    "Jacobs AR",
    "Iqbal F"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2014-06-13",
   "doi": "10.1177/1557988314538445",
@@ -12366,6 +13176,9 @@
    "Cavaletti G",
    "Melcangi RC"
   ],
+  "countries": [
+   "IT"
+  ],
   "date": "2014-04-06",
   "doi": "10.1016/j.jsbmb.2014.03.012",
   "drugs": [
@@ -12420,6 +13233,10 @@
    "Suzuki T",
    "Mimura M"
   ],
+  "countries": [
+   "JP",
+   "CA"
+  ],
   "date": "2014-01-27",
   "doi": "10.1155/2014/784671",
   "drugs": [
@@ -12456,6 +13273,9 @@
   "abstract": "INTRODUCTION: Recent studies have reported persistent sexual and nonsexual adverse effects associated with the 5α-reductase inhibitor finasteride. AIMS: The first aim was to review the clinical studies of persistent sexual and nonsexual adverse effects associated with finasteride in younger men who took the medication for treatment of male pattern hair loss. The second aim was to place these findings into context with what is known from basic and clinical studies about the hormones and neurosteroids affected by finasteride. METHODS: Relevant published literature on the topic was reviewed. Clinical symptomatology in humans was correlated with findings from rodent models to investigate possible underlying mechanisms. MAIN OUTCOME MEASURES: Persistent sexual and nonsexual adverse effects were summarized. RESULTS: Two clinical studies have described persistent side effects associated with finasteride use in otherwise healthy younger men. The sexual side effects are typically present in multiple domains that include erectile dysfunction, low libido, and decreased orgasms. Erectile dysfunction may be related to low levels of dihydrotestosterone, which has been shown to be an important androgen in both human and animal studies. Nonsexual side effects include depression and decreased alcohol consumption that are linked to the neurosteroid allopregnanolone in both human and animal studies. Three men with persistent side effects associated with finasteride were found to have lower plasma and cerebrospinal fluid levels of several neurosteroids. CONCLUSIONS: Persistent adverse effects of finasteride in younger men include erectile dysfunction, low libido, lack of orgasms, depression, and decreased alcohol consumption. One study has found lower levels of several neurosteroids in this population. Out of the various persistent side effects, erectile dysfunction and decreased alcohol consumption have been the most studied in animal models. Further research is needed on who is susceptible to the persistent adverse side effects of finasteride and on the underlying mechanisms of the medication. Irwig MS. Persistent sexual and non-sexual adverse effects of finasteride in younger men. Sex Med Rev 2014;2:24-35.",
   "authors": [
    "Irwig MS"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2014-01",
   "doi": "10.1002/smrj.19",
@@ -12500,6 +13320,9 @@
    "Jacobsen PL",
    "Chen Y",
    "Simon JS"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2014-01",
   "doi": "10.1111/ijcp.12328",
@@ -12568,6 +13391,9 @@
    "Chong MY",
    "Lee Y"
   ],
+  "countries": [
+   "TW"
+  ],
   "date": "2014",
   "doi": "10.1097/WNF.0000000000000040",
   "drugs": [],
@@ -12621,6 +13447,10 @@
    "Healy D",
    "Mangin D"
   ],
+  "countries": [
+   "GB",
+   "CA"
+  ],
   "date": "2014",
   "doi": "10.3233/JRS-140617",
   "drugs": [
@@ -12672,6 +13502,7 @@
    "Ekhart GC",
    "van Puijenbroek EP"
   ],
+  "countries": [],
   "date": "2014",
   "doi": "",
   "drugs": [],
@@ -12726,6 +13557,9 @@
    "Walter M",
    "Metzger CD",
    "Abler B"
+  ],
+  "countries": [
+   "DE"
   ],
   "date": "2013-12-11",
   "doi": "10.1016/j.pbb.2013.12.003",
@@ -12782,6 +13616,9 @@
    "Segraves RT",
    "Balon R"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2013-11-15",
   "doi": "10.1016/j.pbb.2013.11.003",
   "drugs": [],
@@ -12837,6 +13674,11 @@
    "Kapfhammer HP",
    "Conca A"
   ],
+  "countries": [
+   "IT",
+   "DE",
+   "AT"
+  ],
   "date": "2013-11-12",
   "doi": "10.1055/s-0033-1358683",
   "drugs": [],
@@ -12880,6 +13722,10 @@
    "Albayrak Y",
    "Hashimoto K"
   ],
+  "countries": [
+   "TR",
+   "JP"
+  ],
   "date": "2013-10-24",
   "doi": "10.4306/pi.2013.10.4.417",
   "drugs": [
@@ -12921,6 +13767,10 @@
    "Millan MJ",
    "Waldinger MD",
    "Oosting RS"
+  ],
+  "countries": [
+   "NL",
+   "FR"
   ],
   "date": "2013-10-12",
   "doi": "10.1016/j.pbb.2013.10.004",
@@ -12993,6 +13843,9 @@
    "Bavle AD",
    "Kumar GM"
   ],
+  "countries": [
+   "IN"
+  ],
   "date": "2013-10",
   "doi": "10.4103/0253-7176.122249",
   "drugs": [
@@ -13032,6 +13885,9 @@
   "abstract": "RATIONALE: It has been hypothesized that selective serotonin reuptake inhibitor (SSRI)-induced sexual dysfunction can occur more frequently in patients with higher central serotonergic activity, and that this higher serotonergic activity can induce inhibition of sexual desire, ejaculation, and orgasm. Thus, the aim of this study was to determine the relationship between SSRI-induced sexual dysfunction and increased serotonin. METHOD: Event-related potentials for the loudness dependence of auditory evoked potentials (LDAEP) were measured in 46 patients at a single time point. The subjects' scores on the Hamilton Depression Rating Scale and Antidepressant Side-Effect Checklist were also determined by the investigators at the same time point. All patients had received SSRI monotherapy. RESULTS: Overall, 37 % (17/46) of the patients experienced some form of SSRI-induced sexual dysfunction: lack of sexual desire, impotence, orgasm, and menstrual abnormality or mastalgia were experienced by 21.7, 8.3, 15.2, and 20.6 % of the patients, respectively. The subjects were thus divided into two groups-those with and without sexual dysfunction-and their data were compared. There was a tendency for the LDAEP to be lower in the group with sexual dysfunction (1.04 ± 0.77 μV) than the group without sexual dysfunction (1.45 ± 0.86 μV), although the difference was not statistically significant (p = 0.086). Furthermore, the distribution of the frequency of SSRI-induced sexual dysfunction differed marginally significantly between patients with low and high LDAEP, dichotomized according to the median LDAEP on the Cz electrode (χ (2) = 3.664, p = 0.056). CONCLUSIONS: There was a relatively high frequency of SSRI-induced sexual dysfunction in patients with low LDAEP.",
   "authors": [
    "Park YM"
+  ],
+  "countries": [
+   "KR"
   ],
   "date": "2013-09-05",
   "doi": "10.1007/s00213-013-3265-8",
@@ -13092,6 +13948,9 @@
    "Rizvi SJ",
    "Kennedy SH"
   ],
+  "countries": [
+   "CA"
+  ],
   "date": "2013-09",
   "doi": "10.1503/jpn.130076",
   "drugs": [],
@@ -13137,6 +13996,9 @@
    "Calabrese D",
    "Piazza F",
    "Cavaletti G"
+  ],
+  "countries": [
+   "IT"
   ],
   "date": "2013-07-24",
   "doi": "10.1111/jsm.12269",
@@ -13195,6 +14057,9 @@
    "Gupta AK",
    "Charrette A"
   ],
+  "countries": [
+   "CA"
+  ],
   "date": "2013-07-05",
   "doi": "10.3109/09546634.2013.813011",
   "drugs": [
@@ -13252,6 +14117,9 @@
    "Auriche P",
    "Drame M"
   ],
+  "countries": [
+   "FR"
+  ],
   "date": "2013-07",
   "doi": "10.1007/s40264-013-0069-z",
   "drugs": [
@@ -13307,6 +14175,9 @@
   "authors": [
    "Irwig MS"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2013-06-13",
   "doi": "10.1111/acer.12177",
   "drugs": [
@@ -13360,6 +14231,9 @@
    "Lubin J",
    "Chukwujekwu C",
    "Hawton K"
+  ],
+  "countries": [
+   "GB"
   ],
   "date": "2013-05-31",
   "doi": "10.1002/14651858.CD003382.pub3",
@@ -13432,6 +14306,9 @@
    "Chen KC",
    "Yang YK"
   ],
+  "countries": [
+   "TW"
+  ],
   "date": "2013-04-29",
   "doi": "10.1016/j.genhosppsych.2013.03.015",
   "drugs": [],
@@ -13483,6 +14360,9 @@
    "Pedersen R",
    "Dorries KM",
    "Ninan PT"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2013-04",
   "doi": "10.1097/NMD.0b013e318288d298",
@@ -13552,6 +14432,9 @@
    "Jimenez-Arriero MA",
    "Rodriguez-Jimenez R"
   ],
+  "countries": [
+   "ES"
+  ],
   "date": "2013-03-01",
   "doi": "",
   "drugs": [
@@ -13608,6 +14491,7 @@
    "Canguven O",
    "Talib RA"
   ],
+  "countries": [],
   "date": "2013-02-19",
   "doi": "10.1111/jsm.12089",
   "drugs": [
@@ -13650,6 +14534,10 @@
    "Baldwin DS",
    "Palazzo MC",
    "Masdrakis VG"
+  ],
+  "countries": [
+   "GB",
+   "ZA"
   ],
   "date": "2013-02-04",
   "doi": "10.1155/2013/256841",
@@ -13694,6 +14582,9 @@
    "Trivedi M",
    "Fava M",
    "Mischoulon D"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2013-02",
   "doi": "",
@@ -13759,6 +14650,9 @@
    "Jacobsen PL",
    "Chen Y"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2013-01-17",
   "doi": "10.1185/03007995.2012.761600",
   "drugs": [
@@ -13817,6 +14711,9 @@
    "Madruga-Garrido M",
    "Mir P"
   ],
+  "countries": [
+   "ES"
+  ],
   "date": "2013",
   "doi": "10.1016/B978-0-12-411546-0.00016-0",
   "drugs": [],
@@ -13865,6 +14762,7 @@
    "Martinotti G",
    "Di Giannantonio M"
   ],
+  "countries": [],
   "date": "2013",
   "doi": "10.1176/appi.neuropsych.12030069",
   "drugs": [
@@ -13916,6 +14814,9 @@
    "Park YW",
    "Kim Y",
    "Lee JH"
+  ],
+  "countries": [
+   "KR"
   ],
   "date": "2012-12-27",
   "doi": "10.5534/wjmh.2012.30.3.153",
@@ -13969,6 +14870,9 @@
    "Soares-Weiser K",
    "Maayan N",
    "Berner MM"
+  ],
+  "countries": [
+   "DE"
   ],
   "date": "2012-11-14",
   "doi": "10.1002/14651858.CD003546.pub3",
@@ -14037,6 +14941,9 @@
    "Belanger S",
    "Patten S"
   ],
+  "countries": [
+   "CA"
+  ],
   "date": "2012-10",
   "doi": "",
   "drugs": [],
@@ -14077,6 +14984,9 @@
    "Focht K",
    "Musgnung J",
    "Fayyad R"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2012-08-20",
   "doi": "10.1111/j.1743-6109.2012.02899.x",
@@ -14130,6 +15040,9 @@
   "abstract": "OBJECTIVE: Finasteride, a commonly prescribed medication for male pattern hair loss, has recently been associated with persistent sexual side effects. In addition, depression has recently been added to the product labeling of Propecia (finasteride 1 mg). Finasteride reduces the levels of several neuroactive steroids linked to sexual function and depression. This study assesses depressive symptoms and suicidal thoughts in former users of finasteride who developed persistent sexual side effects despite the discontinuation of finasteride. METHOD: In 2010-2011, former users of finasteride (n = 61) with persistent sexual side effects for ≥ 3 months were administered standardized interviews that gathered demographic information, medical and psychiatric histories, and information on medication use, sexual function, and alcohol consumption. All former users were otherwise healthy men with no baseline sexual dysfunction, chronic medical conditions, current or past psychiatric conditions, or use of oral prescription medications before or during finasteride use. A control group of men (n = 29), recruited from the community, had male pattern hair loss but had never used finasteride and denied any history of psychiatric conditions or use of psychiatric medications. The primary outcomes were the prevalence of depressive symptoms and the prevalence of suicidal thoughts as determined by the Beck depression inventory II (BDI-II); all subjects self-administered this questionnaire at the time of the interview or up to 10 months later. RESULTS: Rates of depressive symptoms (BDI-II score ≥ 14) were significantly higher in the former finasteride users (75%; 46/61) as compared to the controls (10%; 3/29) (P < .0001). Moderate or severe depressive symptoms (BDI-II score ≥ 20) were present in 64% (39/61) of the finasteride group and 0% of the controls. Suicidal thoughts were present in 44% (27/61) of the former finasteride users and in 3% (1/29) of the controls (P < .0001). CONCLUSIONS: Clinicians and potential users of finasteride should be aware of the potential risk of depressive symptoms and suicidal thoughts. The preliminary findings of this study warrant further research with controlled studies.",
   "authors": [
    "Irwig MS"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2012-08-07",
   "doi": "10.4088/JCP.12m07887",
@@ -14186,6 +15099,9 @@
    "Hassell J",
    "Uphouse L"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2012-07-23",
   "doi": "10.1016/j.bbr.2012.07.029",
   "drugs": [
@@ -14236,6 +15152,9 @@
   "abstract": "INTRODUCTION: Finasteride has been associated with sexual side effects that may persist despite discontinuation of the medication. In a clinical series, 20% of subjects with male pattern hair loss reported persistent sexual dysfunction for ≥6 years, suggesting the possibility that the dysfunction may be permanent. These subjects also reported a wide range of symptoms including changes in cognition, ejaculate quality, and genital sensation. Other medications have been associated with irreversible neurological effects, such as phenothiazines with tardive dyskinesias. AIM: To prospectively study whether the persistent sexual side effects associated with finasteride resolve or endure over time. METHODS: Subjects (N = 54) with persistent sexual side effects associated with finasteride were reassessed after 9-16 months (mean 14 months). All subjects were otherwise healthy young men without any baseline sexual dysfunction, medical conditions, psychiatric conditions, or use of oral prescription medications prior to taking finasteride for male pattern hair loss. MAIN OUTCOME MEASURE: Scores from the Arizona Sexual Experience Scale (ASEX). RESULTS: The participation rate was 81%. At reassessment persistent sexual side effects continued to be present in 96% of subjects. According to the ASEX scores, 89% of subjects met the definition of sexual dysfunction. Neither the length of finasteride use nor the duration of the sexual side effects correlated to changes in scores of sexual dysfunction. CONCLUSION: In most men who developed persistent sexual side effects (≥3 months) despite the discontinuation of finasteride, the sexual dysfunction continued for many months or years. Although several rat studies have shown detrimental changes to erectile function caused by 5 alpha reductase inhibitors, the persistent nature of these changes is an area of active research. Prescribers of finasteride and men contemplating its use should be made aware of the potential adverse medication effects.",
   "authors": [
    "Irwig MS"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2012-07-12",
   "doi": "10.1111/j.1743-6109.2012.02846.x",
@@ -14292,6 +15211,9 @@
    "Ko YH",
    "Han C",
    "Joe SH"
+  ],
+  "countries": [
+   "KR"
   ],
   "date": "2012-07",
   "doi": "10.1097/YIC.0b013e328351c8c4",
@@ -14368,6 +15290,9 @@
    "Chiang KT",
    "Su HC"
   ],
+  "countries": [
+   "TW"
+  ],
   "date": "2012-05-21",
   "doi": "10.1111/j.1743-6109.2012.02769.x",
   "drugs": [
@@ -14424,6 +15349,9 @@
    "Moline J",
    "Ellingrod VL"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2012-04-24",
   "doi": "10.1016/j.psychres.2012.03.048",
   "drugs": [],
@@ -14477,6 +15405,9 @@
    "Bell RJ",
    "Davis SR"
   ],
+  "countries": [
+   "AU"
+  ],
   "date": "2012-04-19",
   "doi": "10.3109/13697137.2012.658461",
   "drugs": [],
@@ -14526,6 +15457,9 @@
    "Zhang ZJ",
    "Li L",
    "Reynolds GP"
+  ],
+  "countries": [
+   "CN"
   ],
   "date": "2012-04-13",
   "doi": "10.1371/journal.pone.0033247",
@@ -14578,6 +15512,7 @@
   "authors": [
    "Uribe JF"
   ],
+  "countries": [],
   "date": "2012-03-16",
   "doi": "10.1111/j.1743-6109.2012.02676.x",
   "drugs": [],
@@ -14624,6 +15559,9 @@
    "Razzouk D",
    "Nunes SO",
    "Mari Jde J"
+  ],
+  "countries": [
+   "BR"
   ],
   "date": "2012",
   "doi": "10.1080/0092623X.2011.606883",
@@ -14691,6 +15629,9 @@
    "Rizvi SJ",
    "Kennedy SH"
   ],
+  "countries": [
+   "ES"
+  ],
   "date": "2011-11-21",
   "doi": "10.1002/hup.1243",
   "drugs": [
@@ -14748,6 +15689,9 @@
    "Patten S",
    "Canadian Alliance for Monitoring Effectiveness and Safety of Antipsychotics in Children (CAMESA) guideline group"
   ],
+  "countries": [
+   "CA"
+  ],
   "date": "2011-11",
   "doi": "",
   "drugs": [],
@@ -14791,6 +15735,9 @@
    "Khaled M",
    "Dossenbach M",
    "Raskin J"
+  ],
+  "countries": [
+   "MX"
   ],
   "date": "2011-11",
   "doi": "10.3109/13651501.2011.590209",
@@ -14844,6 +15791,9 @@
   "abstract": "Long-term antidepressant treatment success should be viewed as the result of the cumulative effects of treatment at each stage of major depressive disorder (MDD), and as a balance between efficacy and tolerability/safety. Depression is a heterogeneous disorder and different mechanisms of action of different antidepressants probably capitalize on this response heterogeneity. Results from clinical trials with agomelatine, a melatonergic receptor agonist (MT(1)/MT(2)) and 5HT(2C) receptor antagonist, have shown that it is efficacious in both the acute phase and the continuation phase of treatment of depression. Agomelatine's efficacy is observed in different depressive symptom clusters (core depression symptoms, sleep symptoms, anxiety, retardation, somatic symptoms, and work and activities). Active comparator trials show at least comparable efficacy with other antidepressants (paroxetine, venlafaxine, sertraline, fluoxetine) and efficacy has also been demonstrated in severe depression and in treating anxiety symptoms associated with major depression. The tolerability profile shows some clinically significant advantages especially in the lower incidence of treatment emergent sexual dysfunction and of weight gain, two adverse events experienced by patients as most bothersome. Transient aminotransferase elevations without clinical signs of liver damage have been observed more frequently than with placebo (1.1% versus 0.7%), and a hepatic monitoring schedule is therefore recommended.",
   "authors": [
    "Demyttenaere K"
+  ],
+  "countries": [
+   "BE"
   ],
   "date": "2011-08-10",
   "doi": "10.1016/j.euroneuro.2011.07.004",
@@ -14899,6 +15849,9 @@
    "Avasthi A",
    "Grover S"
   ],
+  "countries": [
+   "IN"
+  ],
   "date": "2011-08",
   "doi": "10.1097/JCP.0b013e3182227e78",
   "drugs": [],
@@ -14950,6 +15903,9 @@
   "authors": [
    "Lerner V",
    "Miodownik C"
+  ],
+  "countries": [
+   "IL"
   ],
   "date": "2011-08",
   "doi": "10.1007/s11920-011-0202-6",
@@ -15003,6 +15959,9 @@
    "Atmaca M",
    "Korkmaz S"
   ],
+  "countries": [
+   "TR"
+  ],
   "date": "2011-07",
   "doi": "10.4103/0253-7613.83122",
   "drugs": [
@@ -15041,6 +16000,7 @@
   "authors": [
    "Goldstein I"
   ],
+  "countries": [],
   "date": "2011-07",
   "doi": "10.1111/j.1743-6109.2011.02368.x",
   "drugs": [],
@@ -15088,6 +16048,9 @@
    "Metzger C",
    "Walter M",
    "Stingl J"
+  ],
+  "countries": [
+   "DE"
   ],
   "date": "2011-05-04",
   "doi": "10.1038/npp.2011.66",
@@ -15158,6 +16121,9 @@
    "Jian H",
    "Dossenbach M"
   ],
+  "countries": [
+   "MX"
+  ],
   "date": "2011-04-26",
   "doi": "10.3109/13651501.2011.572169",
   "drugs": [
@@ -15211,6 +16177,9 @@
    "Paramel A",
    "Sharma G"
   ],
+  "countries": [
+   "IN"
+  ],
   "date": "2011-04",
   "doi": "10.4103/0976-500X.81913",
   "drugs": [
@@ -15255,6 +16224,9 @@
   "authors": [
    "Irwig MS",
    "Kolukula S"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2011-03-18",
   "doi": "10.1111/j.1743-6109.2011.02255.x",
@@ -15310,6 +16282,9 @@
    "Shyu I",
    "Alpert JE",
    "Papakostas GI"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2011-03-12",
   "doi": "10.1016/j.eurpsy.2011.01.003",
@@ -15369,6 +16344,9 @@
    "Kobaner M",
    "Alma E",
    "Saygılı M"
+  ],
+  "countries": [
+   "TR"
   ],
   "date": "2011-02-12",
   "doi": "10.1016/j.urology.2010.12.036",
@@ -15434,6 +16412,9 @@
    "Conti P",
    "Di Giannantonio M"
   ],
+  "countries": [
+   "IT"
+  ],
   "date": "2011-02",
   "doi": "10.2174/187152711794488674",
   "drugs": [],
@@ -15484,6 +16465,9 @@
    "Diaz VA",
    "Gonsalves WC",
    "Carek PJ"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2011",
   "doi": "10.2190/PM.42.1.e",
@@ -15550,6 +16534,9 @@
   "authors": [
    "Kennedy S"
   ],
+  "countries": [
+   "CA"
+  ],
   "date": "2010-10",
   "doi": "10.1111/j.1743-6109.2010.01938.x",
   "drugs": [
@@ -15613,6 +16600,9 @@
    "Prieto N",
    "Spanish Working Group for the Study of Psychotropic-Related Sexual Dysfunction"
   ],
+  "countries": [
+   "ES"
+  ],
   "date": "2010-10",
   "doi": "10.1111/j.1743-6109.2010.01709.x",
   "drugs": [
@@ -15671,6 +16661,9 @@
    "Nash M",
    "Lynch AM"
   ],
+  "countries": [
+   "IE"
+  ],
   "date": "2010-09-09",
   "doi": "10.2147/DHPS.S7634",
   "drugs": [],
@@ -15711,6 +16704,9 @@
    "Ray LA",
    "Heydari A",
    "Zorick T"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2010-09",
   "doi": "10.1111/j.1465-3362.2010.00185.x",
@@ -15764,6 +16760,9 @@
    "Kennedy SH",
    "Rizvi SJ"
   ],
+  "countries": [
+   "CA"
+  ],
   "date": "2010-06",
   "doi": "10.2165/11534420-000000000-00000",
   "drugs": [
@@ -15813,6 +16812,9 @@
    "Dean CE",
    "Niculescu AB",
    "Lohr JB"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2010-04-09",
   "doi": "10.1016/j.psychres.2009.07.005",
@@ -15870,6 +16872,7 @@
    "Baldwin DS",
    "Lopes AT"
   ],
+  "countries": [],
   "date": "2010-03",
   "doi": "10.12968/hmed.2010.71.3.46979",
   "drugs": [],
@@ -15916,6 +16919,9 @@
    "Lee CT",
    "Jun TY"
   ],
+  "countries": [
+   "KR"
+  ],
   "date": "2010-02-08",
   "doi": "10.4306/pi.2010.7.1.55",
   "drugs": [
@@ -15958,6 +16964,9 @@
   "abstract": "A significant number of patients undergoing treatment with selective serotonin reuptake inhibitors (SSRIs) report sexual dysfunction. SSRI-induced sexual dysfunction adversely affects quality of life and patient adherence to and compliance with treatment regimens. This trial examined the efficacy and safety of adjunctive bupropion in the treatment of SSRI-induced female sexual dysfunction. Sexual function was assessed by using the sexual function domains of the Female Sexual Function Index (primary efficacy outcome measure) and the Clinical Global Impression Scale adapted for sexual function (secondary efficacy outcome measure). End point treatment satisfaction was assessed using a Visual Analog Scale. A total of 218 women (25-45 years old) with SSRI-induced sexual dysfunction were randomized to receive 12 weeks of double-blind fixed dosed treatment with bupropion sustained release 150 mg b.i.d. (n = 109) or placebo (n = 109). The mean (SD) for Female Sexual Function Index total score was higher in the bupropion sustained release group (25.9 (5.12), 95% confidence interval (CI) 22.2-29.4) than in the placebo group (17.2 (4.9), 95% CI 15.8-20.1) (p = 0.001). Mean (SD) Clinical Global Impression Scale score for the bupropion group (2.4 (0.6), 95% CI 2.0-3.6) was significantly lower than that for the placebo group (4.2 (0.8), 95% CI 3.4-5.4) (p = 0.001). At the end of the trial the mean (SD) scores for desire (4.1 (0.7), 95% CI 3.5-4.8) (p = 0.001), arousal (4.4 (0.6), 95% CI 3.7-4.8) (p = 0.01), lubrication (4.4 (0.4), 95% CI 3.3-4.8) (p = 0.001), orgasm (4.4 (0.5), 95% CI 3.7-4.7) (p = 0.001), and satisfaction (4.2 (0.7), 95% CI 3.4-4.8) (p = 0.001) were significantly higher in the bupropion group. The highest improvement was observed in sexual desire, followed by lubrication. Compared with baseline, desire and lubrication domains increased by 86.4% (95% CI 64.9-102.2%, p = 0.001) and 69.2% (95% CI 44.7-82.6%, p = 0.001) in the bupropion group. Adjunctive treatment with bupropion sustained release during a 12-week period significantly improved key aspects of sexual function in women with SSRI-induced sexual dysfunction.",
   "authors": [
    "Safarinejad MR"
+  ],
+  "countries": [
+   "IR"
   ],
   "date": "2010-01-15",
   "doi": "10.1177/0269881109351966",
@@ -16017,6 +17026,9 @@
   "authors": [
    "Serretti A",
    "Chiesa A"
+  ],
+  "countries": [
+   "IT"
   ],
   "date": "2009-06",
   "doi": "10.1097/JCP.0b013e3181a5233f",
@@ -16086,6 +17098,9 @@
    "Schechter LE",
    "Rosenzweig-Lipson S"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2009-05-13",
   "doi": "10.1017/S1461145709000406",
   "drugs": [
@@ -16152,6 +17167,9 @@
    "Forti G",
    "Maggi M"
   ],
+  "countries": [
+   "IT"
+  ],
   "date": "2009-05",
   "doi": "10.1111/j.1743-6109.2009.01248.x",
   "drugs": [],
@@ -16206,6 +17224,9 @@
    "Ellingrod VL",
    "Akroush M",
    "Moline J"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2009-04",
   "doi": "10.1002/hup.1006",
@@ -16266,6 +17287,9 @@
    "Hogue SL",
    "Fehnel SE",
    "Baldwin DS"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2009-03-27",
   "doi": "10.1177/0269881109102779",
@@ -16328,6 +17352,7 @@
    "Farnsworth KD",
    "Dinsmore WW"
   ],
+  "countries": [],
   "date": "2009-01",
   "doi": "10.1258/ijsa.2008.008402",
   "drugs": [],
@@ -16368,6 +17393,9 @@
   "abstract": "Depression and antidepressant therapy have been associated with sexual dysfunction. Studies report wide discrepancies with regard to frequency, gender, and quality of sexual dysfunction. Although sexual side effects are a common reason for non-compliance with medication, information on impairment of sexuality in psychiatric patients is rare. The impact of antidepressant- induced sexual dysfunction is substantial and negatively affects quality of life, self-esteem, mood, and relationship with partner. Sexual side effects resulting from serotonin specific reuptake inhibitors use may be mediated by a number of central and peripheral mechanisms. Some antidepressants such as Bupropion, mirtazapine, and moclobemide have a sexual tolerability profile significantly better than SSRIs, especially escitalopram, paroxetine, venlafaxine, sertraline, or fluoxetine. There are some possibilities for treatment of anti-depressant induced sexual dysfunctions such as waiting for spontaneous remission, reducing the dosage level, substituting the offending drug with other antidepressants, drug holidays, or administration of a phosphodiesterase- 5-inhibitor. These side-effects are increasingly used therapeutically in the context of the common male sexual dysfunction ejaculatio praecox. For this indication short-acting SSRI;s are available.",
   "authors": [
    "Kinzl JF"
+  ],
+  "countries": [
+   "AT"
   ],
   "date": "2009",
   "doi": "",
@@ -16442,6 +17470,9 @@
    "Ciccone P",
    "Patkar AA"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2009",
   "doi": "10.1097/WNF.0b013e31817e559b",
   "drugs": [],
@@ -16501,6 +17532,9 @@
    "Kotler M",
    "Weizman A"
   ],
+  "countries": [
+   "IL"
+  ],
   "date": "2009",
   "doi": "10.1097/WNF.0B013E31816D1CDC",
   "drugs": [
@@ -16558,6 +17592,7 @@
   "authors": [
    "Harinstein L"
   ],
+  "countries": [],
   "date": "2008-11-26",
   "doi": "10.1001/jama.2008.692",
   "drugs": [],
@@ -16607,6 +17642,7 @@
    "Wu K",
    "Fan D"
   ],
+  "countries": [],
   "date": "2008-11-26",
   "doi": "10.1001/jama.2008.693",
   "drugs": [],
@@ -16655,6 +17691,9 @@
    "Chen ZX",
    "Wang HQ",
    "Jin WD"
+  ],
+  "countries": [
+   "CN"
   ],
   "date": "2008-10",
   "doi": "",
@@ -16707,6 +17746,7 @@
    "Bressan RA",
    "Mari Jde J"
   ],
+  "countries": [],
   "date": "2008-09",
   "doi": "10.1590/s1516-44462008000300022",
   "drugs": [],
@@ -16747,6 +17787,9 @@
   "abstract": "PURPOSE: To evaluate endocrine profile and hypothalamic-pituitary-testis (HPT) axis in male depressed patients with selective serotonin reuptake inhibitor (SSRI)-induced sexual dysfunction (SDF). MATERIALS AND METHODS: Eighty-six fertile depressed male patients with SSRI-induced SDF, aged 18 to 50 years, were enrolled in the study (group 1). Sixty-two age-matched depressed fertile patients who currently receive one of the SSRIs but without SDF (group 2), and 68 age-matched healthy fertile men who had never received a psychiatric diagnosis (group 3) served as controls. Pretreatment evaluation included history and physical examination and International Index of Erectile Function. Two blood samples were drawn from each subject at 20-minute intervals for the determination of the resting levels of the following hormones: luteinizing hormone (LH), follicle-stimulating hormone (FSH), testosterone, prolactin, and estradiol. The HPT axis was also assessed using the gonadotropin-releasing hormone test. RESULTS: The prevalence of hormonal abnormalities in groups 1, 2, and 3 were 83.7% (72), 51.6% (32), and 11.8% (7), respectively (P = 0.001 vs group 1 and 0.007 vs group 2). Compared with normal controls, the subjects taking SSRIs had significantly lower serum levels of LH, FSH, and testosterone. In addition, there were significantly decreased LH and FSH responses to gonadotropin-releasing hormone test in groups 1 and 2 compared with normal controls. Of patients in groups 1 and 2, 68 (79.1%) and 27 (43.5%) had elevated serum levels of prolactin (P = 0.0001 vs group 1 and 0.001 vs group 2). CONCLUSIONS: Most depressed subjects taking SSRIs with and without SDF had diminished HPT axis function. This should be replicated in further studies.",
   "authors": [
    "Safarinejad MR"
+  ],
+  "countries": [
+   "IR"
   ],
   "date": "2008-08",
   "doi": "10.1097/JCP.0b013e31817e6f80",
@@ -16810,6 +17853,9 @@
    "Debattista C",
    "Paine S"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2008-07-23",
   "doi": "10.1001/jama.300.4.395",
   "drugs": [],
@@ -16869,6 +17915,9 @@
    "Rizvi S",
    "Fulton K",
    "Rasmussen J"
+  ],
+  "countries": [
+   "CA"
   ],
   "date": "2008-06",
   "doi": "10.1097/JCP.0b013e318172b48c",
@@ -16934,6 +17983,9 @@
    "Andrews D",
    "Perich T"
   ],
+  "countries": [
+   "AU"
+  ],
   "date": "2008-06",
   "doi": "10.1080/00048670802050538",
   "drugs": [
@@ -16994,6 +18046,9 @@
    "Uzun O",
    "Ozgen F",
    "Ozsahin A"
+  ],
+  "countries": [
+   "TR"
   ],
   "date": "2008-06",
   "doi": "10.1002/hup.929",
@@ -17057,6 +18112,9 @@
    "Sträter B",
    "Kühn KU"
   ],
+  "countries": [
+   "DE"
+  ],
   "date": "2008-05-07",
   "doi": "10.1111/j.1743-6109.2008.00859.x",
   "drugs": [
@@ -17118,6 +18176,9 @@
   "authors": [
    "Nurnberg HG"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2008-02",
   "doi": "10.1358/dot.2008.44.2.1191059",
   "drugs": [],
@@ -17163,6 +18224,9 @@
    "Csoka AB",
    "Bahrick A",
    "Mehtonen OP"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2008-01",
   "doi": "10.1111/j.1743-6109.2007.00630.x",
@@ -17232,6 +18296,9 @@
    "Fava M",
    "Mischoulon D"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2008",
   "doi": "10.1111/j.1755-5949.2008.00052.x",
   "drugs": [],
@@ -17291,6 +18358,9 @@
   "authors": [
    "Zemishlany Z",
    "Weizman A"
+  ],
+  "countries": [
+   "IL"
   ],
   "date": "2008",
   "doi": "10.1159/000126626",
@@ -17359,6 +18429,7 @@
    "Hettema JM",
    "Ross DE"
   ],
+  "countries": [],
   "date": "2007-11",
   "doi": "10.4088/jcp.v68n1124e",
   "drugs": [
@@ -17412,6 +18483,9 @@
    "Komborozos A",
    "Kontaxakis V"
   ],
+  "countries": [
+   "GR"
+  ],
   "date": "2007-10",
   "doi": "",
   "drugs": [
@@ -17453,6 +18527,9 @@
    "Sukoff Rizzo SJ",
    "Schechter LE",
    "Rosenzweig-Lipson S"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2007-09-16",
   "doi": "10.1007/s00213-007-0924-7",
@@ -17518,6 +18595,9 @@
   "authors": [
    "Haberfellner EM"
   ],
+  "countries": [
+   "AT"
+  ],
   "date": "2007-09",
   "doi": "10.1055/s-2007-985881",
   "drugs": [],
@@ -17561,6 +18641,9 @@
    "Donaldson K",
    "Shaw B",
    "Smithers A"
+  ],
+  "countries": [
+   "GB"
   ],
   "date": "2007-08-22",
   "doi": "10.1177/0269881107078490",
@@ -17620,6 +18703,9 @@
    "Prakash A",
    "Mallinckrodt C",
    "Wohlreich M"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2007-07",
   "doi": "10.1111/j.1743-6109.2007.00520.x",
@@ -17683,6 +18769,9 @@
    "Greist JH",
    "Clayton AH"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2007-04",
   "doi": "10.4088/jcp.v68n0406",
   "drugs": [
@@ -17737,6 +18826,9 @@
    "Berner MM",
    "Hagen M",
    "Kriston L"
+  ],
+  "countries": [
+   "DE"
   ],
   "date": "2007-01-24",
   "doi": "10.1002/14651858.CD003546.pub2",
@@ -17799,6 +18891,9 @@
    "Chilton M",
    "Bertone F"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2007",
   "doi": "10.1080/10401230601163535",
   "drugs": [],
@@ -17856,6 +18951,9 @@
    "Goldstein I",
    "Kellner CH"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2006-12",
   "doi": "10.1097/01.yct.0000244247.33038.26",
   "drugs": [],
@@ -17901,6 +18999,9 @@
   "abstract": "Sexual dysfunction is a common side effect of most antidepressants. Lower rates are reported with some newer agents such as reboxetine and bupropion. The evidence base for its management is limited but growing, with most approaches only tested in a small number of trials. Available strategies include watchful waiting, the use of short drug holidays, and a change of antidepressant. Many specific antidotes have been trialed but with lack of convincing benefit in most cases. However, where antidepressants cause erectile dysfunction, the use of sildenafil has the largest and most consistent evidence base.",
   "authors": [
    "Taylor MJ"
+  ],
+  "countries": [
+   "GB"
   ],
   "date": "2006-12",
   "doi": "10.1007/s11920-006-0047-6",
@@ -17958,6 +19059,7 @@
    "Hagen M",
    "Kriston L"
   ],
+  "countries": [],
   "date": "2006-10",
   "doi": "10.4088/jcp.v67n1024a",
   "drugs": [],
@@ -18012,6 +19114,9 @@
    "Costa AM",
    "Lima MS",
    "Mari Jde J"
+  ],
+  "countries": [
+   "BR"
   ],
   "date": "2006-09-07",
   "doi": "10.1590/s1516-31802006000500012",
@@ -18072,6 +19177,9 @@
   "authors": [
    "Balon R"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2006-09",
   "doi": "10.1176/ajp.2006.163.9.1504",
   "drugs": [],
@@ -18117,6 +19225,9 @@
   "authors": [
    "Stimmel GL",
    "Gutierrez MA"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2006-08",
   "doi": "10.1017/s1092852900026730",
@@ -18173,6 +19284,9 @@
    "Hensley PL",
    "Paine S"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2006-07-27",
   "doi": "10.1038/sj.ijir.3901502",
   "drugs": [],
@@ -18225,6 +19339,9 @@
    "Goldmeier D",
    "Leiblum SR"
   ],
+  "countries": [
+   "GB"
+  ],
   "date": "2006-04",
   "doi": "10.1258/095646206776253480",
   "drugs": [],
@@ -18272,6 +19389,9 @@
    "Greene AL",
    "Cohen NL",
    "Rafi-Tari S"
+  ],
+  "countries": [
+   "CA"
   ],
   "date": "2006-03",
   "doi": "10.1177/070674370605100405",
@@ -18335,6 +19455,7 @@
    "Bell C",
    "Richardson D"
   ],
+  "countries": [],
   "date": "2006-03",
   "doi": "10.1111/j.1743-6109.2006.00224.x",
   "drugs": [],
@@ -18380,6 +19501,9 @@
    "Levin R",
    "Hallam-Jones R",
    "Goddard A"
+  ],
+  "countries": [
+   "GB"
   ],
   "date": "2006-03",
   "doi": "10.1111/j.1743-6109.2005.00167.x",
@@ -18434,6 +19558,9 @@
    "Fehnel SE",
    "Hollis KA",
    "Edin HM"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2006-02",
   "doi": "10.4088/jcp.v67n0205",
@@ -18498,6 +19625,9 @@
   "authors": [
    "Seidman S"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2006",
   "doi": "10.1038/sj.ijir.3901509",
   "drugs": [],
@@ -18545,6 +19675,9 @@
   "authors": [
    "Clayton AH",
    "Montejo AL"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2006",
   "doi": "",
@@ -18604,6 +19737,9 @@
    "Sareen J",
    "Reiss JP"
   ],
+  "countries": [
+   "CA"
+  ],
   "date": "2006",
   "doi": "10.1080/00926230600666410",
   "drugs": [
@@ -18651,6 +19787,7 @@
    "Csoka AB",
    "Shipko S"
   ],
+  "countries": [],
   "date": "2006",
   "doi": "10.1159/000091777",
   "drugs": [],
@@ -18718,6 +19855,9 @@
    "Magouirk B",
    "Rush AJ"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2005-11-17",
   "doi": "10.1016/j.schres.2005.08.013",
   "drugs": [],
@@ -18769,6 +19909,9 @@
   "abstract": "Conventional antipsychotics are often associated with late-occurring undesirable movement effects. To gain more experience with newer antipsychotic agents, 151 patients in an acute admissions department were switched from treatment with conventional antipsychotics to sertindole between late 1996 and early 1998. Four of these patients had tardive dyskinesia, tardive dystonia and/or tardive akathisia. The effect of changing to sertindole was measured using specific rating scales for undesirable movement effects. Three of the four patients apparently recovered from the movement disorders after switching to sertindole. In one patient, sertindole monotherapy was not sufficient to reduce the movement effects, but combination treatment with tetrabenazine resulted in a greater reduction in extrapyrimidal symptoms. Because these are case reports, no direct conclusions can be drawn. However, the beneficial effect of sertindole on severe, late-occurring movement disorders, as observed in four difficult-to-treat patients, appears to be promising.",
   "authors": [
    "Perquin LN"
+  ],
+  "countries": [
+   "NL"
   ],
   "date": "2005-11",
   "doi": "10.1097/00004850-200511000-00010",
@@ -18825,6 +19968,9 @@
    "Clines DC",
    "Rockett CB"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2005-09-13",
   "doi": "10.1016/j.biopsych.2005.06.027",
   "drugs": [
@@ -18875,6 +20021,9 @@
    "Taylor MJ",
    "Rudkin L",
    "Hawton K"
+  ],
+  "countries": [
+   "GB"
   ],
   "date": "2005-09-12",
   "doi": "10.1016/j.jad.2005.07.006",
@@ -18942,6 +20091,9 @@
    "Carrasco JL",
    "Ferrando L"
   ],
+  "countries": [
+   "ES"
+  ],
   "date": "2005-08",
   "doi": "10.1002/hup.706",
   "drugs": [
@@ -18992,6 +20144,7 @@
    "Rico-Villademoros F",
    "Calandre EP"
   ],
+  "countries": [],
   "date": "2005-08",
   "doi": "10.4088/jcp.v66n0818d",
   "drugs": [],
@@ -19042,6 +20195,9 @@
    "Poirier J",
    "Kendrick E",
    "Loraas E"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2005-07",
   "doi": "10.4088/jcp.v66n0706",
@@ -19106,6 +20262,9 @@
    "Watkin JG",
    "Detke MJ"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2005-06",
   "doi": "10.4088/jcp.v66n0603",
   "drugs": [
@@ -19167,6 +20326,9 @@
    "Aukst-Margetić B",
    "Margetić B"
   ],
+  "countries": [
+   "HR"
+  ],
   "date": "2005-06",
   "doi": "10.1016/j.pnpbp.2005.04.007",
   "drugs": [],
@@ -19215,6 +20377,9 @@
    "Skidmore F",
    "Reich SG"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2005-05",
   "doi": "10.1007/s11940-005-0016-0",
   "drugs": [
@@ -19257,6 +20422,9 @@
    "Dwolatzky T",
    "Brettholz I",
    "Lerner V"
+  ],
+  "countries": [
+   "IL"
   ],
   "date": "2005-01",
   "doi": "10.4088/jcp.v66n0115",
@@ -19320,6 +20488,9 @@
    "Giouzepas J",
    "Fokas K"
   ],
+  "countries": [
+   "GR"
+  ],
   "date": "2005",
   "doi": "10.2190/3XDY-58PW-6VQX-TQ85",
   "drugs": [
@@ -19375,6 +20546,9 @@
    "Pradko JF",
    "Johnston JA"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2005",
   "doi": "10.4088/pcc.v07n0305",
   "drugs": [
@@ -19417,6 +20591,9 @@
    "Ashton AK",
    "Mahmood A",
    "Iqbal F"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2005",
   "doi": "10.1080/00926230590513474",
@@ -19473,6 +20650,9 @@
    "McNamara RK",
    "Demitrack MA",
    "Bitter I"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2004-12",
   "doi": "10.1016/j.euroneuro.2004.01.002",
@@ -19539,6 +20719,7 @@
    "Taylor MJ",
    "Hawton K"
   ],
+  "countries": [],
   "date": "2004-10-18",
   "doi": "10.1002/14651858.CD003382.pub2",
   "drugs": [
@@ -19591,6 +20772,7 @@
   "authors": [
    "Berigan T"
   ],
+  "countries": [],
   "date": "2004-09",
   "doi": "10.1177/070674370404900917",
   "drugs": [],
@@ -19638,6 +20820,9 @@
   "abstract": "OBJECTIVE: To review the existing literature on selective serotonin reuptake inhibitor (SSRI)-induced sexual dysfunction in adolescents. METHOD: A literature review of SSRI-induced adverse effects in adolescents focusing on sexual dysfunction was done. Nonsexual SSRI-induced adverse effects were compared in adult and pediatric populations. Information regarding SSRI-induced sexual dysfunction was extracted from pediatric SSRI clinical trials, clinical reviews, treatment guidelines, case reports, and MedWatch reports. RESULTS: Although the incidences of nonsexual SSRI-induced adverse effects seemed to be similar for both adult and pediatric populations, only one male of 1,346 pediatric subjects receiving an SSRI reported sexual dysfunction. Approximately one third of the clinical reviews and treatment guidelines reviewed raised some concern about SSRI-induced sexual dysfunction. In 11 years, only eight MedWatch reports regarding SSRI-induced sexual dysfunction in adolescents have been filed. Only one letter to the editor describing impaired sexual functioning in three of five adolescents on SSRIs could be found. CONCLUSIONS: Information on SSRI-induced sexual dysfunction in adolescents is lacking. Researchers and clinicians may be failing to ask adolescents about sex and sexual functioning in the context of SSRI treatment.",
   "authors": [
    "Scharko AM"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2004-09",
   "doi": "10.1097/01.chi.0000131135.70992.58",
@@ -19689,6 +20874,7 @@
    "Scharko AM",
    "Reiner WG"
   ],
+  "countries": [],
   "date": "2004-09",
   "doi": "10.1097/01.chi.0000132832.05219.65",
   "drugs": [],
@@ -19742,6 +20928,9 @@
    "Szabo CP",
    "Maud C"
   ],
+  "countries": [
+   "ZA"
+  ],
   "date": "2004-05",
   "doi": "10.1097/00004850-200405000-00007",
   "drugs": [],
@@ -19791,6 +20980,9 @@
    "Miranda MG",
    "Cozzi NV",
    "Pinney KG"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2004-03-15",
   "doi": "10.1016/j.bmc.2003.12.021",
@@ -19845,6 +21037,9 @@
    "Pinkerton R",
    "Sheldon-Keller A",
    "McGarvey EL"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2004-01",
   "doi": "10.4088/jcp.v65n0110",
@@ -19915,6 +21110,9 @@
    "Varghese F",
    "Rush AJ"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2004",
   "doi": "10.1080/00926230490465082",
   "drugs": [
@@ -19980,6 +21178,9 @@
    "Honigman S",
    "Badarny S"
   ],
+  "countries": [
+   "IL"
+  ],
   "date": "2004",
   "doi": "10.1097/01.wnf.0000136892.24629.96",
   "drugs": [],
@@ -20027,6 +21228,9 @@
   "abstract": "The objective of this study was to determine whether ephedrine, an alpha- and beta-adrenergic agonist previously shown to enhance genital blood flow in women, has beneficial effects in reversing antidepressant-induced sexual dysfunction. Nineteen sexually dysfunctional women receiving either fluoxetine, sertraline, or paroxetine participated in an eight-week, double-blind, placebo-controlled, cross-over study of the effects of ephedrine (50 mg) on self-report measures of sexual desire, arousal, orgasm, and sexual satisfaction. Although there were significant improvements relative to baseline in sexual desire and orgasm intensity/pleasure on 50 mg ephedrine 1-hr prior to sexual activity, significant improvements in these measures, as well as in sexual arousal and orgasmic ability also were noted with placebo. These findings highlight the importance of conducting placebo-controlled trials for this condition.",
   "authors": [
    "Meston CM"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2004",
   "doi": "10.1080/00926230490247093",
@@ -20090,6 +21294,7 @@
   "authors": [
    "Ashton AK"
   ],
+  "countries": [],
   "date": "2004",
   "doi": "10.1080/00926230490247075",
   "drugs": [
@@ -20139,6 +21344,9 @@
   "abstract": "Sexual dysfunction caused by psychotropic medications has become an increasingly important clinical topic. Only recently have we acknowledged the extent to which many psychotropic medications, especially antidepressants and antipsychotics, cause sexual side effects. Prevalence rates of sexual side effects are extraordinarily difficult to estimate due to a variety of factors, such as the effect of the disorder being treated, comorbid disorders and baseline sexual dysfunction. Among the antidepressants, those with strong serotonergic properties have the highest rate of sexual side effects. Among the antipsychotics, those with greater D(2) blockade leading to increased prolactin levels are probably associated with more sexual dysfunction. Treatment approaches have been poorly developed for both antidepressants and antipsychotics. Antidotes for antidepressant-induced sexual dysfunction include bupropion, buspirone and sildenafil.",
   "authors": [
    "Gitlin M"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2003-12",
   "doi": "10.1517/14656566.4.12.2259",
@@ -20191,6 +21399,9 @@
    "Worthington JJ",
    "Peters PM"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2003-11",
   "doi": "10.1358/dot.2003.39.11.799466",
   "drugs": [],
@@ -20230,6 +21441,7 @@
   "authors": [
    "Seftel A"
   ],
+  "countries": [],
   "date": "2003-08",
   "doi": "",
   "drugs": [],
@@ -20263,6 +21475,9 @@
   "abstract": "Typical antipsychotic agents are commonly associated with hyperprolactinemia, which, in turn, leads to sexual dysfunction. The mechanism of action underlying this clinical phenomenon is mediated by the dopamine-blocking action of typical antipsychotic medications, which results in excessive prolactin secretion and secondary effects on gonadal function. This antipsychotic-induced sexual dysfunction is unacceptable to patients and is associated with nonadherence to medication, impacting on the overall clinical outcome and treatment success. Development of first-line atypical antipsychotic agents that do not affect prolactin production is therefore an important advance for patients requiring long-term antipsychotic therapy.",
   "authors": [
    "Smith S"
+  ],
+  "countries": [
+   "GB"
   ],
   "date": "2003-06",
   "doi": "10.1097/01.jcp.0000084035.22282.31",
@@ -20314,6 +21529,9 @@
    "Tezcan E",
    "Buyukbayram A"
   ],
+  "countries": [
+   "TR"
+  ],
   "date": "2003-06",
   "doi": "10.1002/hup.479",
   "drugs": [],
@@ -20359,6 +21577,9 @@
   "authors": [
    "Wilks SD"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2003-04",
   "doi": "",
   "drugs": [],
@@ -20392,6 +21613,9 @@
   "authors": [
    "Nurnberg HG",
    "Hensley PL"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2003-03",
   "doi": "10.1017/s1092852900024433",
@@ -20455,6 +21679,9 @@
    "Lauriello J",
    "Paine S"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2003-01-01",
   "doi": "10.1001/jama.289.1.56",
   "drugs": [],
@@ -20517,6 +21744,7 @@
    "Ivanova SA",
    "Epstein OI"
   ],
+  "countries": [],
   "date": "2003-01",
   "doi": "10.1023/a:1024709014483",
   "drugs": [],
@@ -20566,6 +21794,9 @@
    "Fernandez HH",
    "Friedman JH"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2003-01",
   "doi": "10.1097/01.nrl.0000038585.58012.97",
   "drugs": [],
@@ -20614,6 +21845,9 @@
    "Labbate LA",
    "Croft HA",
    "Oleshansky MA"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2003",
   "doi": "",
@@ -20681,6 +21915,9 @@
   "authors": [
    "Williams JW"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2003",
   "doi": "10.7326/ACPJC-2003-139-2-047",
   "drugs": [],
@@ -20715,6 +21952,7 @@
   "authors": [
    "Terao T"
   ],
+  "countries": [],
   "date": "2003",
   "doi": "",
   "drugs": [],
@@ -20760,6 +21998,9 @@
    "Perlis RH",
    "Pollack MH",
    "Anxiety Disorders Research Program"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2002-11",
   "doi": "10.1097/00004850-200211000-00006",
@@ -20816,6 +22057,9 @@
    "Goodman C",
    "Kwong WJ",
    "Khan ZM"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2002-10",
   "doi": "10.1345/aph.1A195",
@@ -20878,6 +22122,9 @@
   "authors": [
    "Masand PS",
    "Gupta S"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2002-09",
   "doi": "10.1023/a:1021141404535",
@@ -20944,6 +22191,9 @@
    "Rosenbaum JE",
    "Fava M"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2002-09",
   "doi": "10.1023/a:1021137118956",
   "drugs": [
@@ -21007,6 +22257,9 @@
    "Williams J",
    "Ziedonis D"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2002-09",
   "doi": "10.1177/070674370204700710",
   "drugs": [
@@ -21063,6 +22316,9 @@
    "Kim MD",
    "Cho MJ"
   ],
+  "countries": [
+   "KR"
+  ],
   "date": "2002-08",
   "doi": "10.1002/hup.409",
   "drugs": [],
@@ -21118,6 +22374,9 @@
    "Moreno FA",
    "Manber R"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2002-06",
   "doi": "10.1017/S1461145702002870",
   "drugs": [],
@@ -21170,6 +22429,9 @@
    "Klag E",
    "Gross Y",
    "Schreiber S"
+  ],
+  "countries": [
+   "IL"
   ],
   "date": "2002-04-20",
   "doi": "10.1007/s00213-002-1097-z",
@@ -21226,6 +22488,9 @@
    "Donahue RM",
    "Jamerson BD",
    "Metz A"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2002-04",
   "doi": "10.4088/jcp.v63n0414",
@@ -21302,6 +22567,7 @@
   "authors": [
    "Haberfellner EM"
   ],
+  "countries": [],
   "date": "2002-02",
   "doi": "10.4088/jcp.v63n0213e",
   "drugs": [],
@@ -21344,6 +22610,9 @@
    "Keltner NL",
    "McAfee KM",
    "Taylor CL"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2002",
   "doi": "",
@@ -21397,6 +22666,9 @@
    "Kienke AS",
    "Rosenbaum JF"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2002",
   "doi": "",
   "drugs": [],
@@ -21443,6 +22715,9 @@
    "Kociban K",
    "Tamura R",
    "Morrison MF"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2002",
   "doi": "10.1016/s0022-3956(01)00060-7",
@@ -21518,6 +22793,9 @@
    "Kang JS",
    "Levine J"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2001-07",
   "doi": "10.4088/jcp.v62n07a01",
   "drugs": [
@@ -21582,6 +22860,9 @@
   "authors": [
    "Nurnberg HG"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2001-03",
   "doi": "10.1097/00131746-200103000-00003",
   "drugs": [],
@@ -21618,6 +22899,9 @@
    "McGarvey EL",
    "Abouesh AI",
    "Pinkerton RC"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2001-03",
   "doi": "10.4088/jcp.v62n0309",
@@ -21676,6 +22960,7 @@
   "authors": [
    "Robinson MJ"
   ],
+  "countries": [],
   "date": "2001-03",
   "doi": "10.1177/070674370104600221",
   "drugs": [],
@@ -21716,6 +23001,9 @@
   "authors": [
    "Boyce EG",
    "Umland EM"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2001-01",
   "doi": "10.1016/s0149-2918(01)80027-8",
@@ -21777,6 +23065,9 @@
    "Mimbs JW",
    "Nelson WH"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "2001",
   "doi": "10.1093/oxfordjournals.schbul.a006900",
   "drugs": [],
@@ -21827,6 +23118,9 @@
    "Born L",
    "Steiner M"
   ],
+  "countries": [
+   "CA"
+  ],
   "date": "2001",
   "doi": "10.1111/j.1527-3458.2001.tb00188.x",
   "drugs": [
@@ -21871,6 +23165,9 @@
   "abstract": "Sexual dysfunction and dissatisfaction are common symptoms associated with depression. Optimal antidepressant treatment should result in remission of the symptoms of the underlying illness and minimize the potential for short- and long-term adverse effects, including sexual dysfunction. Sexual dysfunction and dissatisfaction are frequently persistent or worsen with the use of some antidepressant medications; this sexual dysfunction and dissatisfaction can have negative impact on adherence to treatment, quality of life, and the possibility of relapse. Successful management of sexual complaints during antidepressant treatment should begin with a systematic approach to determine the type of sexual dysfunction, potential contributing factors, and finally management strategies that should be tailored to the individual patient. The basic physiologic mechanisms of the normal sexual phases of libido, arousal, and orgasm and how these mechanisms may be interrupted by some antidepressants provide a framework for the clinician to utilize in order to minimize sexual complaints when initiating and continuing antidepressant treatment. This article provides guidelines, based upon this type of model, for the assessment, management, and prevention of sexual side effects associated with antidepressant treatment.",
   "authors": [
    "Zajecka J"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2001",
   "doi": "",
@@ -21932,6 +23229,9 @@
    "Llorca G",
    "Izquierdo JA",
    "Rico-Villademoros F"
+  ],
+  "countries": [
+   "ES"
   ],
   "date": "2001",
   "doi": "",
@@ -22015,6 +23315,9 @@
    "Rivas MT",
    "Sánchez A"
   ],
+  "countries": [
+   "ES"
+  ],
   "date": "2000-10-15",
   "doi": "10.1016/s0212-6567(00)78688-4",
   "drugs": [
@@ -22081,6 +23384,9 @@
    "Janet ML",
    "Viljoen E"
   ],
+  "countries": [
+   "ZA"
+  ],
   "date": "2000-09",
   "doi": "10.1097/00004850-200015050-00006",
   "drugs": [],
@@ -22139,6 +23445,9 @@
    "Moreno F",
    "Zentner L",
    "Delgado P"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2000-05",
   "doi": "10.4088/jcp.v61n0506",
@@ -22203,6 +23512,7 @@
    "Boffa E",
    "Lofchy J"
   ],
+  "countries": [],
   "date": "2000-05",
   "doi": "",
   "drugs": [
@@ -22252,6 +23562,7 @@
    "Gupta S",
    "Masand PS"
   ],
+  "countries": [],
   "date": "2000-05",
   "doi": "10.1176/appi.ajp.157.5.836",
   "drugs": [],
@@ -22300,6 +23611,9 @@
    "Botschev C",
    "Kräuchi K",
    "Müller-Spahn F"
+  ],
+  "countries": [
+   "CH"
   ],
   "date": "2000-04-10",
   "doi": "10.1016/s0165-1781(00)00115-3",
@@ -22351,6 +23665,9 @@
    "Dickens SE",
    "Bacchiochi JR",
    "Bagby RM"
+  ],
+  "countries": [
+   "CA"
   ],
   "date": "2000-04",
   "doi": "10.4088/jcp.v61n0406",
@@ -22417,6 +23734,7 @@
    "Boffa E",
    "Lofchy J"
   ],
+  "countries": [],
   "date": "2000-03",
   "doi": "",
   "drugs": [
@@ -22465,6 +23783,9 @@
    "Targum S",
    "Kim Y",
    "Tepner R"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2000-02",
   "doi": "10.1176/appi.ajp.157.2.239",
@@ -22526,6 +23847,9 @@
    "Miller CH",
    "Fleischhacker WW"
   ],
+  "countries": [
+   "AT"
+  ],
   "date": "2000-01",
   "doi": "10.2165/00002018-200022010-00006",
   "drugs": [],
@@ -22576,6 +23900,9 @@
    "Naber D",
    "Kasper S"
   ],
+  "countries": [
+   "DE"
+  ],
   "date": "2000",
   "doi": "10.1080/13651500050518497",
   "drugs": [],
@@ -22607,6 +23934,9 @@
   "abstract": "OBJECTIVE: This article reviews options in the treatment of antidepressant-induced sexual dysfunction (SD). BACKGROUND: With adoption of structured interviews concerning sexual function, researchers have become increasingly aware that a substantial proportion of patients experience untoward sexual side effects from their antidepressants. As many as half of patients treated with selective serotonin reuptake inhibitors report delayed orgasm (ejaculation), and virtually all patients treated with clomipramine experience anorgasmia. Treatments proven to be effective include yohimbine, sildenafil citrate, buspirone, or other adjuncts, or a temporary drug holiday. SD is most effectively diagnosed and treated in the setting of an empathic physician-patient relationship, which includes frank discussions about sexuality. CONCLUSIONS: Although depressed patients do care about their sexual function, they may be reluctant, for fear of embarrassment, to report SD spontaneously to their physicians. SD is probably underreported and may result in covert noncompliance and attendant relapse into depression. Physicians thus need to assess sexual function during initial evaluation and throughout treatment. The importance of sexual function to sexually active patients with major depression should be weighed carefully when planning antidepressant therapy. A number of viable options exist to prevent or treat SD, including use of relatively new or novel antidepressants and appropriate adjunctive regimens.",
   "authors": [
    "Rothschild AJ"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "2000",
   "doi": "10.1016/s0149-2918(00)80072-7",
@@ -22663,6 +23993,9 @@
    "Patel Y",
    "Simpson GM"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "1999-12",
   "doi": "10.4088/pcc.v01n0603",
   "drugs": [],
@@ -22702,6 +24035,9 @@
    "Dickens SE",
    "Eisfeld BS",
    "Bagby RM"
+  ],
+  "countries": [
+   "CA"
   ],
   "date": "1999-12",
   "doi": "10.1016/s0165-0327(99)00050-6",
@@ -22756,6 +24092,7 @@
   "authors": [
    "Banov MD"
   ],
+  "countries": [],
   "date": "1999-12",
   "doi": "10.4088/jcp.v60n1214",
   "drugs": [
@@ -22802,6 +24139,7 @@
   "authors": [
    "Berigan TR"
   ],
+  "countries": [],
   "date": "1999-12",
   "doi": "10.4088/jcp.v60n1212",
   "drugs": [],
@@ -22848,6 +24186,7 @@
   "authors": [
    "Pies R"
   ],
+  "countries": [],
   "date": "1999-11",
   "doi": "10.4088/jcp.v60n1114",
   "drugs": [],
@@ -22901,6 +24240,9 @@
   "authors": [
    "Akiyama K"
   ],
+  "countries": [
+   "JP"
+  ],
   "date": "1999-10",
   "doi": "",
   "drugs": [],
@@ -22953,6 +24295,9 @@
    "Lauriello J",
    "Parker LM",
    "Keith SJ"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "1999-08",
   "doi": "10.1176/ps.50.8.1076",
@@ -23011,6 +24356,9 @@
    "Erfurth A",
    "Grunze H"
   ],
+  "countries": [
+   "DE"
+  ],
   "date": "1999-06",
   "doi": "10.1017/S1461145799001376",
   "drugs": [],
@@ -23048,6 +24396,7 @@
   "authors": [
    "Farah A"
   ],
+  "countries": [],
   "date": "1999-04",
   "doi": "10.4088/jcp.v60n0412a",
   "drugs": [
@@ -23102,6 +24451,9 @@
    "Rosen RC",
    "Lane RM",
    "Menza M"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "1999-02",
   "doi": "10.1097/00004714-199902000-00013",
@@ -23164,6 +24516,9 @@
    "Kuramoto Y",
    "Mizuno S"
   ],
+  "countries": [
+   "JP"
+  ],
   "date": "1999-02",
   "doi": "",
   "drugs": [],
@@ -23207,6 +24562,9 @@
   "authors": [
    "Gardos G"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "1999-02",
   "doi": "10.2165/00002018-199920020-00007",
   "drugs": [],
@@ -23248,6 +24606,9 @@
   "authors": [
    "Moore BE",
    "Rothschild AJ"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "1999-01-15",
   "doi": "10.3810/hp.1999.01.127",
@@ -23295,6 +24656,9 @@
    "Hensley PL",
    "Parker LM",
    "Keith SJ"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "1999-01",
   "doi": "10.4088/jcp.v60n0107",
@@ -23356,6 +24720,9 @@
    "Zemishlany Z",
    "Weizman A"
   ],
+  "countries": [
+   "IL"
+  ],
   "date": "1999",
   "doi": "",
   "drugs": [],
@@ -23404,6 +24771,9 @@
   "abstract": "There are several possible causes of sexual dysfunction in depressed patients. A core symptom of depression is anhedonia, including loss of libido. Therefore, determining a cause of sexual dysfunction in a depressed patient can be very difficult, and the differential diagnosis must include a primary sexual dysfunction, sexual dysfunction associated with general medical and psychiatric disorders, and sexual dysfunction associated with treatments for psychiatric disorders. Of particular clinical interest is sexual dysfunction associated with different classes of antidepressant drugs, such as tricyclic antidepressants, selective serotonin reuptake inhibitors, or venlafaxine. Sexual dysfunction's pharmacologic basis is thought to be stimulation of 5-HT2 receptors. Antidepressant-induced sexual dysfunction, most frequently presenting as a reduction in libido or delayed orgasm, may not pose a large burden for patients in acute treatment. However, in long-term treatment, patients are generally well, and anything that interferes with sexual functioning will be a greater problem and will contribute strongly to noncompliance. Different strategies are advised when dealing with sexual dysfunction in depressed patients treated with antidepressant drugs: waiting for a spontaneous resolution of a problem, reduction in antidepressant drug dosages, drug holidays, adjunctive pharmacotherapy, or switching antidepressants. Perhaps the best way is to avoid sexual dysfunction by starting treatment with an antidepressant with proven acute and long-term efficacy that is devoid of sexual side effects, for example, mirtazapine, bupropion, or nefazodone.",
   "authors": [
    "Hirschfeld RM"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "1999",
   "doi": "",
@@ -23471,6 +24841,9 @@
    "Masand P",
    "Ashton AK"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "1999",
   "doi": "",
   "drugs": [],
@@ -23519,6 +24892,9 @@
   "abstract": "Sexual dysfunction occurs in over one third of the general population and has many causes, including psychosocial factors, general medical illness, nonpsychiatric medication, psychiatric disorders, and psychotropic medications. Psychosocial causes are the most prevalent, but many frequently used medications, such as diuretics, beta-blockers, and H2-blockers, can also cause sexual dysfunction. Sexual dysfunctions occur in many psychiatric disorders, including mood disorders, schizophrenia, substance abuse, and anxiety disorders. In addition, over half the patients with major depression will have some sexual dysfunction. Although much attention has been paid to sexual dysfunction associated with the selective serotonin reuptake inhibitors (SSRIs), many other commonly used psychotropics are associated with a variety of sexual dysfunction, including haloperidol, benzodiazepines, stimulants, and drugs of abuse. With regard to SSRIs, sexual dysfunction occurs in 50% or more of such patients, which is substantially higher than the rates reported in the Physicians' Desk Reference. The reason for this discrepancy is that patients will not spontaneously report sexual problems and must be questioned about such problems directly. A variety of strategies exist to manage antidepressant-induced sexual dysfunction, including waiting, reducing the antidepressant dose, use of drug holidays, use of adjunctive pharmacotherapy, and switching antidepressants. Use of an antidepressant with a low prevalence of sexual side effects, such as bupropion, nefazodone, and mirtazapine, may also be considered.",
   "authors": [
    "Hirschfeld RM"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "1999",
   "doi": "",
@@ -23575,6 +24951,7 @@
   "authors": [
    "Balon R"
   ],
+  "countries": [],
   "date": "1999",
   "doi": "10.1080/00926239908403970",
   "drugs": [],
@@ -23621,6 +24998,7 @@
    "Rodríguez MC",
    "Obeso JA"
   ],
+  "countries": [],
   "date": "1998-11",
   "doi": "",
   "drugs": [
@@ -23667,6 +25045,9 @@
   "abstract": "I report on five patients with tardive blepharospasm seen in a movement disorders clinic, out of 25 tardive dystonia patients. They were young (aged 25-50 yrs); four were men and three had a schizophrenic disorder. The onset was gradual while on maintenance neuroleptics in four and on withdrawal in the fifth. There were no significant antecedent events precipitating the disorder. The disorder was bilateral but asymmetric in two cases. Dyskinetic blinking was often an initial feature and tended to persist after the resolution of the blepharospasm. Orolingual dyskinesia was present in one case and tardive akathisia in two other cases. The symptoms fluctuated in severity with a number of exacerbating and relieving factors. Reduction of neuroleptic dose led to improvement with complete reversal in one of two patients who could be withdrawn off neuroleptic medication. These reports suggest that TB, although uncommon, can be a disabling disorder that may improve considerably with the cessation or dose reduction of the neuroleptic drugs. Its treatment and longitudinal course should be further examined.",
   "authors": [
    "Sachdev P"
+  ],
+  "countries": [
+   "AU"
   ],
   "date": "1998-11",
   "doi": "10.1002/mds.870130614",
@@ -23717,6 +25098,9 @@
   "authors": [
    "Woodrum ST",
    "Brown CS"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "1998-11",
   "doi": "10.1345/aph.17428",
@@ -23785,6 +25169,9 @@
    "Elizur A",
    "Weizman A"
   ],
+  "countries": [
+   "IL"
+  ],
   "date": "1998-05",
   "doi": "10.1097/00004850-199805000-00004",
   "drugs": [],
@@ -23837,6 +25224,9 @@
    "Alpert JE",
    "Nierenberg AA",
    "Worthington JJ"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "1998",
   "doi": "10.1159/000012299",
@@ -23896,6 +25286,9 @@
    "Cohen AJ",
    "Bartlik B"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "1998",
   "doi": "10.1080/00926239808404927",
   "drugs": [],
@@ -23943,6 +25336,9 @@
   "abstract": "This article reviews current evidence regarding sexual side effects of antidepressant drugs. Controlled studies have demonstrated that some antidepressant drugs have adverse effects on orgasm and libido. Orgasmic dysfunction and ejaculatory delay appear to be common sexual side effects of the serotonin selective reuptake inhibitors (SSRIs). A variety of treatment options are available if a patient experiences antidepressant-induced sexual dysfunction. Often, modification of the pharmacologic regimen will restore sexual function while maintaining antidepressant activity. The frequency of sexual side effects reported with the SSRIs mandates that the clinician inquire about sexual function if these agents are used. Bupropion and nefazodone appear to have an unusually low incidence of sexual side effects.",
   "authors": [
    "Segraves RT"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "1998",
   "doi": "",
@@ -23998,6 +25394,9 @@
   "abstract": "Sexual function, an important component of quality of life, is often affected by antidepressant treatment. Reports associate antidepressant medications with a wide range of sexual disorders of desire, arousal, and orgasm, and with the occurrence of sexual pain. Fewer sexual dysfunctions have been reported with bupropion, nefazodone, and mirtazapine than with the monoamine-oxidase inhibitors, tricyclic antidepressants, selective serotonin-reuptake inhibitors, and venlafaxine. Sexual dysfunctions may occur in more than half of patients treated with selective serotonin-reuptake inhibitors, but patients may not readily divulge sexual information unless a clinician is knowledgeable and proactive in assessment. Once an antidepressant-induced sexual dysfunction is detected and its nature is characterized, an appropriate treatment intervention can be chosen in order to alleviate the sexual disorder and enhance treatment compliance. This review classifies antidepressant-induced sexual dysfunctions, discusses assessment and differential diagnosis, and describes currently reported treatment approaches.",
   "authors": [
    "Ellison JM"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "1998",
   "doi": "10.3109/10673229809000328",
@@ -24057,6 +25456,9 @@
    "Grimes JB",
    "Hines A",
    "Pollack MH"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "1997-12",
   "doi": "10.1023/a:1022356427242",
@@ -24124,6 +25526,9 @@
    "Ahmad R",
    "Mendonça Mde F"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "1997-12",
   "doi": "10.2466/pr0.1997.81.3.755",
   "drugs": [
@@ -24183,6 +25588,9 @@
    "Solomon DA",
    "Recupero PR"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "1997-02",
   "doi": "",
   "drugs": [],
@@ -24235,6 +25643,9 @@
    "Zajecka J",
    "Mitchell S",
    "Fawcett J"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "1997",
   "doi": "",
@@ -24306,6 +25717,9 @@
    "Sanchez S",
    "Vicens E"
   ],
+  "countries": [
+   "ES"
+  ],
   "date": "1997",
   "doi": "10.1080/00926239708403923",
   "drugs": [
@@ -24369,6 +25783,9 @@
   "authors": [
    "Lane RM"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "1997",
   "doi": "10.1177/026988119701100117",
   "drugs": [],
@@ -24417,6 +25834,9 @@
   "authors": [
    "Liu KL",
    "Lung FW"
+  ],
+  "countries": [
+   "CN"
   ],
   "date": "1996-12",
   "doi": "",
@@ -24474,6 +25894,9 @@
    "Toohey P",
    "Doutney C"
   ],
+  "countries": [
+   "AU"
+  ],
   "date": "1996-06",
   "doi": "10.1111/j.1600-0447.1996.tb10677.x",
   "drugs": [],
@@ -24525,6 +25948,9 @@
   "authors": [
    "Balon R"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "1996",
   "doi": "10.1080/00926239608404410",
   "drugs": [
@@ -24573,6 +25999,9 @@
   "authors": [
    "Harvey KV",
    "Balon R"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "1995-12",
   "doi": "10.3109/10401239509149625",
@@ -24627,6 +26056,9 @@
    "Bharucha KJ",
    "Sethi KD"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "1995-11",
   "doi": "10.1002/mds.870100613",
   "drugs": [],
@@ -24674,6 +26106,9 @@
   "abstract": "OBJECTIVE: The purpose of this study was to evaluate whether weekend drug holidays would improve sexual functioning in recovered depressed patients with selective serotonin reuptake inhibitor (SSRI)-induced sexual dysfunction. METHOD: Thirty outpatients who reported worsening of sexual functioning during SSRI treatment were instructed to discontinue their SSRIs after the Thursday morning dose and to restart the SSRIs (at their previous dosage) on Sunday at 12:00 noon for four weekends. RESULTS: Significant improvement in sexual functioning was reported by the patients taking sertraline and paroxetine but not by those taking fluoxetine. There were no statistically significant increases in mean Hamilton depression scores after discontinuation of the SSRIs; two patients had increases in scores from the 4-8 range to the 10-14 range. CONCLUSIONS: For some patients taking sertraline and paroxetine who experience sexual dysfunction side effects, brief drug holidays may allow for significant improvement in sexual functioning without a significant return of depressive symptoms.",
   "authors": [
    "Rothschild AJ"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "1995-10",
   "doi": "10.1176/ajp.152.10.1514",
@@ -24737,6 +26172,9 @@
   "authors": [
    "Sovner R"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "1995-08",
   "doi": "",
   "drugs": [],
@@ -24788,6 +26226,9 @@
   "authors": [
    "Gardos G",
    "Cole JO"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "1995",
   "doi": "10.3109/10673229509017178",
@@ -24842,6 +26283,9 @@
    "Sachdev P",
    "Singh S"
   ],
+  "countries": [
+   "AU"
+  ],
   "date": "1995",
   "doi": "10.1176/jnp.7.2.223",
   "drugs": [],
@@ -24895,6 +26339,9 @@
   "authors": [
    "Hsu JH",
    "Shen WW"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "1995",
   "doi": "10.2190/1DHU-Y7L7-9GKG-V7WV",
@@ -24958,6 +26405,9 @@
   "authors": [
    "Sachdev P"
   ],
+  "countries": [
+   "AU"
+  ],
   "date": "1995",
   "doi": "10.1093/schbul/21.3.451",
   "drugs": [],
@@ -25017,6 +26467,9 @@
    "Greene P",
    "Fahn S"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "1994-11",
   "doi": "10.1212/wnl.44.11.2115",
   "drugs": [],
@@ -25072,6 +26525,9 @@
    "Arce A",
    "Martí Massó JF"
   ],
+  "countries": [
+   "ES"
+  ],
   "date": "1994-10",
   "doi": "10.1097/00002826-199410000-00013",
   "drugs": [],
@@ -25120,6 +26576,7 @@
   "authors": [
    "Gitlin MJ"
   ],
+  "countries": [],
   "date": "1994-09",
   "doi": "",
   "drugs": [
@@ -25179,6 +26636,7 @@
   "authors": [
    "Sachdev P"
   ],
+  "countries": [],
   "date": "1994-04",
   "doi": "",
   "drugs": [],
@@ -25222,6 +26680,9 @@
   "authors": [
    "Labbate LA",
    "Pollack MH"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "1994-03",
   "doi": "10.3109/10401239409148833",
@@ -25278,6 +26739,9 @@
   "authors": [
    "Gualtieri CT"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "1993-09",
   "doi": "10.1006/brcg.1993.1048",
   "drugs": [],
@@ -25325,6 +26789,9 @@
    "Remington G",
    "Fornazzari L",
    "Sethna R"
+  ],
+  "countries": [
+   "CA"
   ],
   "date": "1993-05",
   "doi": "10.1177/070674379303800404",
@@ -25377,6 +26844,9 @@
    "Sachdev P",
    "Loneragan C"
   ],
+  "countries": [
+   "AU"
+  ],
   "date": "1993-03",
   "doi": "10.1212/wnl.43.3_part_1.544",
   "drugs": [],
@@ -25427,6 +26897,9 @@
   "authors": [
    "Sachdev P"
   ],
+  "countries": [
+   "AU"
+  ],
   "date": "1993-03",
   "doi": "10.1176/ajp.150.3.498",
   "drugs": [],
@@ -25476,6 +26949,9 @@
   "authors": [
    "Sachdev P",
    "Loneragan C"
+  ],
+  "countries": [
+   "AU"
   ],
   "date": "1993",
   "doi": "10.1007/BF02244343",
@@ -25532,6 +27008,9 @@
    "Koga I",
    "Uchida Y"
   ],
+  "countries": [
+   "JP"
+  ],
   "date": "1992-09",
   "doi": "10.1111/j.1440-1819.1992.tb00541.x",
   "drugs": [],
@@ -25584,6 +27063,9 @@
    "Blair DT",
    "Dauner A"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "1992-03",
   "doi": "10.3928/0279-3695-19920301-13",
   "drugs": [],
@@ -25625,6 +27107,9 @@
   "authors": [
    "Ebert D",
    "Demling J"
+  ],
+  "countries": [
+   "DE"
   ],
   "date": "1991-11",
   "doi": "10.1055/s-2007-1014473",
@@ -25678,6 +27163,9 @@
    "Ohnishi K",
    "Kamisada M",
    "Rockhold RW"
+  ],
+  "countries": [
+   "JP"
   ],
   "date": "1991-03",
   "doi": "10.1111/j.1440-1819.1991.tb00507.x",
@@ -25733,6 +27221,7 @@
    "Helben J",
    "Neumann M"
   ],
+  "countries": [],
   "date": "1991-01-15",
   "doi": "",
   "drugs": [],
@@ -25781,6 +27270,9 @@
   "authors": [
    "Sachdev P",
    "Chee KY"
+  ],
+  "countries": [
+   "AU"
   ],
   "date": "1990-11-01",
   "doi": "10.1016/0006-3223(90)90515-4",
@@ -25847,6 +27339,9 @@
   "authors": [
    "Casey DE"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "1990-11",
   "doi": "",
   "drugs": [],
@@ -25895,6 +27390,9 @@
   "authors": [
    "Sullivan G",
    "Lukoff D"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "1990-11",
   "doi": "10.1176/ps.41.11.1238",
@@ -25945,6 +27443,7 @@
    "Yassa R",
    "Bloom D"
   ],
+  "countries": [],
   "date": "1990-02-15",
   "doi": "10.1016/0006-3223(90)90562-g",
   "drugs": [],
@@ -25990,6 +27489,9 @@
   "authors": [
    "Price J",
    "Grunhaus LJ"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "1990-01",
   "doi": "",
@@ -26047,6 +27549,9 @@
    "Biederman J",
    "Rosenbaum JF"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "1990-01",
   "doi": "",
   "drugs": [
@@ -26097,6 +27602,7 @@
    "Rapoport A",
    "Skomorovsky M"
   ],
+  "countries": [],
   "date": "1990",
   "doi": "",
   "drugs": [],
@@ -26139,6 +27645,9 @@
    "Koga I",
    "Uchida Y",
    "Tanaka M"
+  ],
+  "countries": [
+   "JP"
   ],
   "date": "1990",
   "doi": "10.2739/kurumemedj.37.185",
@@ -26186,6 +27695,9 @@
    "Sethi KD",
    "Hess DC",
    "Harp RJ"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "1990",
   "doi": "10.1002/mds.870050411",
@@ -26239,6 +27751,9 @@
    "Walters AS",
    "Hening A"
   ],
+  "countries": [
+   "CA"
+  ],
   "date": "1989-01",
   "doi": "10.1016/0306-9877(89)90145-x",
   "drugs": [],
@@ -26283,6 +27798,9 @@
    "Jankovic J",
    "Miller LG",
    "Fahn S"
+  ],
+  "countries": [
+   "US"
   ],
   "date": "1989",
   "doi": "10.1002/mds.870040208",
@@ -26344,6 +27862,9 @@
    "Dufresne RL",
    "Wagner RL"
   ],
+  "countries": [
+   "US"
+  ],
   "date": "1988-11",
   "doi": "",
   "drugs": [],
@@ -26397,6 +27918,9 @@
    "Villeneuve A",
    "Lajeunesse C"
   ],
+  "countries": [
+   "CA"
+  ],
   "date": "1988-09",
   "doi": "",
   "drugs": [],
@@ -26446,6 +27970,9 @@
    "Iskandar H",
    "Nastase C"
   ],
+  "countries": [
+   "CA"
+  ],
   "date": "1988-08",
   "doi": "",
   "drugs": [],
@@ -26489,6 +28016,7 @@
   "authors": [
    "Fahn S"
   ],
+  "countries": [],
   "date": "1988-03",
   "doi": "10.1002/ana.410230322",
   "drugs": [],
@@ -26533,6 +28061,7 @@
    "Salomon M",
    "Schniebolk S"
   ],
+  "countries": [],
   "date": "1987-07",
   "doi": "10.1176/ajp.144.7.895",
   "drugs": [],
@@ -26587,6 +28116,7 @@
    "Stein MB",
    "Pohlman ER"
   ],
+  "countries": [],
   "date": "1987-06",
   "doi": "10.1097/00004714-198706000-00031",
   "drugs": [
@@ -26631,6 +28161,7 @@
   "authors": [
    "Barnes TR"
   ],
+  "countries": [],
   "date": "1987",
   "doi": "",
   "drugs": [],
@@ -26682,6 +28213,7 @@
    "Ross D",
    "Quitkin FM"
   ],
+  "countries": [],
   "date": "1986-06",
   "doi": "",
   "drugs": [],
@@ -26738,6 +28270,7 @@
    "Sorscher SM",
    "Dilsaver SC"
   ],
+  "countries": [],
   "date": "1986-02",
   "doi": "",
   "drugs": [],
@@ -26784,6 +28317,7 @@
    "Barnes TR",
    "Braude WM"
   ],
+  "countries": [],
   "date": "1985-09",
   "doi": "10.1001/archpsyc.1985.01790320042006",
   "drugs": [],
@@ -26836,6 +28370,7 @@
   "authors": [
    "Fahn S"
   ],
+  "countries": [],
   "date": "1985-04",
   "doi": "",
   "drugs": [],
@@ -26893,6 +28428,7 @@
   "authors": [
    "Gerlach J"
   ],
+  "countries": [],
   "date": "1985",
   "doi": "10.1007/978-3-642-70140-5_12",
   "drugs": [],
@@ -26945,6 +28481,7 @@
    "Bownes IT",
    "Curran P"
   ],
+  "countries": [],
   "date": "1984-11",
   "doi": "10.1111/j.1600-0447.1984.tb01230.x",
   "drugs": [],
@@ -26994,6 +28531,7 @@
    "Piccirilli M",
    "Rizzo PA"
   ],
+  "countries": [],
   "date": "1984",
   "doi": "",
   "drugs": [],
@@ -27045,6 +28583,7 @@
    "Munetz MR",
    "Cornes CL"
   ],
+  "countries": [],
   "date": "1983-12",
   "doi": "",
   "drugs": [],
@@ -27095,6 +28634,7 @@
    "Weiner WJ",
    "Luby ED"
   ],
+  "countries": [],
   "date": "1983-11",
   "doi": "",
   "drugs": [],
@@ -27140,6 +28680,7 @@
   "authors": [
    "Fahn S"
   ],
+  "countries": [],
   "date": "1983-06",
   "doi": "10.1097/00002826-198306000-00009",
   "drugs": [],
@@ -27186,6 +28727,7 @@
   "authors": [
    "Fahn S"
   ],
+  "countries": [],
   "date": "1983",
   "doi": "",
   "drugs": [],

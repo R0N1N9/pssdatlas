@@ -92,6 +92,17 @@ button:disabled { opacity: 0.6; cursor: default; }
 #guide ul { margin: 6px 0; padding-left: 20px; max-width: 90ch; }
 #guide li { margin: 3px 0; }
 #upBox code { background: var(--grid); padding: 1px 5px; border-radius: 4px; }
+.mapwrap { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(240px, 1fr); gap: 18px; align-items: start; margin-top: 6px; }
+@media (max-width: 760px) { .mapwrap { grid-template-columns: 1fr; } }
+#worldMap svg { display: block; width: 100%; height: auto; }
+#worldMap path { stroke: var(--surface); stroke-width: 0.5; stroke-linejoin: round; }
+#worldMap path.on { cursor: pointer; }
+#worldMap path.on:hover, #worldMap path.on:focus { stroke: var(--text); stroke-width: 1.2; outline: none; }
+.ramp { display: flex; align-items: flex-start; gap: 2px; font-size: 12px; color: var(--text-2); flex-wrap: wrap; }
+.ramp span { display: inline-flex; flex-direction: column; width: 52px; white-space: nowrap; }
+.ramp span i { display: block; height: 10px; width: 100%; margin: 0 0 3px; border-radius: 0; }
+#mapTable td:first-child { white-space: nowrap; }
+#mapTable tr.sel td { background: var(--grid); }
 footer { color: var(--text-3); font-size: 12.5px; margin-top: 24px; }
 </style>
 </head>
@@ -103,7 +114,7 @@ footer { color: var(--text-3); font-size: 12.5px; margin-top: 24px; }
 <p class="small" id="stamp"></p>
 <div id="upBox" role="status" aria-live="polite"></div>
 <div class="parts"><div class="seg" id="seg" role="group" aria-label="Drug group"></div><p class="small" id="partNote" style="margin:6px 0 0"></p></div>
-<nav><a href="#guide">Background guide</a><a href="#timeline">Timeline</a><a href="#matrix">Evidence matrix</a><a href="#gaps">Research gaps</a><a href="#treat">Treatments</a><a href="#trials">Trials</a><a href="#faers">Drug-safety signals</a><a href="#targets">Drug targets</a><a href="#patients">Patient reports</a><a href="#explore">Paper explorer</a></nav>
+<nav><a href="#guide">Background guide</a><a href="#timeline">Timeline</a><a href="#matrix">Evidence matrix</a><a href="#gaps">Research gaps</a><a href="#treat">Treatments</a><a href="#trials">Trials</a><a href="#faers">Drug-safety signals</a><a href="#map">World map</a><a href="#targets">Drug targets</a><a href="#patients">Patient reports</a><a href="#explore">Paper explorer</a></nav>
 <div class="note">Tags are assigned automatically by keyword rules and will contain errors; a tag means a paper <em>discusses</em> a topic, not that it supports it. This is a research-navigation aid, not medical advice.</div>
 
 <div class="tiles" id="tiles"></div>
@@ -163,6 +174,17 @@ footer { color: var(--text-3); font-size: 12.5px; margin-top: 24px; }
   <div class="note">Spontaneous reports cannot establish causation or incidence. They are affected by publicity, by the underlying illness (depression itself impairs sexual function) and by under-reporting. The database does not record whether a symptom persisted after the drug was stopped, so these figures describe sexual adverse events in general, not PSSD specifically.</div>
 </section>
 
+<section id="map">
+  <h2>World map: where it is reported, studied and trialled</h2>
+  <p class="small" id="mapIntro"></p>
+  <div class="filters">
+    <div class="seg" id="mapLayer" role="group" aria-label="Map layer"></div>
+    <label class="small" id="mapMetricBox">Show <select id="mapMetric"><option value="reports">number of reports</option><option value="share">share of all reports for these drugs</option></select></label>
+  </div>
+  <div class="mapwrap"><div id="worldMap"></div><div><div class="legend" id="mapLegend"></div><div class="scroll"><table id="mapTable"></table></div></div></div>
+  <div class="note" id="mapNote"></div>
+</section>
+
 <section id="targets">
   <h2>Drug targets</h2>
   <p class="small">Two starting points for drug discovery: which proteins the implicated drugs actually bind, and how workable each candidate target is.</p>
@@ -191,7 +213,7 @@ footer { color: var(--text-3); font-size: 12.5px; margin-top: 24px; }
     <input type="search" id="q" placeholder="Search titles and abstracts" aria-label="Search titles and abstracts">
     <select id="fScope" aria-label="Scope"></select><select id="fType" aria-label="Study design"></select>
     <select id="fHyp" aria-label="Hypothesis"></select><select id="fTx" aria-label="Treatment"></select>
-    <select id="fDrug" aria-label="Drug"></select><select id="fSym" aria-label="Symptom"></select>
+    <select id="fDrug" aria-label="Drug"></select><select id="fSym" aria-label="Symptom"></select><select id="fCountry" aria-label="Author country"></select>
     <select id="fSort" aria-label="Sort order"><option value="new">Newest first</option><option value="old">Oldest first</option></select>
     <button id="reset">Reset</button><button id="csv">Download CSV</button>
   </div>
@@ -200,7 +222,7 @@ footer { color: var(--text-3); font-size: 12.5px; margin-top: 24px; }
   <p><button id="more">Show more</button></p>
 </section>
 
-<footer>Sources: PubMed (NCBI E-utilities), Europe PMC preprints, ClinicalTrials.gov, openFDA drug adverse-event reports, Open Targets Platform, ChEMBL. Generated by pssd-atlas.</footer>
+<footer>Sources: PubMed (NCBI E-utilities), Europe PMC preprints, ClinicalTrials.gov, openFDA drug adverse-event reports, Open Targets Platform, ChEMBL. Country outlines: Natural Earth. Generated by pssd-atlas.</footer>
 </main>
 <div id="tip" role="tooltip"></div>
 

@@ -50,6 +50,8 @@ The report then shows:
 - **Registered trials**
 - **Drug-safety signals**: reporting odds ratios with 95% CIs for sexual
   adverse events, per drug, with comparator drugs
+- **World map**: where the problem is reported, studied and trialled, country by
+  country (see below)
 - **Paper explorer**: full-text search and filters over every record, with CSV export
 
 The same data is written to `data/` as JSON and CSV for your own analysis.
@@ -163,6 +165,40 @@ Binding data are incomplete and uneven across drugs, and many values rest on a
 single experiment. No sensory-ganglion expression data are available from this
 source.
 
+### World map
+
+A map of the world with three layers, all following the view selector:
+
+| Layer | What each country's shade means | Source |
+|---|---|---|
+| Adverse-event reports | FDA reports of sexual dysfunction for the view's drugs, by country where the event happened; optionally as a share of all reports for those drugs from that country | openFDA (`occurcountry`) |
+| Research | Persistent-dysfunction papers (core and related) with at least one author working there | PubMed affiliations |
+| Trials | Registered studies with a site there | ClinicalTrials.gov |
+
+Select a country for all three counts and a link to its papers; the paper
+explorer can also be filtered by author country. A table beside the map lists
+every country, including ones too small to draw.
+
+**No layer shows where the condition is most common.** No data source measures
+that. FAERS is a US database, so US reports dominate and foreign reports are
+mostly serious cases sent in by manufacturers; the share view corrects for some
+of this. Research and trials show where researchers work. Affiliations are
+matched to countries by name, province, zip code or e-mail domain; about 12% of
+papers cannot be placed, and a few placements will be wrong.
+
+Country outlines are Natural Earth 1:110m (public domain), pre-projected into
+`pssd_atlas/world.json` by `tools/build_world.py`.
+
+### Keeping it current automatically
+
+`.github/workflows/update.yml` runs the full update every Monday (and on demand
+from the Actions tab), then commits the new data and report. To get a live page,
+turn on GitHub Pages for the repository with `docs/` as the source; the page then
+refreshes itself weekly. Patient posts are left out of these runs because their
+text is only on your machine; run `update` locally to refresh them. GitHub pauses
+scheduled workflows in repositories with no activity for 60 days; the weekly
+commits count as activity.
+
 The report also has a light/dark toggle, and the paper explorer sorts by
 publication date (newest or oldest first).
 
@@ -200,6 +236,8 @@ pssd_atlas/
   cli.py            update, report, new, serve, import
   pubmed.py, europepmc.py, trials.py, faers.py, targets.py
                     one collector per public source
+  geo.py            country names in affiliations and registries; FAERS reports by country
+  world.json        country outlines for the world map
   community.py, blogs.py, reddit.py, forumpage.py
                     patient posts and articles, reduced to tags
   classify.py       scope, study design, hypothesis and treatment tagging
@@ -211,6 +249,8 @@ data/               papers, trials, FAERS, targets and community data (JSON, CSV
 docs/index.html     the self-contained report
 analysis/           expression-dataset catalogue and re-analysis
 tests/              unittest suite
+tools/              build_world.py (regenerates world.json)
+.github/workflows/  weekly scheduled update
 ```
 
 ## Limitations

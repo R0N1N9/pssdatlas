@@ -5,6 +5,7 @@ from __future__ import annotations
 import re
 import xml.etree.ElementTree as ET
 
+from . import geo
 from .http import Client
 
 BASE = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
@@ -54,10 +55,15 @@ def parse(xml_text: str) -> list[dict]:
         # First publication: the earlier of the electronic date and the journal-issue date.
         dates = [d for d in (_date(a.find("ArticleDate")), _date(a.find("Journal/JournalIssue/PubDate"))) if d]
         date = min(dates, key=lambda d: (d + "-99-99")[:10]) if dates else ""
-        authors = []
+        authors, countries = [], []
         for au in a.findall("AuthorList/Author"):
             name = " ".join(x for x in (_text(au.find("LastName")), _text(au.find("Initials"))) if x)
             authors.append(name or _text(au.find("CollectiveName")))
+            for aff in au.findall("AffiliationInfo/Affiliation"):
+                for part in _text(aff).split(";"):   # several institutions in one string
+                    iso = geo.affiliation_country(part)
+                    if iso and iso not in countries:
+                        countries.append(iso)
         doi = ""
         for aid in art.findall("PubmedData/ArticleIdList/ArticleId"):
             if aid.get("IdType") == "doi":
@@ -71,6 +77,7 @@ def parse(xml_text: str) -> list[dict]:
             "year": int(date[:4]) if date else None,
             "journal": _text(a.find("Journal/ISOAbbreviation")) or _text(a.find("Journal/Title")),
             "authors": [x for x in authors if x],
+            "countries": countries,   # where the authors work, first author's country first
             "doi": doi,
             "url": f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/",
             "pub_types": [_text(p) for p in a.findall("PublicationTypeList/PublicationType")],

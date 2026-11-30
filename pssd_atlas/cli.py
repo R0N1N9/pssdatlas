@@ -10,12 +10,12 @@ import json
 import sys
 from pathlib import Path
 
-from . import blogs, classify, community, forumpage, targets, config, europepmc, faers, pubmed, reddit, report, server, trials
+from . import blogs, classify, community, forumpage, geo, targets, config, europepmc, faers, pubmed, reddit, report, server, trials
 from .http import Client
 
 SCOPE_RANK = {"core": 0, "related": 1, "adjacent": 2}
 IMPORTABLE = {".html", ".htm", ".txt", ".md"}
-SOURCES = ("pubmed", "preprints", "trials", "faers", "reddit", "blogs", "targets")
+SOURCES = ("pubmed", "preprints", "trials", "faers", "geo", "reddit", "blogs", "targets")
 
 
 def _log(msg: str) -> None:
@@ -144,6 +144,17 @@ def cmd_update(args, log=_log) -> int:
     if fa is None:
         fa = _read(data / "faers.json", {"rows": [], "reactions": [], "n_reports": 0, "composite_terms": []})
 
+    def get_geo():
+        log("- openFDA reports by country, per drug group")
+        every = [d["name"] for d in cfg.faers_drugs if not d.get("control")]
+        groups = {p.id: sorted(p.drugs) if not p.everything else every for p in cfg.partitions} or {"all": every}
+        return geo.reports_by_country(client, groups, cfg.faers_composite)
+
+    fg = run("geo", get_geo)
+    if fg is None:
+        fg = _read(data / "faers_geo.json", {})
+    _write(data / "faers_geo.json", fg)
+
     def get_targets():
         log("- target dossiers and drug-binding data (a few minutes on first run)")
         slow = Client(cache_dir=None if args.no_cache else Path(args.cache), cache_ttl=30 * 86400, min_interval=0.25)
@@ -260,11 +271,11 @@ def write_csv(data: Path, papers, trial_list, fa) -> None:
                 w.writerow(["; ".join(map(str, v)) if isinstance(v, list) else ("" if v is None else v)
                             for v in (r.get(c) for c in cols)])
 
-    dump("papers.csv", papers, ["id", "source", "scope", "date", "year", "study_type", "title", "journal", "authors", "doi",
-                                "url", "hypotheses", "interventions", "drugs", "first_seen"])
+    dump("papers.csv", papers, ["id", "source", "scope", "date", "year", "study_type", "title", "journal", "authors", "countries",
+                                "doi", "url", "hypotheses", "interventions", "drugs", "first_seen"])
     dump("trials.csv", trial_list, ["id", "scope", "status", "phases", "study_type", "enrollment", "start",
                                     "completion", "brief_title", "conditions", "interventions",
-                                    "intervention_tags", "sponsor", "has_results", "url", "first_seen"])
+                                    "intervention_tags", "sponsor", "countries", "has_results", "url", "first_seen"])
     dump("faers.csv", fa["rows"], ["drug", "drug_class", "control", "reaction", "a", "b", "c", "d", "drug_total",
                                    "reaction_total", "ror", "ror_lo", "ror_hi", "prr", "prr_lo", "prr_hi", "signal"])
 
