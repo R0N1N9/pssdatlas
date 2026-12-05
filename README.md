@@ -229,3 +229,7 @@ tests/              unittest suite
 - **ClinicalTrials.gov only.** EU CTIS, ISRCTN and other registries are not searched.
 
 This is a research-navigation aid, not medical advice.
+
+## Research proposal (draft)
+
+`research/` holds an unverified draft research proposal built on this atlas (six mechanistic hypotheses and a proposed case-control study) and a first pass at scoring candidate DNA variants with AlphaGenome. See `research/README.md` for its status and limits.

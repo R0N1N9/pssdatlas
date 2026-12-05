@@ -1,0 +1,14 @@
+rsid,gene,chromosome,position_hg38,reference,alternate,common_name,evidence,pmid,evidence_level,note
+rs6311,HTR2A,chr13,46897343,C,T,-1438 G/A (promoter),GG genotype linked to SSRI sexual dysfunction (OR 3.6); a later study in women found no association; a third found combined effect with rs6313 and 5-HTTLPR,16710319;24533444;31792367,mixed,Gene is on the reverse strand so forward-strand C/T equals the published G/A
+rs6313,HTR2A,chr13,46895805,G,A,102 T/C (synonymous),T allele linked to sertraline sexual dysfunction in one study,31792367,single study,Forward-strand G/A equals published C/T
+rs6295,HTR1A,chr5,63962738,C,G,C-1019G (promoter),Linked to lifelong premature ejaculation; high-expression serotonin genotypes linked to reduced desire on SSRIs in older adults,30266578;24021217,indirect,Promoter variant known to alter HTR1A transcription
+rs1800497,ANKK1/DRD2,chr11,113400106,G,A,Taq1A,Tested with DRD2 -141C in antipsychotic sexual dysfunction in men with schizophrenia,21749219,single study,Abstract reports the -141C result; Taq1A result needs the full text
+rs1799732,DRD2,chr11,113475529,,,-141C Ins/Del (promoter),Del allele possibly protective against antipsychotic sexual dysfunction,21749219,single study,One-base insertion/deletion: needs an anchored reference/alternate pair before input; not ready to paste
+rs3813929,HTR2C,chrX,114584047,C,T,-759 C/T (promoter),T carriers had higher prolactin on aripiprazole in healthy volunteers,31520576,indirect,Promoter of the receptor all three drugs block
+rs6318,HTR2C,chrX,114731326,C,G,Cys23Ser,Candidate only,,candidate,Coding change; a regulatory model may show little
+rs6280,DRD3,chr3,114171968,C,T,Ser9Gly,Ser/Ser had lower prolactin on aripiprazole,31520576,indirect,Coding change
+rs1800544,ADRA2A,chr10,111076745,G,C,-1291 C/G (promoter),Candidate only: promoter of the receptor mirtazapine and quetiapine block,,candidate,
+rs6265,BDNF,chr11,27658369,C,T,Val66Met,Linked to lubrication difficulty on SSRIs in women; part of a combined model in another study,27787964;31792367,weak,Coding change
+rs523349,SRD5A2,chr2,31580636,G,C,V89L,Candidate only: alters 5-alpha-reductase type 2 activity; no study in post-drug sexual dysfunction found,,candidate,Confirm which allele the reference genome carries before interpreting direction
+rs762551,CYP1A2,chr15,74749576,C,A,*1F (-163 C>A),Candidate only: affects olanzapine clearance,,candidate,Relevant tissue is liver
+rs35599367,CYP3A4,chr7,99768693,G,A,*22,Candidate only: affects quetiapine clearance,,candidate,Relevant tissue is liver
