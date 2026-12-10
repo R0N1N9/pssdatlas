@@ -35,3 +35,40 @@ Run on 2026-12-05 in Google Colab with `alphagenome` 2.1.0 (v1 client, recommend
 - No negative-control variants were scored. A fair next step is to score a set of random common variants in the same promoters and compare effect sizes.
 - The log base of the LFC score was not confirmed from the documentation; percentages are approximate either way.
 - No patient genotype data exist to test any of this against.
+
+---
+
+## Second run (2026-12-10): promoter negative-control benchmark & `SRD5A2` neural regulatory map
+
+Run in Google Colab using `research/alphagenome_followup.py` (`715,064` variant-score rows across `rs3813929` + `30` Ensembl GRCh38 biallelic dbSNP SNVs sampled across the `±2 kb` promoter windows of `HTR2C`, `HTR2A`, `HTR1A`, `DRD2`, `ADRA2A`, and `SRD5A2`, plus `predict_interval` over 1 Mb centered on `SRD5A2`).
+
+### 1. Empirical calibration of `rs3813929` (`HTR2C` -759 C/T)
+Evaluated with `GeneMaskLFCScorer(RNA_SEQ)` on each variant's own `candidate_gene` across `15` neural tracks (`brain|cortex|hypothal|spinal|nerve|neuron|accumbens`):
+
+| Rank (of 31) | Role | Gene | Variant | Median LFC | Median quantile |
+|---:|---|---|---|---:|---:|
+| 1 | control | `HTR2C` | `rs1602616607` | +0.1024 | +0.9999 |
+| **2** | **benchmark** | **`HTR2C`** | **`rs3813929`** | **+0.0538** | **+0.9998** |
+| 3 | control | `HTR2A` | `rs887017805` | -0.0348 | -0.9995 |
+| 4 | control | `SRD5A2` | `rs1215174536` | -0.0314 | -0.9994 |
+| 5 | control | `ADRA2A` | `rs893750247` | -0.0300 | -0.9994 |
+| 6–31 | controls (26 variants) | all 6 genes | range `rs950766009`..`rs1927233627` | `|LFC|` 0.0003–0.0148 (median ~0.0042) | — |
+
+- **Takeaway:** `rs3813929` ranks **#2 of 31 (96.7th percentile)** by `|median LFC|`, roughly **12–13× larger** than the median promoter control (`~0.0042`). Only one sampled dbSNP control (`rs1602616607`, also in the `HTR2C` promoter) exceeded it. This confirms `rs3813929`'s predicted regulatory signal is not typical promoter background noise. (As before, this is an in-silico reference-genome prediction and does not prove clinical association without patient genotypes.)
+
+### 2. Predicted neural regulatory landscape around `SRD5A2` (`chr2:31,581,000`, hg38)
+Top 500 bp binned peaks within `±25 kb` of the `SRD5A2` TSS across neural ontology terms (`UBERON:0000955` brain, `UBERON:0001870` frontal cortex, `UBERON:0002240` spinal cord, `UBERON:0001323` tibial nerve):
+
+| Modality | Res (bp) | Tissue (`ontology`) | Mark | Window start (hg38) | Dist from TSS (bp) | Mean signal |
+|---|---:|---|---|---:|---:|---:|
+| `chip_histone` | 128 | Brain (`UBERON:0000955`) | `H3K27me3` | `31,580,489` | `-511` | `1906.0` |
+| `chip_histone` | 128 | Brain (`UBERON:0000955`) | `H3K27me3` | `31,579,977` | `-1023` | `1840.0` |
+| `chip_histone` | 128 | Brain (`UBERON:0000955`) | `H3K27me3` | `31,581,001` | `+1` | `1768.0` |
+| `chip_histone` | 128 | Spinal cord (`UBERON:0002240`) | `H3K27me3` | `31,579,977` | `-1023` | `1694.0` |
+| `dnase` | 1 | Brain (`UBERON:0000955`) | — | `31,580,500` | `-500` | `0.136` |
+| `dnase` | 1 | Frontal cortex (`UBERON:0001870`) | — | `31,580,500` | `-500` | `0.117` |
+| `dnase` | 1 | Tibial nerve (`UBERON:0001323`) | — | `31,558,500` | `-22,500` | `0.085` |
+| `rna_seq` | 1 | Tibial nerve (`UBERON:0001323`) | — | `31,580,500` | `-500` | `0.025` |
+| `rna_seq` | 1 | Spinal cord (`UBERON:0002240`) | — | `31,580,500` | `-500` | `0.006` |
+
+- **Biological interpretation (hypothesis-generating):** AlphaGenome predicts the `SRD5A2` promoter (`chr2:31,580,000–31,581,500`) sits in a **strongly `H3K27me3`-enriched (Polycomb-repressed/poised)** chromatin state in baseline adult human brain and spinal cord, with low DNase accessibility and minimal baseline transcription. Polycomb-marked promoters are classically susceptible to de novo DNA methylation lock-in—a testable epigenetic link to the CSF-specific `SRD5A2` promoter methylation reported in PFS (PMID `31272082`). In peripheral nerve (`UBERON:0001323`), a distinct distal DNase peak appears at `-22.5 kb` (`chr2:31,558,500`), flagging a candidate peripheral regulatory element for future DRG/nerve profiling.
