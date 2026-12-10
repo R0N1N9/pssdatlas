@@ -58,8 +58,8 @@ NEURAL_ONTOLOGY_TERMS = [
 ]
 
 
-def fetch_ensembl_common_snvs(chrom: str, center: int, half_window: int = 2000, max_n: int = 6) -> list[tuple]:
-    """Fetch common biallelic SNVs (MAF >= 0.05) from Ensembl GRCh38 REST API."""
+def fetch_ensembl_common_snvs(chrom: str, center: int, half_window: int = 2000, max_n: int = 5) -> list[tuple]:
+    """Fetch biallelic dbSNP SNVs from Ensembl GRCh38 REST API within +/- half_window of center."""
     start = max(1, center - half_window)
     end = center + half_window
     url = f"https://rest.ensembl.org/overlap/region/human/{chrom}:{start}-{end}?feature=variation;content-type=application/json"
@@ -74,26 +74,26 @@ def fetch_ensembl_common_snvs(chrom: str, center: int, half_window: int = 2000, 
     out = []
     for it in items:
         alleles = it.get("alleles") or []
-        maf = it.get("minor_allele_freq")
         rsid = it.get("id", "")
         pos = it.get("start")
+        maf = it.get("minor_allele_freq")
         if (
             rsid.startswith("rs")
             and rsid != BENCHMARK_VARIANT[0]
             and len(alleles) == 2
             and all(a in ("A", "C", "G", "T") for a in alleles)
-            and maf is not None
-            and float(maf) >= 0.05
             and pos is not None
         ):
-            out.append((rsid, f"chr{chrom}", int(pos), alleles[0], alleles[1], float(maf)))
-    # Evenly subsample across window so controls aren't tightly clustered
-    out.sort(key=lambda x: x[2])
-    if len(out) > max_n:
-        idx = np.linspace(0, len(out) - 1, max_n, dtype=int)
-        out = [out[i] for i in idx]
+            out.append((rsid, f"chr{chrom}", int(pos), alleles[0], alleles[1], float(maf) if maf is not None else None))
+    # Prefer variants with MAF >= 0.05 if Ensembl provides MAF; otherwise evenly sample dbSNP SNVs
+    common = [x for x in out if x[5] is not None and x[5] >= 0.05]
+    pool = common if len(common) >= max_n else out
+    pool.sort(key=lambda x: x[2])
+    if len(pool) > max_n:
+        idx = np.linspace(0, len(pool) - 1, max_n, dtype=int)
+        pool = [pool[i] for i in idx]
     time.sleep(0.25)
-    return out
+    return pool
 
 
 def main() -> None:
@@ -108,7 +108,7 @@ def main() -> None:
 
     api_key = os.environ.get("ALPHAGENOME_API_KEY") or getpass.getpass("AlphaGenome API key: ")
     model = dna_client.create(api_key)
-    out_dir = Path(__file__).resolve().parent
+    out_dir = Path(__file__).resolve().parent if "__file__" in globals() else Path(".")
 
     # --- Part 1: Negative-control promoter variant benchmark ---
     print("1) Fetching common GRCh38 promoter negative-control SNVs from Ensembl...")
@@ -162,12 +162,13 @@ def main() -> None:
         ontology_terms=NEURAL_ONTOLOGY_TERMS,
     )
 
-    # Summarize peak signal in 500 bp bins within +/- 25 kb of SRD5A2 TSS
+    # Summarize peak signal in ~500 bp bins within +/- 25 kb of SRD5A2 TSS,
+    # accounting for per-modality resolution (e.g., 1 bp for DNASE/ATAC vs 128 bp for CHIP_HISTONE).
     win_start = SRD5A2_CENTER - 25_000
     win_end = SRD5A2_CENTER + 25_000
-    rel_start = win_start - srd_interval.start
-    rel_end = win_end - srd_interval.start
-    bin_size = 500
+    rel_start_bp = win_start - srd_interval.start
+    rel_end_bp = win_end - srd_interval.start
+    target_bin_bp = 500
 
     peak_rows = []
     for attr in ("dnase", "atac", "chip_histone", "rna_seq"):
@@ -175,23 +176,34 @@ def main() -> None:
         if track is None or getattr(track, "values", None) is None:
             continue
         vals = np.asarray(track.values)
+        if vals.size == 0 or vals.shape[0] == 0:
+            continue
+        res_bp = getattr(track, "resolution", None) or max(1, round(srd_interval.width / vals.shape[0]))
+        idx_start = max(0, rel_start_bp // res_bp)
+        idx_end = min(vals.shape[0], rel_end_bp // res_bp)
+        sub = vals[idx_start:idx_end]
+        step = max(1, round(target_bin_bp / res_bp))
+        n_bins = sub.shape[0] // step
+        if n_bins == 0:
+            continue
         meta = track.metadata
-        sub = vals[rel_start:rel_end]
-        n_bins = sub.shape[0] // bin_size
-        binned = sub[: n_bins * bin_size].reshape(n_bins, bin_size, -1).mean(axis=1)
+        binned = sub[: n_bins * step].reshape(n_bins, step, -1).mean(axis=1)
+        actual_bin_bp = step * res_bp
         for t_idx in range(binned.shape[1]):
             t_meta = meta.iloc[t_idx].to_dict() if hasattr(meta, "iloc") else {}
-            top_bins = np.argsort(binned[:, t_idx])[-5:][::-1]
+            k = min(5, n_bins)
+            top_bins = np.argsort(binned[:, t_idx])[-k:][::-1]
             for b in top_bins:
-                b_start = win_start + int(b) * bin_size
+                b_start = srd_interval.start + (idx_start + int(b) * step) * res_bp
                 peak_rows.append({
                     "modality": attr,
+                    "resolution_bp": res_bp,
                     "track_index": t_idx,
                     "track_name": t_meta.get("name", ""),
                     "ontology": t_meta.get("ontology_curie", ""),
                     "histone_mark": t_meta.get("histone_mark", ""),
                     "bin_start_hg38": b_start,
-                    "bin_end_hg38": b_start + bin_size,
+                    "bin_end_hg38": b_start + actual_bin_bp,
                     "dist_from_tss_bp": b_start - SRD5A2_CENTER,
                     "mean_signal": float(binned[b, t_idx]),
                 })
