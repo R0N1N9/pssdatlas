@@ -1,6 +1,8 @@
 # Researcher Outreach Brief: Persistent Sexual and Sensory Dysfunction Across Non-SSRI Psychotropics
 
 **Repository:** https://github.com/R0N1N9/pssdatlas  
+**Live Interactive Atlas:** https://r0n1n9.github.io/pssdatlas/  
+**Preprint Draft:** `research/manuscript_faers.md` | **REDCap Schema:** `research/redcap_data_dictionary.csv`  
 **Date:** 2026-12-10  
 **Scope:** Open, reproducible desk-research package and stratification-first biomarker study proposal covering persistent post-drug sexual and sensory dysfunction after **SSRIs/SNRIs, atypical antipsychotics (olanzapine, quetiapine, aripiprazole), and mirtazapine**.
 
@@ -19,6 +21,7 @@ This cross-class convergence is a high-leverage mechanistic filter: any pathway 
      - **Aripiprazole:** `a = 14`, ROR **10.29** (`6.01–17.64`); `11/23` Primary Suspect with zero SSRI/SNRI/5-ARI, `3` strict monotherapy (median age `35.0`, `13/23` disabling).
      - **Olanzapine:** `a = 5`, ROR **4.02** (`1.66–9.75`); **5/5** had zero SSRI/SNRI/5-ARI co-reported (`4/5` Primary Suspect, `1` strict monotherapy; median age `33.5`).
      - **Quetiapine:** `a = 7`, ROR **3.53** (`1.67–7.48`); `5/13` Primary Suspect with zero SSRI/SNRI/5-ARI.
+     - **Active psychiatric comparators (`research/faers_publication.md`):** **lamotrigine** (`102,865` clean reports) and **buspirone** (`5,889`) had **0** genital-numbness cases in both pre- and post-2019 eras; **lithium** (`2` cases) did not signal; **bupropion** signaled post-2019 (`10` cases, ROR `6.16`, classic SSRI-switch/protopathic confounding), while **mirtazapine** (`ROR 25.70`) exceeded bupropion by `>4×`.
      - **Negative controls (metformin, atorvastatin, omeprazole, amoxicillin):** **0/4** show a signal on `GENITAL HYPOAESTHESIA` (ROR `0.61–1.67`), `GENITAL ANAESTHESIA` (`0` clean cases), or `EMOTIONAL POVERTY`.
    - *Explicit limits:* Spontaneous reports cannot confirm post-withdrawal persistence or rule out unrecorded prior SSRI use.
 2. **Public Transcriptomic Gap & Reanalysis (`analysis/GEO_CATALOGUE.md`, `analysis/REANALYSIS.md`):**
@@ -28,7 +31,7 @@ This cross-class convergence is a high-leverage mechanistic filter: any pathway 
    - ClinicalTrials.gov v2 (`2026-12-10`) shows **0** open recruiting/not-yet-recruiting trials for post-drug sexual dysfunction, versus `68` open trials across Peyronie's disease (`16`), penile tissue engineering (`24`, incl. Wake Forest `NCT03463239`), and small-fibre neuropathy (`29`).
 4. **ChEMBL Target Overlap & Genetics Groundwork (`research/cross_class_summary.md`, `research/alphagenome_results.md`):**
    - Cross-class binding (`pKi ≥ 6.0`) converges on `HTR2A`, `HTR2C`, `HRH1`, `ADRA2A/C`, `CHRM1/4`, plus `HTR7` across all three of `{olanzapine, quetiapine, mirtazapine}`.
-   - First-pass AlphaGenome regulatory scoring across 12 pharmacogenomic variants flagged the X-linked `HTR2C` promoter variant `rs3813929` (`-759 C/T`, median LFC `+0.040` across 30 neural tracks; negative-control benchmark script ready in `research/alphagenome_followup.py`).
+   - AlphaGenome regulatory scoring (`research/alphagenome_results.md`) ranked the X-linked `HTR2C` promoter variant `rs3813929` (`-759 C/T`) **#2 of 31 (`96.7th` percentile, median LFC `+0.0538`)** against 30 promoter dbSNP negative controls (~12× typical promoter noise), and predicted that the `SRD5A2` promoter (`chr2:31,580,000–31,581,500`) sits in a strongly **`H3K27me3`-enriched (Polycomb-repressed)** chromatin state in baseline adult brain and spinal cord—a testable mechanistic bridge to CSF-specific `SRD5A2` DNA methylation (PMID `31272082`).
 
 ## 3. Proposed Stage B Collaboration: Stratification-First Biomarker Study
 Rather than treating persistent post-drug patients as one homogeneous syndrome, we propose a small matched case-control study (`20–30` patients **explicitly including non-SSRI antipsychotic/mirtazapine cases** vs. matched controls) testing whether patients separate into objective biomarker subgroups:

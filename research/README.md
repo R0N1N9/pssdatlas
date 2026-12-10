@@ -10,6 +10,7 @@
 | `alphagenome_score.py` | Script that scores those variants with AlphaGenome (needs your own API key) |
 | `alphagenome_results.md` | Results of the first scoring run and their limits |
 | `alphagenome_followup.py` | Follow-up AlphaGenome script: Ensembl GRCh38 common-variant promoter negative controls (to calibrate `rs3813929`) and `SRD5A2` neural regulatory peak mapping (`DNASE`, `ATAC`, `CHIP_HISTONE`, `RNA_SEQ`) |
+| `cellgemma_screen.py` | CellGemma (`google/cellgemma-e4b`) GPU virtual cross-class drug perturbation screen (SSRIs, mirtazapine, antipsychotics, 5-ARI/retinoid vs. active negative controls `lamotrigine`/`buspirone`) in DRG sensory and hypothalamus/NAc neuron contexts |
 | `cross_class_analysis.py`, `cross_class_summary.md` | Cross-class FAERS disproportionality (olanzapine, quetiapine, mirtazapine vs. SSRIs & comparators), openFDA MedDRA PT check, and ChEMBL target overlap (`pKi >= 6.0`) |
 | `faers_sensitivity.py`, `faers_sensitivity.csv`, `faers_sensitivity.json`, `faers_sensitivity.md` | FAERS co-prescription / masking sensitivity analysis removing all SSRI, SNRI, 5-ARI, and isotretinoin co-reports, plus case-level Primary Suspect & monotherapy audit for genital numbness |
 | `faers_deep_dive.py`, `faers_deep_dive.json`, `faers_deep_dive.md` | Deep case-level FAERS audit (Primary Suspect, monotherapy, demographics, seriousness, year trends, co-reported symptom clusters) across mirtazapine, aripiprazole, quetiapine, and olanzapine |
