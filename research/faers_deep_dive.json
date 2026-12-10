@@ -1,0 +1,348 @@
+{
+  "date": "2026-12-10",
+  "results": [
+    {
+      "drug": "mirtazapine",
+      "n": 35,
+      "primary_suspect": 28,
+      "no_ssri_snri_5ari": 23,
+      "ps_and_no_ssri_snri_5ari": 21,
+      "strict_monotherapy": 12,
+      "sex": {
+        "male": 28,
+        "unknown": 2,
+        "female": 5
+      },
+      "age_n": 31,
+      "age_median": 31.0,
+      "age_range": "17\u201369",
+      "serious": 34,
+      "disability": 14,
+      "hospitalization": 5,
+      "years": {
+        "2013": 1,
+        "2017": 1,
+        "2019": 1,
+        "2020": 1,
+        "2021": 6,
+        "2022": 8,
+        "2023": 8,
+        "2024": 3,
+        "2025": 4,
+        "2026": 2
+      },
+      "top_co_reactions": [
+        [
+          "ERECTILE DYSFUNCTION",
+          23
+        ],
+        [
+          "LOSS OF LIBIDO",
+          11
+        ],
+        [
+          "SEXUAL DYSFUNCTION",
+          10
+        ],
+        [
+          "ANHEDONIA",
+          9
+        ],
+        [
+          "FATIGUE",
+          8
+        ],
+        [
+          "COGNITIVE DISORDER",
+          8
+        ],
+        [
+          "ORGASMIC SENSATION DECREASED",
+          7
+        ],
+        [
+          "WEIGHT DECREASED",
+          6
+        ]
+      ],
+      "top_co_drugs": [
+        [
+          "escitalopram oxalate",
+          12
+        ],
+        [
+          "escitalopram",
+          12
+        ],
+        [
+          "escitslopram",
+          9
+        ],
+        [
+          "atorvastatin calcium",
+          8
+        ],
+        [
+          "sotalol hydrochloride",
+          8
+        ],
+        [
+          "atenolol",
+          8
+        ]
+      ]
+    },
+    {
+      "drug": "aripiprazole",
+      "n": 23,
+      "primary_suspect": 15,
+      "no_ssri_snri_5ari": 14,
+      "ps_and_no_ssri_snri_5ari": 11,
+      "strict_monotherapy": 3,
+      "sex": {
+        "male": 20,
+        "female": 3
+      },
+      "age_n": 21,
+      "age_median": 35.0,
+      "age_range": "21\u201346",
+      "serious": 23,
+      "disability": 13,
+      "hospitalization": 2,
+      "years": {
+        "2019": 6,
+        "2020": 2,
+        "2021": 7,
+        "2022": 1,
+        "2023": 1,
+        "2024": 2,
+        "2025": 2,
+        "2026": 2
+      },
+      "top_co_reactions": [
+        [
+          "ERECTILE DYSFUNCTION",
+          15
+        ],
+        [
+          "SEXUAL DYSFUNCTION",
+          9
+        ],
+        [
+          "ANORGASMIA",
+          8
+        ],
+        [
+          "EJACULATION DELAYED",
+          7
+        ],
+        [
+          "SUICIDAL IDEATION",
+          7
+        ],
+        [
+          "ANHEDONIA",
+          7
+        ],
+        [
+          "LIBIDO DECREASED",
+          6
+        ],
+        [
+          "ORGANIC ERECTILE DYSFUNCTION",
+          4
+        ]
+      ],
+      "top_co_drugs": [
+        [
+          "escitalopram",
+          8
+        ],
+        [
+          "escitalopram oxalate",
+          8
+        ],
+        [
+          "escitslopram",
+          8
+        ],
+        [
+          "omeprazole",
+          7
+        ],
+        [
+          "omeprazole magnesium",
+          7
+        ],
+        [
+          "methylphenidate hydrochloride",
+          6
+        ]
+      ]
+    },
+    {
+      "drug": "quetiapine",
+      "n": 13,
+      "primary_suspect": 6,
+      "no_ssri_snri_5ari": 7,
+      "ps_and_no_ssri_snri_5ari": 5,
+      "strict_monotherapy": 0,
+      "sex": {
+        "male": 11,
+        "unknown": 1,
+        "female": 1
+      },
+      "age_n": 11,
+      "age_median": 39.0,
+      "age_range": "27\u201366",
+      "serious": 11,
+      "disability": 5,
+      "hospitalization": 2,
+      "years": {
+        "2010": 1,
+        "2012": 1,
+        "2017": 1,
+        "2021": 1,
+        "2022": 1,
+        "2023": 5,
+        "2025": 2,
+        "2026": 1
+      },
+      "top_co_reactions": [
+        [
+          "ERECTILE DYSFUNCTION",
+          8
+        ],
+        [
+          "MUSCLE DISORDER",
+          4
+        ],
+        [
+          "DYSPNOEA",
+          4
+        ],
+        [
+          "ANXIETY",
+          4
+        ],
+        [
+          "DYSURIA",
+          3
+        ],
+        [
+          "CONSTIPATION",
+          3
+        ],
+        [
+          "APATHY",
+          3
+        ],
+        [
+          "PALPITATIONS",
+          3
+        ]
+      ],
+      "top_co_drugs": [
+        [
+          "ergocalciferol",
+          5
+        ],
+        [
+          "citalopram",
+          4
+        ],
+        [
+          "finasteride",
+          4
+        ],
+        [
+          "citalopram hydrobromide",
+          3
+        ],
+        [
+          "sertraline",
+          2
+        ],
+        [
+          "bupropion hydrochloride",
+          1
+        ]
+      ]
+    },
+    {
+      "drug": "olanzapine",
+      "n": 5,
+      "primary_suspect": 4,
+      "no_ssri_snri_5ari": 5,
+      "ps_and_no_ssri_snri_5ari": 4,
+      "strict_monotherapy": 1,
+      "sex": {
+        "male": 5
+      },
+      "age_n": 4,
+      "age_median": 33.5,
+      "age_range": "29\u201338",
+      "serious": 4,
+      "disability": 1,
+      "hospitalization": 0,
+      "years": {
+        "2018": 1,
+        "2019": 1,
+        "2021": 1,
+        "2025": 2
+      },
+      "top_co_reactions": [
+        [
+          "ERECTILE DYSFUNCTION",
+          5
+        ],
+        [
+          "SEXUAL DYSFUNCTION",
+          3
+        ],
+        [
+          "EJACULATION DISORDER",
+          2
+        ],
+        [
+          "DISTURBANCE IN SEXUAL AROUSAL",
+          2
+        ],
+        [
+          "PENILE SIZE REDUCED",
+          2
+        ],
+        [
+          "LIBIDO DECREASED",
+          2
+        ],
+        [
+          "ORGASM ABNORMAL",
+          2
+        ],
+        [
+          "LOSS OF LIBIDO",
+          2
+        ]
+      ],
+      "top_co_drugs": [
+        [
+          "tadalafil",
+          1
+        ],
+        [
+          "aripiprazole",
+          1
+        ],
+        [
+          "lithium carbonate",
+          1
+        ],
+        [
+          "bupropion",
+          1
+        ]
+      ]
+    }
+  ]
+}

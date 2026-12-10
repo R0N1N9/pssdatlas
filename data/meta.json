@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-18",
+ "generated": "2026-12-10",
  "sources": {
   "blogs": {
    "ok": true,
-   "updated": "2026-11-17"
+   "updated": "2026-12-10"
   },
   "faers": {
    "ok": true,
@@ -11,11 +11,11 @@
   },
   "preprints": {
    "ok": true,
-   "updated": "2026-11-18"
+   "updated": "2026-12-10"
   },
   "pubmed": {
    "ok": true,
-   "updated": "2026-11-18"
+   "updated": "2026-12-10"
   },
   "reddit": {
    "configured": true,
@@ -28,7 +28,7 @@
   },
   "trials": {
    "ok": true,
-   "updated": "2026-11-18"
+   "updated": "2026-12-10"
   }
  },
  "version": 1

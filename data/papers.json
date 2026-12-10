@@ -71,13 +71,24 @@
   "id": "PMID:42869998",
   "interventions": [],
   "journal": "Eur Arch Psychiatry Clin Neurosci",
-  "mesh": [],
+  "mesh": [
+   "Humans",
+   "Schizophrenia",
+   "Sexuality",
+   "Qualitative Research",
+   "Antipsychotic Agents",
+   "Psychological Well-Being",
+   "Interpersonal Relations",
+   "Sexual Behavior",
+   "Sexual Dysfunctions, Psychological"
+  ],
   "partitions": [
    "all",
    "ap_mirt"
   ],
   "pub_types": [
    "Journal Article",
+   "Systematic Review",
    "Review"
   ],
   "queries": [
@@ -443,7 +454,16 @@
   "id": "PMID:42492846",
   "interventions": [],
   "journal": "Front Neuroendocrinol",
-  "mesh": [],
+  "mesh": [
+   "Humans",
+   "Animals",
+   "Neurosteroids",
+   "5-alpha Reductase Inhibitors",
+   "3-Oxo-5-alpha-Steroid 4-Dehydrogenase",
+   "Brain",
+   "Finasteride",
+   "Male"
+  ],
   "partitions": [
    "all"
   ],
@@ -490,7 +510,23 @@
   "id": "PMID:42480246",
   "interventions": [],
   "journal": "Reprod Biol",
-  "mesh": [],
+  "mesh": [
+   "Animals",
+   "Male",
+   "Paroxetine",
+   "Rats, Sprague-Dawley",
+   "Selective Serotonin Reuptake Inhibitors",
+   "Rats",
+   "Sexual Behavior, Animal",
+   "Intracellular Signaling Peptides and Proteins",
+   "Dopamine",
+   "Sexual Dysfunction, Physiological",
+   "Nucleus Accumbens",
+   "Neurosecretory Systems",
+   "Sperm Motility",
+   "Ejaculatory Dysfunction",
+   "Preoptic Area"
+  ],
   "partitions": [
    "all",
    "ssri_snri"
