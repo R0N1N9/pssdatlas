@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/R0N1N9/pssdatlas/research/biomarker_schema.json",
+  "title": "PSSD Atlas Cross-Class Stratification Study Record",
+  "description": "De-identified clinical phenotype and multi-modal biomarker schema extending Healy et al. (2022) PSSD criteria to non-SSRI psychotropics (mirtazapine, antipsychotics) and sister post-drug syndromes.",
+  "type": "object",
+  "required": ["record_id", "cohort_group", "age_years", "sex_assigned_birth", "exposure", "phenotype"],
+  "properties": {
+    "record_id": {"type": "string", "description": "De-identified study ID (no PII/PHI)."},
+    "cohort_group": {"type": "string", "enum": ["post_drug_case", "drug_exposed_control", "drug_naive_control"]},
+    "age_years": {"type": "integer", "minimum": 18, "maximum": 90},
+    "sex_assigned_birth": {"type": "string", "enum": ["male", "female", "intersex_or_other"]},
+    "exposure": {
+      "type": "object",
+      "required": ["primary_drug", "drug_classes", "months_since_stop", "prior_ssri_ever"],
+      "properties": {
+        "primary_drug": {"type": "string"},
+        "drug_classes": {
+          "type": "array",
+          "items": {"type": "string", "enum": ["SSRI", "SNRI", "mirtazapine", "atypical_antipsychotic", "typical_antipsychotic", "tricyclic", "5ARI", "isotretinoin", "other"]}
+        },
+        "duration_days": {"type": ["integer", "null"]},
+        "cessation_pattern": {"type": "string", "enum": ["abrupt", "fast_taper", "gradual_taper", "slow_taper", "ongoing_or_unknown"]},
+        "months_since_stop": {"type": "number", "minimum": 0},
+        "prior_ssri_ever": {"type": "boolean"}
+      }
+    },
+    "phenotype": {
+      "type": "object",
+      "properties": {
+        "tactile_genital_numbness": {"type": "integer", "minimum": 0, "maximum": 3},
+        "erogenous_sensation_loss": {"type": "integer", "minimum": 0, "maximum": 3},
+        "libido_loss": {"type": "integer", "minimum": 0, "maximum": 3},
+        "orgasm_pleasure_loss": {"type": "integer", "minimum": 0, "maximum": 3},
+        "emotional_blunting": {"type": "integer", "minimum": 0, "maximum": 3},
+        "cognitive_brain_fog": {"type": "integer", "minimum": 0, "maximum": 3},
+        "dissociation_dpdr": {"type": "integer", "minimum": 0, "maximum": 3},
+        "loss_of_sleepiness_drive": {"type": "integer", "minimum": 0, "maximum": 3},
+        "iief15_total": {"type": ["integer", "null"]},
+        "fsfi_total": {"type": ["number", "null"]},
+        "shaps_anhedonia": {"type": ["integer", "null"]},
+        "isi_insomnia": {"type": ["integer", "null"]},
+        "symptom_windows": {"type": "string", "enum": ["never", "rare_brief", "occasional_days", "progressive_improvement"]}
+      }
+    },
+    "biomarkers": {
+      "type": "object",
+      "properties": {
+        "h1_neurosteroids": {
+          "type": "object",
+          "properties": {
+            "plasma_allopregnanolone_pg_ml": {"type": ["number", "null"]},
+            "plasma_pregnenolone_ng_dl": {"type": ["number", "null"]},
+            "total_testosterone_ng_dl": {"type": ["number", "null"]},
+            "prolactin_ng_ml": {"type": ["number", "null"]},
+            "csf_srd5a2_methylated": {"type": ["boolean", "null"]}
+          }
+        },
+        "h2_peripheral_sfn": {
+          "type": "object",
+          "properties": {
+            "qst_genital_abnormal": {"type": ["boolean", "null"]},
+            "pudendal_ssep_abnormal": {"type": ["boolean", "null"]},
+            "skin_biopsy_ienfd": {"type": ["number", "null"]},
+            "ccm_abnormal": {"type": ["boolean", "null"]}
+          }
+        },
+        "h4_end_organ": {
+          "type": "object",
+          "properties": {
+            "penile_doppler_abnormal": {"type": ["boolean", "null"]},
+            "npt_abnormal": {"type": ["boolean", "null"]}
+          }
+        },
+        "h5_gut_brain": {
+          "type": "object",
+          "properties": {
+            "stool_butyrate_umol_g": {"type": ["number", "null"]},
+            "fecal_calprotectin_ug_g": {"type": ["number", "null"]},
+            "shannon_alpha_diversity": {"type": ["number", "null"]}
+          }
+        },
+        "h6_sleep_autonomic": {
+          "type": "object",
+          "properties": {
+            "psg_rem_pct": {"type": ["number", "null"]},
+            "overnight_hrv_rmssd_ms": {"type": ["number", "null"]}
+          }
+        }
+      }
+    },
+    "genetics": {
+      "type": "object",
+      "properties": {
+        "biobank_consent": {"type": "boolean"},
+        "rs3813929_htr2c": {"type": ["string", "null"]}
+      }
+    }
+  }
+}

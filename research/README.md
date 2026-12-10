@@ -13,6 +13,9 @@
 | `cross_class_analysis.py`, `cross_class_summary.md` | Cross-class FAERS disproportionality (olanzapine, quetiapine, mirtazapine vs. SSRIs & comparators), openFDA MedDRA PT check, and ChEMBL target overlap (`pKi >= 6.0`) |
 | `faers_sensitivity.py`, `faers_sensitivity.csv`, `faers_sensitivity.json`, `faers_sensitivity.md` | FAERS co-prescription / masking sensitivity analysis removing all SSRI, SNRI, 5-ARI, and isotretinoin co-reports, plus case-level Primary Suspect & monotherapy audit for genital numbness |
 | `faers_deep_dive.py`, `faers_deep_dive.json`, `faers_deep_dive.md` | Deep case-level FAERS audit (Primary Suspect, monotherapy, demographics, seriousness, year trends, co-reported symptom clusters) across mirtazapine, aripiprazole, quetiapine, and olanzapine |
+| `faers_publication.py`, `faers_publication.csv`, `faers_publication.json`, `faers_publication.md`, `faers_forest_plot.svg` | Peer-review FAERS suite: active psychiatric comparators (`bupropion`, `lamotrigine`, `lithium`, `buspirone`), pre/post-June 2019 notoriety split, and SVG forest plot |
+| `manuscript_faers.md` | Preprint-ready pharmacovigilance short report draft aligned with READUS-PV guidelines |
+| `redcap_data_dictionary.csv`, `biomarker_schema.json` | IRB-ready REDCap data dictionary and JSON Schema for cross-class PSSD / non-SSRI stratification studies |
 | `trial_candidates.py`, `trial_candidates.csv`, `trial_candidates.md` | Clinician-facing target-tractability & clinical-trial candidate matrix combining Open Targets, GTEx neural TPM, and ChEMBL cross-class binding |
 | `outreach_brief.md` | 1-page Researcher Outreach Brief + tailored email templates for academic labs and advocacy cohorts |
 | `open_trials.py`, `open_trials.csv`, `open_trials.md` | ClinicalTrials.gov v2 query for open recruiting trials (Peyronie's, penile tissue engineering, small-fibre neuropathy, post-drug sexual dysfunction) plus explicit lookup of `NCT03463239` |

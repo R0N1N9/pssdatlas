@@ -1,0 +1,45 @@
+Variable / Field Name,Form Name,Section Header,Field Type,Field Label,Choices, Calculations, OR Slider Labels,Field Note,Text Validation Type OR Show Slider Number,Text Validation Min,Text Validation Max,Identifier?,Branching Logic (Show field only if...),Required Field?
+record_id,demographics,,text,Study Participant ID (de-identified),,,,,,,,y
+cohort_group,demographics,,radio,Participant Group,"1, Post-drug case | 2, Drug-exposed unaffected control | 3, Drug-naive healthy control",,,,,,,y
+age_years,demographics,,text,Age (years),,Whole years,integer,18,90,,,y
+sex_assigned_birth,demographics,,radio,Sex assigned at birth,"1, Male | 2, Female | 3, Intersex / Other",,,,,,,y
+bmi,demographics,,text,Body Mass Index (kg/m2),,,number,12,65,,,
+trigger_drug_class,drug_exposure,Drug Exposure Timeline,checkbox,Implicated psychotropic or 5-ARI drug classes,"1, SSRI | 2, SNRI | 3, Mirtazapine (NaSSA) | 4, Atypical antipsychotic (olanzapine/quetiapine/aripiprazole/risperidone) | 5, Typical antipsychotic | 6, Tricyclic antidepressant | 7, Finasteride/Dutasteride (5-ARI) | 8, Isotretinoin | 9, Other",,,,,,,y
+trigger_drug_primary,drug_exposure,,text,Primary implicated drug (generic name),,,,,,,,y
+trigger_duration_days,drug_exposure,,text,Exposure duration prior to onset (days),,,integer,1,10000,,,
+cessation_pattern,drug_exposure,,radio,Discontinuation pattern,"1, Abrupt stop | 2, Fast taper (<4 weeks) | 3, Gradual taper (1-6 months) | 4, Slow taper (>6 months) | 5, Still taking / unknown",,,,,,,
+months_since_stop,drug_exposure,,text,Months since complete cessation of implicated drug,,Healy et al. 2022 threshold >= 3 months,number,0,480,,,y
+prior_ssri_ever,drug_exposure,,yesno,Ever exposed to an SSRI or SNRI prior to implicated drug?,,Critical confounder check for non-SSRI cohorts,,,,,,y
+symptom_onset_timing,phenotype,Core Sexual & Sensory Phenotype (Healy et al. 2022),radio,Timing of symptom onset,"1, During active treatment (persisted after stop) | 2, Immediately on dose reduction/stop (<=2 weeks) | 3, Delayed post-cessation (>2 weeks)",,,,,,,y
+genital_sensation_tactile,phenotype,,radio,Enduring reduction in somatic/tactile genital sensation,"0, None | 1, Mild | 2, Moderate | 3, Severe / complete anesthesia",,,,,,,y
+genital_sensation_erogenous,phenotype,,radio,Enduring reduction in erogenous/pleasurable genital sensation,"0, None | 1, Mild | 2, Moderate | 3, Severe / absent",,,,,,,y
+libido_loss,phenotype,,radio,Enduring reduction or loss of sexual desire,"0, None | 1, Mild | 2, Moderate | 3, Severe / absent",,,,,,,y
+orgasm_pleasure_loss,phenotype,,radio,Anorgasmia or pleasureless/muted orgasm,"0, None | 1, Mild | 2, Moderate | 3, Severe / absent",,,,,,,y
+spontaneous_nocturnal_erections,phenotype,,radio,Loss of morning / nocturnal spontaneous erections (males),"0, Normal | 1, Reduced frequency/rigidity | 2, Rare | 3, Completely absent",,,,," [sex_assigned_birth] = '1' ",
+iief15_total,phenotype,,text,IIEF-15 Total Score (males),,Validated sexual function scale,integer,5,75,," [sex_assigned_birth] = '1' ",
+fsfi_total,phenotype,,text,FSFI Total Score (females),,Validated sexual function scale,number,2,36,," [sex_assigned_birth] = '2' ",
+emotional_blunting,nonsexual_symptoms,Non-Sexual / Central & Sleep Phenotype,radio,Emotional blunting / apathy,"0, None | 1, Mild | 2, Moderate | 3, Severe",,,,,,,y
+anhedonia_shaps,nonsexual_symptoms,,text,SHAPS Anhedonia Score (0-14),,,integer,0,14,,,
+cognitive_brain_fog,nonsexual_symptoms,,radio,Cognitive impairment / brain fog,"0, None | 1, Mild | 2, Moderate | 3, Severe",,,,,,,y
+dissociation_dpdr,nonsexual_symptoms,,radio,Depersonalisation / derealisation (DPDR),"0, None | 1, Mild | 2, Moderate | 3, Severe",,,,,,,y
+loss_of_sleepiness,nonsexual_symptoms,,radio,Loss of normal sleepiness drive / non-restorative sleep (H6),"0, Normal sleepiness | 1, Mild | 2, Moderate | 3, Severe / absent sleep drive",,,,,,,y
+isi_score,nonsexual_symptoms,,text,Insomnia Severity Index (ISI, 0-28),,,integer,0,28,,,
+symptom_windows,nonsexual_symptoms,,radio,Have you experienced temporary 'windows' of partial or full symptom relief?,"0, Never | 1, Rare brief windows (<24h) | 2, Occasional windows (days) | 3, Progressive improvement",,,,,,,
+h1_allopregnanolone_plasma,biomarkers,H1: Neurosteroid & Endocrine Panel (LC-MS/MS),text,Plasma allopregnanolone (pg/mL),,,number,0,5000,,,
+h1_pregnenolone_plasma,biomarkers,,text,Plasma pregnenolone (ng/dL),,,number,0,2000,,,
+h1_testosterone_total,biomarkers,,text,Morning total testosterone (ng/dL),,,number,0,2000,,,
+h1_prolactin,biomarkers,,text,Serum prolactin (ng/mL),,,number,0,500,,,
+h1_csf_collected,biomarkers,,yesno,Optional CSF collected for neurosteroid / SRD5A2 methylation assay?,,,,,,,
+h2_qst_genital_abnormal,biomarkers,H2: Peripheral / Small-Fiber Neuropathy,yesno,Abnormal genital quantitative sensory testing (QST) thermal/vibration threshold?,,,,,,,
+h2_pudendal_ssep_abnormal,biomarkers,,yesno,Abnormal pudendal somatosensory evoked potentials (SSEP)?,,,,,,,
+h2_skin_biopsy_ienfd,biomarkers,,text,Skin punch biopsy IENFD (fibers/mm),,,number,0,50,,,
+h2_ccm_abnormal,biomarkers,,yesno,Abnormal corneal confocal microscopy (CCM) small-fiber density?,,,,,,,
+h4_penile_doppler_abnormal,biomarkers,H4: End-Organ Vascular / Tissue,yesno,Abnormal penile duplex Doppler ultrasound?,,,,," [sex_assigned_birth] = '1' ",
+h4_npt_abnormal,biomarkers,,yesno,Abnormal nocturnal penile tumescence (RigiScan / FirmTech)?,,,,," [sex_assigned_birth] = '1' ",
+h5_stool_butyrate,biomarkers,H5: Gut-Brain Axis,text,Stool butyrate concentration (umol/g),,,number,0,500,,,
+h5_fecal_calprotectin,biomarkers,,text,Fecal calprotectin (ug/g),,,number,0,5000,,,
+h5_microbiome_alpha_div,biomarkers,,text,Stool 16S/shotgun Shannon alpha-diversity,,,number,0,15,,,
+h6_psg_rem_pct,biomarkers,H6: Sleep-Autonomic Coupling,text,Polysomnography REM sleep percentage (%),,,number,0,100,,,
+h6_hrv_rmssd,biomarkers,,text,Overnight heart rate variability RMSSD (ms),,,number,0,300,,,
+dna_biobank_consent,genetics,Genetics & Biobank,yesno,Participant consented to de-identified DNA biobanking/sequencing?,,,,,,,y
+rs3813929_genotype,genetics,,radio,HTR2C rs3813929 (-759 C/T) genotype,"1, C (hemizygous male) | 2, T (hemizygous male) | 3, C/C | 4, C/T | 5, T/T | 9, Not genotyped",,,,,,,

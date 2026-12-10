@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="550" viewBox="0 0 860 550">
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+  .title { font-size: 15px; font-weight: 700; }
+  .sub { font-size: 11px; fill: #475569; }
+  .hdr { font-size: 11px; font-weight: 700; fill: #334155; }
+  .lbl { font-size: 12px; }
+  .val { font-size: 11px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .tick { font-size: 10px; fill: #64748b; }
+</style>
+<rect width="860" height="550" fill="#ffffff"/>
+<text x="20" y="26" class="title">FAERS Genital Numbness (Hypoaesthesia / Anaesthesia) — SSRI/SNRI/5-ARI-Excluded Universe</text>
+<text x="20" y="44" class="sub">Reporting Odds Ratios (95% CI, log scale) after removing all reports co-listing SSRIs, SNRIs, finasteride, dutasteride, or isotretinoin</text>
+<text x="20" y="66" class="hdr">Drug (group)</text>
+<text x="265" y="66" class="hdr">ROR (95% CI, log scale)</text>
+<text x="665" y="66" class="hdr">Cases (a)   ROR (95% CI)</text>
+<line x1="20" y1="72" x2="840" y2="72" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="265.0" y1="74" x2="265.0" y2="498" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="265.0" y="512" text-anchor="middle" class="tick">0.1</text>
+<line x1="354.7" y1="74" x2="354.7" y2="498" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="354.7" y="512" text-anchor="middle" class="tick">0.5</text>
+<line x1="393.3" y1="74" x2="393.3" y2="498" stroke="#0f172a" stroke-width="1.4"/>
+<text x="393.3" y="512" text-anchor="middle" class="tick">1</text>
+<line x1="432.0" y1="74" x2="432.0" y2="498" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="432.0" y="512" text-anchor="middle" class="tick">2</text>
+<line x1="483.0" y1="74" x2="483.0" y2="498" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="483.0" y="512" text-anchor="middle" class="tick">5</text>
+<line x1="521.7" y1="74" x2="521.7" y2="498" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="521.7" y="512" text-anchor="middle" class="tick">10</text>
+<line x1="611.4" y1="74" x2="611.4" y2="498" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="611.4" y="512" text-anchor="middle" class="tick">50</text>
+<line x1="650.0" y1="74" x2="650.0" y2="498" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="650.0" y="512" text-anchor="middle" class="tick">100</text>
+<text x="20" y="98.0" class="lbl">mirtazapine  (Focus (NaSSA))</text>
+<line x1="550.5" y1="94.0" x2="598.1" y2="94.0" stroke="#b91c1c" stroke-width="2"/>
+<circle cx="574.3" cy="94.0" r="4.8" fill="#b91c1c" stroke="#b91c1c" stroke-width="2"/>
+<text x="665" y="98.0" class="val"> 23    25.70 (16.76-39.39) *</text>
+<rect x="16" y="110.0" width="828" height="32" fill="#f8fafc"/>
+<text x="20" y="130.0" class="lbl">aripiprazole  (Focus (Antipsychotic))</text>
+<line x1="490.7" y1="126.0" x2="550.6" y2="126.0" stroke="#c2410c" stroke-width="2"/>
+<circle cx="520.6" cy="126.0" r="4.8" fill="#c2410c" stroke="#c2410c" stroke-width="2"/>
+<text x="665" y="130.0" class="val"> 14     9.82 (5.73-16.81) *</text>
+<text x="20" y="162.0" class="lbl">olanzapine  (Focus (Antipsychotic))</text>
+<line x1="419.1" y1="158.0" x2="517.7" y2="158.0" stroke="#c2410c" stroke-width="2"/>
+<circle cx="468.4" cy="158.0" r="4.8" fill="#c2410c" stroke="#c2410c" stroke-width="2"/>
+<text x="665" y="162.0" class="val">  5     3.85 (1.59-9.31) *</text>
+<rect x="16" y="174.0" width="828" height="32" fill="#f8fafc"/>
+<text x="20" y="194.0" class="lbl">quetiapine  (Focus (Antipsychotic))</text>
+<line x1="419.3" y1="190.0" x2="502.9" y2="190.0" stroke="#c2410c" stroke-width="2"/>
+<circle cx="461.1" cy="190.0" r="4.8" fill="#c2410c" stroke="#c2410c" stroke-width="2"/>
+<text x="665" y="194.0" class="val">  7     3.37 (1.59-7.15) *</text>
+<text x="20" y="226.0" class="lbl">risperidone  (Focus (Antipsychotic))</text>
+<line x1="323.4" y1="222.0" x2="478.5" y2="222.0" stroke="#c2410c" stroke-width="2"/>
+<circle cx="401.0" cy="222.0" r="3.8" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="665" y="226.0" class="val">  2     1.15 (0.29-4.61)</text>
+<rect x="16" y="238.0" width="828" height="32" fill="#f8fafc"/>
+<text x="20" y="258.0" class="lbl">bupropion  (Active psych comparator)</text>
+<line x1="459.4" y1="254.0" x2="529.8" y2="254.0" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="494.6" cy="254.0" r="4.8" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2"/>
+<text x="665" y="258.0" class="val"> 10     6.16 (3.27-11.58) *</text>
+<text x="20" y="290.0" class="lbl">lamotrigine  (Active psych comparator)</text>
+<text x="665" y="290.0" class="val">  0   —</text>
+<rect x="16" y="302.0" width="828" height="32" fill="#f8fafc"/>
+<text x="20" y="322.0" class="lbl">lithium  (Active psych comparator)</text>
+<line x1="394.6" y1="318.0" x2="549.7" y2="318.0" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="472.2" cy="318.0" r="3.8" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="665" y="322.0" class="val">  2     4.11 (1.02-16.53)</text>
+<text x="20" y="354.0" class="lbl">buspirone  (Active psych comparator)</text>
+<text x="665" y="354.0" class="val">  0   —</text>
+<rect x="16" y="366.0" width="828" height="32" fill="#f8fafc"/>
+<text x="20" y="386.0" class="lbl">metformin  (Non-psych comparator)</text>
+<line x1="347.5" y1="382.0" x2="437.7" y2="382.0" stroke="#475569" stroke-width="2"/>
+<circle cx="392.6" cy="382.0" r="3.8" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="665" y="386.0" class="val">  6     0.99 (0.44-2.22)</text>
+<text x="20" y="418.0" class="lbl">atorvastatin  (Non-psych comparator)</text>
+<line x1="286.0" y1="414.0" x2="441.1" y2="414.0" stroke="#475569" stroke-width="2"/>
+<circle cx="363.5" cy="414.0" r="3.8" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="665" y="418.0" class="val">  2     0.59 (0.15-2.35)</text>
+<rect x="16" y="430.0" width="828" height="32" fill="#f8fafc"/>
+<text x="20" y="450.0" class="lbl">omeprazole  (Non-psych comparator)</text>
+<line x1="382.4" y1="446.0" x2="456.5" y2="446.0" stroke="#475569" stroke-width="2"/>
+<circle cx="419.4" cy="446.0" r="3.8" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="665" y="450.0" class="val">  9     1.60 (0.82-3.10)</text>
+<text x="20" y="482.0" class="lbl">amoxicillin  (Non-psych comparator)</text>
+<line x1="265.5" y1="478.0" x2="484.4" y2="478.0" stroke="#475569" stroke-width="2"/>
+<circle cx="375.0" cy="478.0" r="3.8" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="665" y="482.0" class="val">  1     0.72 (0.10-5.12)</text>
+<text x="20" y="536" class="sub">Filled dot + * = screening signal (a >= 3 and lower 95% CI > 1.0). Red/orange = focus non-SSRI psychotropics; blue = active psychiatric comparators; gray = non-psych comparators.</text>
+</svg>
