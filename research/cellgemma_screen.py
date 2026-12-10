@@ -126,6 +126,7 @@ def main() -> None:
     ap.add_argument("--conc", type=float, default=1.0, help="Concentration in uM (default: 1.0)")
     ap.add_argument("--replicates", type=int, default=3, help="Sampling replicates per drug x context")
     ap.add_argument("--max-new-tokens", type=int, default=256)
+    ap.add_argument("--4bit", dest="load_4bit", action="store_true", help="Load in 4-bit quantization (recommended for free 15 GB T4 GPUs)")
     args = ap.parse_args()
 
     try:
@@ -145,10 +146,18 @@ def main() -> None:
         smiles_map[drug] = fetch_pubchem_smiles(drug)
         print(f"  {drug}: {smiles_map[drug]}")
 
-    print(f"2) Loading {MODEL_ID}...")
     dtype = torch.bfloat16 if torch.cuda.is_available() and torch.cuda.is_bf16_supported() else torch.float16
+    print(f"2) Loading {MODEL_ID} ({'4-bit' if args.load_4bit else str(dtype)})...")
     tokenizer = AutoTokenizer.from_pretrained(MODEL_ID)
-    model = AutoModelForCausalLM.from_pretrained(MODEL_ID, device_map="auto", torch_dtype=dtype).eval()
+    load_kwargs = {"device_map": "auto"}
+    if args.load_4bit:
+        from transformers import BitsAndBytesConfig
+        load_kwargs["quantization_config"] = BitsAndBytesConfig(
+            load_in_4bit=True, bnb_4bit_compute_dtype=dtype
+        )
+    else:
+        load_kwargs["torch_dtype"] = dtype
+    model = AutoModelForCausalLM.from_pretrained(MODEL_ID, **load_kwargs).eval()
 
     rows = []
     # Track per-context gene signatures
