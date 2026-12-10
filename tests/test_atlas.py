@@ -1,7 +1,7 @@
 import math
 import unittest
 
-from pssd_atlas import classify, community, config, faers, forumpage, pubmed, reddit, targets
+from pssd_atlas import classify, community, config, faers, forumpage, pubmed, reddit, report, targets
 
 CFG = config.load()
 
@@ -213,6 +213,27 @@ class PubmedParse(unittest.TestCase):
         self.assertEqual(d("<D><Year>2021</Year></D>"), "2021")
         self.assertEqual(d("<D><MedlineDate>2004 Winter</MedlineDate></D>"), "2004")
         self.assertEqual(d("<D></D>"), "")
+
+
+class ResearchLog(unittest.TestCase):
+    def test_markdown_subset(self):
+        html = report.markdown("## Head\n\nA **bold** `x<y` line\nwrapped.\n\n- one\n- two\n\n| a | b |\n|---|---:|\n| 1 | *2* |\n")
+        self.assertIn("<h3>Head</h3>", html)
+        self.assertIn("<p>A <b>bold</b> <code>x&lt;y</code> line wrapped.</p>", html)
+        self.assertIn("<ul><li>one</li><li>two</li></ul>", html)
+        self.assertIn("<tr><th>a</th><th>b</th></tr><tr><td>1</td><td><em>2</em></td></tr>", html)
+
+    def test_markup_is_escaped_and_links_resolved(self):
+        html = report.markdown("<script>x</script> [`f`](../../data) [w](https://example.org/a)")
+        self.assertNotIn("<script>", html)
+        self.assertIn(f'<a href="{report.REPO_URL}data"><code>f</code></a>', html)
+        self.assertIn('<a href="https://example.org/a">w</a>', html)
+
+    def test_entries_have_front_matter(self):
+        entries = report.research_log()
+        self.assertTrue(entries)
+        for e in entries:
+            self.assertTrue(e["title"] and e["author"] and e["html"].startswith("<"), e["id"])
 
 
 if __name__ == "__main__":

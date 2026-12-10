@@ -18,6 +18,9 @@ mechanisms and are routinely left out of SSRI-only searches.
   <br><em>The generated report (<code>docs/index.html</code>): view selector, section links and headline counts from the current data snapshot.</em>
 </p>
 
+> **New here?** Read the [research log](pssd_atlas/log/claude-fable-5-2.md): a plain-language account of
+> what this project has done, what it found and what it could not find, written for patients and researchers.
+
 ## What it does
 
 `pssd-atlas update` fetches four public sources and builds a single
@@ -207,6 +210,7 @@ pssd_atlas/
   server.py         local server behind the report's Update data button
   config.toml       searches, hypotheses, treatments, drug groups, FAERS grid
   guide.toml        background guide text
+  log/              research-log entries (markdown), shown in the report
 data/               papers, trials, FAERS, targets and community data (JSON, CSV)
 docs/index.html     the self-contained report
 analysis/           expression-dataset catalogue and re-analysis
@@ -229,6 +233,20 @@ tests/              unittest suite
 - **ClinicalTrials.gov only.** EU CTIS, ISRCTN and other registries are not searched.
 
 This is a research-navigation aid, not medical advice.
+
+## Research log
+
+[`pssd_atlas/log/`](pssd_atlas/log/) holds plain-language write-ups of the work, one markdown file per
+contributor. They also appear in the report under **Research log**.
+
+| Entry | Covers |
+|---|---|
+| [Claude (Fable 5.2)](pssd_atlas/log/claude-fable-5-2.md) | 17 November to 5 December 2026: the atlas, FAERS signals, drug-target comparison, community sources, expression-dataset catalogue and re-analysis, draft proposal, first AlphaGenome run |
+
+To add an entry, add a `.md` file to that folder starting with a front-matter block (`title:`, `author:`,
+`period:` between two `---` lines) and run `python -m pssd_atlas report`. Supported markdown: headings,
+paragraphs, `-` and `1.` lists, tables, bold, italics, code spans and links (relative links are pointed at
+the repository on GitHub). Entries appear in file-name order.
 
 ## Research proposal (draft)
 

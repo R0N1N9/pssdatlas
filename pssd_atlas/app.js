@@ -384,6 +384,20 @@
     }
   }
 
+  // ---- research log ---------------------------------------------------
+  // Entry HTML is built by report.py from the repository's own markdown, escaped there.
+  function drawLog() {
+    const L = D.log || [];
+    $('logEntries').replaceChildren(...(L.length ? L.map((e, i) => {
+      const body = h('div', { class: 'post' });
+      body.innerHTML = e.html;
+      const d = h('details', { open: L.length === 1 || location.hash === '#log-' + e.id ? '' : null },
+        h('summary', null, h('b', null, e.title), h('span', { class: 'small' }, ` · ${[e.author, e.period].filter(Boolean).join(' · ')}`)), body);
+      d.id = 'log-' + e.id;
+      return d;
+    }) : [h('p', { class: 'small' }, 'No entries yet.')]));
+  }
+
   // ---- drug targets ---------------------------------------------------
   function drawTargets() {
     const B = D.targets.binding || {}, cls = D.drugClasses || {};
@@ -532,4 +546,5 @@
     return b;
   }));
   drawAll();
+  drawLog();   // static: not redrawn with the view, so an open entry stays open
 })();
