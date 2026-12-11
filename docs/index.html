@@ -92,16 +92,34 @@ button:disabled { opacity: 0.6; cursor: default; }
 #guide ul { margin: 6px 0; padding-left: 20px; max-width: 90ch; }
 #guide li { margin: 3px 0; }
 #upBox code { background: var(--grid); padding: 1px 5px; border-radius: 4px; }
+.plain-card { background: var(--surface); border: 1px solid var(--s1); border-left: 4px solid var(--s1); border-radius: 10px; padding: 14px 16px; margin-top: 14px; font-size: 14px; }
+.plain-card h2 { font-size: 16px; margin: 0 0 8px; }
+.plain-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 8px; }
+.plain-hint { background: var(--bg); border: 1px solid var(--border); border-left: 3px solid var(--s3); border-radius: 6px; padding: 8px 10px; font-size: 13.5px; color: var(--text-2); margin: 8px 0 10px; }
+:root[data-plain="off"] .plain-only { display: none !important; }
+#plainToggle[aria-pressed="true"] { border-color: var(--s1); color: var(--s1); font-weight: 600; }
 footer { color: var(--text-3); font-size: 12.5px; margin-top: 24px; }
 </style>
 </head>
 <body>
 <main>
 <div class="top"><h1>PSSD Atlas</h1>
-<div class="tools"><button id="theme" aria-label="Switch colour theme"></button><button id="update" class="primary">Update data</button></div></div>
+<div class="tools"><button id="plainToggle" aria-pressed="true" aria-label="Toggle Plain English explanations">Plain English: ON</button><button id="theme" aria-label="Switch colour theme"></button><button id="update" class="primary">Update data</button></div></div>
 <p class="sub">A living evidence map for post-SSRI sexual dysfunction and related persistent post-drug syndromes: every indexed paper, preprint and registered trial, tagged by hypothesis and study design, alongside drug-safety signals from FDA adverse-event reports.</p>
 <p class="small" id="stamp"></p>
 <div id="upBox" role="status" aria-live="polite"></div>
+
+<div class="plain-card plain-only" id="plainGuide">
+  <h2>In Plain English: How to Read This Page (No Science Background Needed)</h2>
+  <p class="small" style="margin-bottom:6px">Use the <b>Plain English</b> button at the top right anytime to switch between everyday explanations and compact scientific view. Also see our companion live computer simulator: <a href="https://r0n1n9.github.io/pssdsim/" target="_blank" rel="noopener"><b>pssdsim</b></a>.</p>
+  <div class="plain-grid">
+    <div><b>What is PSSD Atlas?</b><br>An automatically updated library that gathers published medical papers, clinical trials, and FDA side-effect reports on persistent post-drug symptoms (after SSRIs, finasteride, antipsychotics, or mirtazapine) in one place.</div>
+    <div><b>What do "Core / Related / Adjacent" mean?</b><br><b>Core</b> = studies directly about PSSD. <b>Related</b> = similar persistent syndromes (like post-finasteride). <b>Adjacent</b> = studies of sexual side effects <i>while taking</i> a drug (not necessarily lasting after stopping).</div>
+    <div><b>What is an FDA "ROR" score?</b><br>ROR stands for <i>Reporting Odds Ratio</i>. A number much bigger than <b>1.0</b> means patients/doctors reported a side effect (like genital numbness) far more often with that drug than with other drugs in the FDA database.</div>
+    <div><b>What are "Drug Targets" &amp; "pKi"?</b><br>Medications work by sticking to tiny docking sites (receptors/proteins) in the body. <b>pKi</b> measures how tightly a drug sticks (9 = very tight, 7 = medium, under 6 = weak).</div>
+  </div>
+</div>
+
 <div class="parts"><div class="seg" id="seg" role="group" aria-label="Drug group"></div><p class="small" id="partNote" style="margin:6px 0 0"></p></div>
 <nav><a href="#guide">Background guide</a><a href="#timeline">Timeline</a><a href="#matrix">Evidence matrix</a><a href="#gaps">Research gaps</a><a href="#treat">Treatments</a><a href="#trials">Trials</a><a href="#faers">Drug-safety signals</a><a href="#targets">Drug targets</a><a href="#patients">Patient reports</a><a href="#explore">Paper explorer</a></nav>
 <div class="note">Tags are assigned automatically by keyword rules and will contain errors; a tag means a paper <em>discusses</em> a topic, not that it supports it. This is a research-navigation aid, not medical advice.</div>
@@ -128,6 +146,7 @@ footer { color: var(--text-3); font-size: 12.5px; margin-top: 24px; }
 
 <section id="matrix">
   <h2>Evidence matrix: hypothesis by study design</h2>
+  <div class="plain-hint plain-only"><b>Plain English:</b> Each row is a leading theory for <i>why</i> PSSD happens (such as brain steroids, nerve damage, gut inflammation, or serotonin receptors). Each column is a type of study (from single patient stories on the left to formal clinical trials on the right). Click any shaded box to read those papers below.</div>
   <p class="small">Number of papers that discuss each hypothesis, by study design. Darker means more papers. Select a cell to list those papers below.</p>
   <div class="filters"><label class="small">Include <select id="mxScope"><option value="core,related">core + related syndromes</option><option value="core">core only</option><option value="core,related,adjacent">everything</option></select></label></div>
   <div class="scroll"><table class="matrix" id="mx"></table></div>
@@ -135,6 +154,7 @@ footer { color: var(--text-3); font-size: 12.5px; margin-top: 24px; }
 
 <section id="gaps">
   <h2>Where the evidence is thin</h2>
+  <div class="plain-hint plain-only"><b>Plain English:</b> This table shows which theories have mostly been <i>talked about</i> in opinion/review articles versus actually <i>tested</i> in real human studies—highlighting where new research is most urgently needed.</div>
   <p class="small">For each mechanistic hypothesis: how much of the literature is original human data versus animal work and reviews. A high review-to-data ratio marks an idea that is often repeated but rarely tested.</p>
   <div class="scroll"><table id="gapTable"></table></div>
   <h3>Symptoms studied</h3>
@@ -144,6 +164,7 @@ footer { color: var(--text-3); font-size: 12.5px; margin-top: 24px; }
 
 <section id="treat">
   <h2>Candidate treatments</h2>
+  <div class="plain-hint plain-only"><b>Plain English:</b> Treatments mentioned in medical papers or trials. Most of these were studied for sexual side effects <i>while still taking</i> an antidepressant—check the <b>Core</b> column to see how little has actually been tested specifically for persistent PSSD after stopping.</div>
   <p class="small">How often each candidate appears in the literature and in trial registries. "Human data" counts trials, observational studies and case reports. Most evidence here comes from on-treatment sexual dysfunction, not from the persistent syndrome; the "core" column shows what exists for PSSD itself.</p>
   <div class="scroll"><table id="txTable"></table></div>
 </section>
@@ -157,6 +178,7 @@ footer { color: var(--text-3); font-size: 12.5px; margin-top: 24px; }
 
 <section id="faers">
   <h2>Drug-safety signals in FDA adverse-event reports</h2>
+  <div class="plain-hint plain-only"><b>Plain English:</b> How often a specific symptom (like genital numbness or loss of libido) shows up in the FDA's public side-effect database for each medication. Dots to the right of the vertical <b>1.0</b> line mean that symptom is reported more often than usual; grey drugs are everyday comparison medicines (like metformin) that shouldn't cause it.</div>
   <p class="small">Reporting odds ratio (ROR) with 95% confidence interval: how much more often a sexual adverse event is reported with each drug than with all other drugs in the database. Values above 1 (the vertical line) mean disproportionate reporting. Comparator drugs with no expected effect are shown in grey.</p>
   <div class="filters"><label class="small">Adverse event <select id="fxReaction"></select></label></div>
   <div id="forest"></div>
@@ -165,6 +187,7 @@ footer { color: var(--text-3); font-size: 12.5px; margin-top: 24px; }
 
 <section id="targets">
   <h2>Drug targets</h2>
+  <div class="plain-hint plain-only"><b>Plain English:</b> This section compares which receptors/proteins in the brain and nerves each implicated medication latches onto—and lists already-approved medications that act on those same targets as potential starting points for future clinical trials.</div>
   <p class="small">Two starting points for drug discovery: which proteins the implicated drugs actually bind, and how workable each candidate target is.</p>
   <h3>What the implicated drugs bind</h3>
   <p class="small">Binding strength (pKi) from published laboratory measurements: 9 is very strong, 7 is moderate, below 6 is weak. Darker means stronger. A dot means no measurement was found, which is not the same as no binding.</p>
@@ -739,6 +762,22 @@ footer { color: var(--text-3); font-size: 12.5px; margin-top: 24px; }
     return b;
   }));
   drawAll();
+})();
+</script>
+<script>
+(function () {
+  var btn = document.getElementById('plainToggle');
+  if (!btn) return;
+  var on = true;
+  try { if (localStorage.getItem('pssd-plain') === 'off') on = false; } catch (e) {}
+  function sync() {
+    document.documentElement.setAttribute('data-plain', on ? 'on' : 'off');
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.textContent = on ? 'Plain English: ON' : 'Plain English: OFF';
+    try { localStorage.setItem('pssd-plain', on ? 'on' : 'off'); } catch (e) {}
+  }
+  btn.addEventListener('click', function () { on = !on; sync(); });
+  sync();
 })();
 </script>
 </body>
