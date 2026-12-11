@@ -83,6 +83,11 @@ Reporting volume increased sharply after June 2019 across focus drugs and `bupro
 - **Bupropion:** `1` pre-2019 (`ROR 1.51`) → `9` post-2019 (`ROR 9.85`, CI `5.04–19.27`).
 - **Lamotrigine & buspirone:** `0` pre-2019 and `0` post-2019.
 
+### 3.4 Sex-Stratified Sensitivity Analysis (`research/faers_stratified.md`)
+Stratifying the SSRI/SNRI/5-ARI-excluded universe by biological sex (`male n = 5,999,650`, `177` numbness reports; `female n = 9,219,630`, `76` numbness reports) sharpened the contrast against active psychiatric comparators:
+- **Mirtazapine** signaled in **both** men (`a = 20`, ROR `30.90`, CI `19.40–49.21`) and women (`a = 3`, ROR `11.62`, CI `3.66–36.86`).
+- In the **male** stratum, **all four focus drugs signaled**—**mirtazapine** (`30.90`), **aripiprazole** (`12.43`, CI `6.92–22.34`), **olanzapine** (`4.38`, CI `1.80–10.66`), and **quetiapine** (`4.03`, CI `1.79–9.10`)—while **0/8 comparators** (including `bupropion`: `a = 2`, ROR `2.58`, CI `0.64–10.38`; `lamotrigine`: `0`; `lithium`: `1`; `buspirone`: `0`; plus all 4 non-psych controls) met signal criteria. `Bupropion`'s overall signal was concentrated in the female stratum (`a = 6`, ROR `11.66`).
+
 ---
 
 ## 4. Discussion

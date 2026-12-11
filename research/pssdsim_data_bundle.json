@@ -1,0 +1,2644 @@
+{
+  "schema_version": "1.0.0",
+  "generated": "2026-12-11",
+  "source_repo": "https://github.com/R0N1N9/pssdatlas",
+  "note": "Empirical research priors for downstream modeling (e.g., pssdsim). Not medical advice.",
+  "drug_binding_pki": {
+    "olanzapine": {
+      "ADRA1A": {
+        "n": 3,
+        "pki": 7.22
+      },
+      "ADRA1B": {
+        "n": 1,
+        "pki": 6.0
+      },
+      "ADRA1D": {
+        "n": 1,
+        "pki": 7.35
+      },
+      "ADRA2A": {
+        "n": 3,
+        "pki": 6.69
+      },
+      "ADRA2B": {
+        "n": 2,
+        "pki": 6.86
+      },
+      "ADRA2C": {
+        "n": 3,
+        "pki": 7.09
+      },
+      "CHRM1": {
+        "n": 4,
+        "pki": 8.16
+      },
+      "CHRM2": {
+        "n": 1,
+        "pki": 7.0
+      },
+      "CHRM3": {
+        "n": 2,
+        "pki": 7.04
+      },
+      "CHRM4": {
+        "n": 3,
+        "pki": 7.66
+      },
+      "CHRM5": {
+        "n": 2,
+        "pki": 7.77
+      },
+      "DRD1": {
+        "n": 9,
+        "pki": 7.28
+      },
+      "DRD2": {
+        "n": 30,
+        "pki": 7.7
+      },
+      "DRD3": {
+        "n": 12,
+        "pki": 7.36
+      },
+      "DRD4": {
+        "n": 8,
+        "pki": 7.55
+      },
+      "DRD5": {
+        "n": 2,
+        "pki": 7.03
+      },
+      "HRH1": {
+        "n": 10,
+        "pki": 8.51
+      },
+      "HTR1A": {
+        "n": 7,
+        "pki": 5.57
+      },
+      "HTR1B": {
+        "n": 1,
+        "pki": 6.0
+      },
+      "HTR2A": {
+        "n": 25,
+        "pki": 8.4
+      },
+      "HTR2B": {
+        "n": 3,
+        "pki": 7.92
+      },
+      "HTR2C": {
+        "n": 12,
+        "pki": 8.07
+      },
+      "HTR3A": {
+        "n": 1,
+        "pki": 6.0
+      },
+      "HTR6": {
+        "n": 21,
+        "pki": 8.15
+      },
+      "HTR7": {
+        "n": 5,
+        "pki": 6.69
+      },
+      "KCNH2": {
+        "n": 2,
+        "pki": 4.44
+      },
+      "SLC6A4": {
+        "n": 1,
+        "pki": 6.26
+      }
+    },
+    "quetiapine": {
+      "ADRA1A": {
+        "n": 2,
+        "pki": 7.35
+      },
+      "ADRA1B": {
+        "n": 1,
+        "pki": 7.0
+      },
+      "ADRA1D": {
+        "n": 1,
+        "pki": 7.32
+      },
+      "ADRA2A": {
+        "n": 1,
+        "pki": 6.03
+      },
+      "ADRA2B": {
+        "n": 2,
+        "pki": 6.67
+      },
+      "ADRA2C": {
+        "n": 2,
+        "pki": 7.11
+      },
+      "CHRM1": {
+        "n": 5,
+        "pki": 6.4
+      },
+      "CHRM2": {
+        "n": 1,
+        "pki": 5.92
+      },
+      "CHRM4": {
+        "n": 3,
+        "pki": 6.66
+      },
+      "CHRM5": {
+        "n": 1,
+        "pki": 5.67
+      },
+      "DRD1": {
+        "n": 5,
+        "pki": 6.0
+      },
+      "DRD2": {
+        "n": 9,
+        "pki": 6.51
+      },
+      "DRD3": {
+        "n": 6,
+        "pki": 6.44
+      },
+      "DRD4": {
+        "n": 3,
+        "pki": 5.8
+      },
+      "HRH1": {
+        "n": 7,
+        "pki": 8.0
+      },
+      "HTR1A": {
+        "n": 7,
+        "pki": 6.64
+      },
+      "HTR2A": {
+        "n": 12,
+        "pki": 6.92
+      },
+      "HTR2B": {
+        "n": 3,
+        "pki": 6.87
+      },
+      "HTR2C": {
+        "n": 5,
+        "pki": 5.76
+      },
+      "HTR6": {
+        "n": 1,
+        "pki": 5.85
+      },
+      "HTR7": {
+        "n": 2,
+        "pki": 6.6
+      },
+      "SIGMAR1": {
+        "n": 1,
+        "pki": 6.02
+      }
+    },
+    "mirtazapine": {
+      "ADRA2A": {
+        "n": 1,
+        "pki": 7.7
+      },
+      "ADRA2C": {
+        "n": 1,
+        "pki": 7.75
+      },
+      "DRD3": {
+        "n": 1,
+        "pki": 5.24
+      },
+      "HRH1": {
+        "n": 1,
+        "pki": 8.8
+      },
+      "HTR1A": {
+        "n": 1,
+        "pki": 7.75
+      },
+      "HTR2A": {
+        "n": 2,
+        "pki": 7.62
+      },
+      "HTR2C": {
+        "n": 1,
+        "pki": 7.41
+      },
+      "HTR3A": {
+        "n": 1,
+        "pki": 5.54
+      },
+      "HTR7": {
+        "n": 1,
+        "pki": 6.58
+      }
+    },
+    "aripiprazole": {
+      "ADRA1A": {
+        "n": 3,
+        "pki": 7.58
+      },
+      "ADRA1B": {
+        "n": 1,
+        "pki": 7.0
+      },
+      "ADRA2A": {
+        "n": 1,
+        "pki": 7.0
+      },
+      "ADRA2B": {
+        "n": 1,
+        "pki": 6.0
+      },
+      "ADRA2C": {
+        "n": 2,
+        "pki": 7.21
+      },
+      "DRD1": {
+        "n": 8,
+        "pki": 6.28
+      },
+      "DRD2": {
+        "n": 39,
+        "pki": 8.8
+      },
+      "DRD3": {
+        "n": 23,
+        "pki": 8.4
+      },
+      "DRD4": {
+        "n": 15,
+        "pki": 7.0
+      },
+      "DRD5": {
+        "n": 3,
+        "pki": 5.8
+      },
+      "HRH1": {
+        "n": 6,
+        "pki": 7.43
+      },
+      "HRH3": {
+        "n": 1,
+        "pki": 5.63
+      },
+      "HTR1A": {
+        "n": 20,
+        "pki": 8.2
+      },
+      "HTR1B": {
+        "n": 1,
+        "pki": 6.0
+      },
+      "HTR1D": {
+        "n": 1,
+        "pki": 7.0
+      },
+      "HTR2A": {
+        "n": 31,
+        "pki": 8.05
+      },
+      "HTR2B": {
+        "n": 5,
+        "pki": 8.9
+      },
+      "HTR2C": {
+        "n": 11,
+        "pki": 7.02
+      },
+      "HTR3A": {
+        "n": 1,
+        "pki": 6.0
+      },
+      "HTR5A": {
+        "n": 1,
+        "pki": 6.0
+      },
+      "HTR6": {
+        "n": 6,
+        "pki": 6.6
+      },
+      "HTR7": {
+        "n": 9,
+        "pki": 7.85
+      },
+      "KCNH2": {
+        "n": 3,
+        "pki": 5.99
+      },
+      "SLC6A4": {
+        "n": 7,
+        "pki": 6.62
+      }
+    },
+    "risperidone": {
+      "ADRA1A": {
+        "n": 4,
+        "pki": 8.52
+      },
+      "ADRA1B": {
+        "n": 1,
+        "pki": 8.0
+      },
+      "ADRA1D": {
+        "n": 1,
+        "pki": 8.31
+      },
+      "ADRA2A": {
+        "n": 4,
+        "pki": 7.78
+      },
+      "ADRA2B": {
+        "n": 2,
+        "pki": 6.96
+      },
+      "ADRA2C": {
+        "n": 3,
+        "pki": 8.49
+      },
+      "CHRM1": {
+        "n": 1,
+        "pki": 5.55
+      },
+      "DRD1": {
+        "n": 6,
+        "pki": 6.43
+      },
+      "DRD2": {
+        "n": 20,
+        "pki": 8.41
+      },
+      "DRD3": {
+        "n": 12,
+        "pki": 7.87
+      },
+      "DRD4": {
+        "n": 7,
+        "pki": 8.0
+      },
+      "DRD5": {
+        "n": 1,
+        "pki": 6.0
+      },
+      "HRH1": {
+        "n": 10,
+        "pki": 7.6
+      },
+      "HRH2": {
+        "n": 1,
+        "pki": 5.84
+      },
+      "HRH3": {
+        "n": 1,
+        "pki": 5.96
+      },
+      "HTR1A": {
+        "n": 9,
+        "pki": 6.6
+      },
+      "HTR1B": {
+        "n": 1,
+        "pki": 8.0
+      },
+      "HTR1D": {
+        "n": 1,
+        "pki": 6.0
+      },
+      "HTR2A": {
+        "n": 21,
+        "pki": 9.3
+      },
+      "HTR2B": {
+        "n": 3,
+        "pki": 7.7
+      },
+      "HTR2C": {
+        "n": 19,
+        "pki": 7.68
+      },
+      "HTR5A": {
+        "n": 1,
+        "pki": 6.0
+      },
+      "HTR6": {
+        "n": 8,
+        "pki": 5.9
+      },
+      "HTR7": {
+        "n": 4,
+        "pki": 8.68
+      },
+      "KCNH2": {
+        "n": 2,
+        "pki": 5.75
+      },
+      "SIGMAR1": {
+        "n": 1,
+        "pki": 5.37
+      },
+      "SLC6A4": {
+        "n": 2,
+        "pki": 5.92
+      }
+    },
+    "paroxetine": {
+      "CHRM1": {
+        "n": 1,
+        "pki": 7.46
+      },
+      "CHRM2": {
+        "n": 1,
+        "pki": 6.72
+      },
+      "CHRM3": {
+        "n": 1,
+        "pki": 7.42
+      },
+      "CHRM4": {
+        "n": 1,
+        "pki": 7.47
+      },
+      "CHRM5": {
+        "n": 1,
+        "pki": 7.05
+      },
+      "CYP2D6": {
+        "n": 1,
+        "pki": 5.31
+      },
+      "HTR6": {
+        "n": 1,
+        "pki": 9.22
+      },
+      "KCNH2": {
+        "n": 1,
+        "pki": 5.07
+      },
+      "SIGMAR1": {
+        "n": 1,
+        "pki": 5.65
+      },
+      "SLC6A2": {
+        "n": 3,
+        "pki": 7.05
+      },
+      "SLC6A3": {
+        "n": 3,
+        "pki": 6.4
+      },
+      "SLC6A4": {
+        "n": 11,
+        "pki": 9.96
+      }
+    },
+    "sertraline": {
+      "ADRA2A": {
+        "n": 1,
+        "pki": 6.96
+      },
+      "ADRA2B": {
+        "n": 1,
+        "pki": 7.08
+      },
+      "ADRA2C": {
+        "n": 1,
+        "pki": 6.19
+      },
+      "CHRM1": {
+        "n": 1,
+        "pki": 6.51
+      },
+      "CHRM2": {
+        "n": 1,
+        "pki": 6.01
+      },
+      "CHRM4": {
+        "n": 1,
+        "pki": 6.43
+      },
+      "CHRM5": {
+        "n": 1,
+        "pki": 6.44
+      },
+      "HTR2A": {
+        "n": 1,
+        "pki": 6.11
+      },
+      "HTR2B": {
+        "n": 1,
+        "pki": 5.67
+      },
+      "HTR2C": {
+        "n": 1,
+        "pki": 6.25
+      },
+      "KCNH2": {
+        "n": 1,
+        "pki": 5.17
+      },
+      "MC5R": {
+        "n": 1,
+        "pki": 5.37
+      },
+      "SIGMAR1": {
+        "n": 2,
+        "pki": 7.38
+      },
+      "SLC6A2": {
+        "n": 1,
+        "pki": 6.01
+      },
+      "SLC6A3": {
+        "n": 1,
+        "pki": 7.59
+      },
+      "SLC6A4": {
+        "n": 1,
+        "pki": 10.12
+      }
+    },
+    "fluoxetine": {
+      "ADRA2A": {
+        "n": 1,
+        "pki": 8.2
+      },
+      "ADRA2B": {
+        "n": 1,
+        "pki": 6.16
+      },
+      "CHRM1": {
+        "n": 1,
+        "pki": 6.11
+      },
+      "CHRM3": {
+        "n": 1,
+        "pki": 6.12
+      },
+      "CHRM5": {
+        "n": 1,
+        "pki": 6.01
+      },
+      "HRH3": {
+        "n": 4,
+        "pki": 5.14
+      },
+      "HTR2A": {
+        "n": 1,
+        "pki": 7.26
+      },
+      "HTR2C": {
+        "n": 1,
+        "pki": 7.21
+      },
+      "HTR6": {
+        "n": 1,
+        "pki": 6.11
+      },
+      "KCNH2": {
+        "n": 1,
+        "pki": 5.0
+      },
+      "SIGMAR1": {
+        "n": 1,
+        "pki": 6.68
+      },
+      "SLC6A2": {
+        "n": 6,
+        "pki": 5.83
+      },
+      "SLC6A3": {
+        "n": 5,
+        "pki": 5.22
+      },
+      "SLC6A4": {
+        "n": 14,
+        "pki": 8.66
+      }
+    },
+    "citalopram": {
+      "ADRA1D": {
+        "n": 1,
+        "pki": 5.79
+      },
+      "HRH1": {
+        "n": 1,
+        "pki": 6.43
+      },
+      "HTR2B": {
+        "n": 1,
+        "pki": 5.93
+      },
+      "HTR2C": {
+        "n": 1,
+        "pki": 6.81
+      },
+      "KCNH2": {
+        "n": 1,
+        "pki": 4.86
+      },
+      "SIGMAR1": {
+        "n": 1,
+        "pki": 6.78
+      },
+      "SLC6A2": {
+        "n": 2,
+        "pki": 5.44
+      },
+      "SLC6A3": {
+        "n": 1,
+        "pki": 4.78
+      },
+      "SLC6A4": {
+        "n": 8,
+        "pki": 8.36
+      }
+    },
+    "escitalopram": {
+      "HTR6": {
+        "n": 1,
+        "pki": 9.0
+      },
+      "SLC6A4": {
+        "n": 6,
+        "pki": 8.71
+      }
+    },
+    "venlafaxine": {
+      "SLC6A2": {
+        "n": 4,
+        "pki": 6.11
+      },
+      "SLC6A3": {
+        "n": 2,
+        "pki": 5.36
+      },
+      "SLC6A4": {
+        "n": 4,
+        "pki": 7.69
+      }
+    },
+    "bupropion": {
+      "SLC6A2": {
+        "n": 2,
+        "pki": 5.3
+      },
+      "SLC6A3": {
+        "n": 4,
+        "pki": 6.22
+      },
+      "SLC6A4": {
+        "n": 1,
+        "pki": 4.88
+      }
+    },
+    "finasteride": {
+      "HSD3B1": {
+        "n": 1,
+        "pki": 4.96
+      },
+      "SRD5A1": {
+        "n": 3,
+        "pki": 6.82
+      },
+      "SRD5A2": {
+        "n": 1,
+        "pki": 8.7
+      }
+    },
+    "isotretinoin": {
+      "ADORA3": {
+        "n": 1,
+        "pki": 5.63
+      },
+      "ADRA2B": {
+        "n": 1,
+        "pki": 5.52
+      },
+      "HTR2B": {
+        "n": 1,
+        "pki": 6.27
+      }
+    }
+  },
+  "target_dossiers": {
+    "SCN9A": {
+      "hypothesis": "neuropathy",
+      "name": "sodium voltage-gated channel alpha subunit 9",
+      "expression_tpm": {
+        "accumbens": 1.83356,
+        "hypothalamus": 7.26244,
+        "skin": 0.427778,
+        "spinal_cord": 0.825273
+      },
+      "n_marketed_drugs": 40,
+      "marketed_drugs": [
+        "Articaine",
+        "Benoxinate",
+        "Carbamazepine",
+        "Cenobamate",
+        "Chloroprocaine",
+        "Cocaine",
+        "Disopyramide",
+        "Dronedarone",
+        "Dyclonine",
+        "Eslicarbazepine",
+        "Ethotoin",
+        "Etidocaine",
+        "Fosphenytoin",
+        "Hexylcaine",
+        "Indecainide"
+      ]
+    },
+    "SCN10A": {
+      "hypothesis": "neuropathy",
+      "name": "sodium voltage-gated channel alpha subunit 10",
+      "expression_tpm": {
+        "accumbens": 0,
+        "hypothalamus": 0.002589,
+        "skin": 0,
+        "spinal_cord": 0.004464
+      },
+      "n_marketed_drugs": 41,
+      "marketed_drugs": [
+        "Articaine",
+        "Benoxinate",
+        "Carbamazepine",
+        "Cenobamate",
+        "Chloroprocaine",
+        "Cocaine",
+        "Dibucaine",
+        "Disopyramide",
+        "Dronedarone",
+        "Dyclonine",
+        "Eslicarbazepine",
+        "Ethotoin",
+        "Etidocaine",
+        "Fosphenytoin",
+        "Hexylcaine"
+      ]
+    },
+    "SCN11A": {
+      "hypothesis": "neuropathy",
+      "name": "sodium voltage-gated channel alpha subunit 11",
+      "expression_tpm": {
+        "accumbens": 0.408999,
+        "hypothalamus": 0.315765,
+        "skin": 0.192491,
+        "spinal_cord": 0.380966
+      },
+      "n_marketed_drugs": 40,
+      "marketed_drugs": [
+        "Articaine",
+        "Benoxinate",
+        "Carbamazepine",
+        "Cenobamate",
+        "Chloroprocaine",
+        "Cocaine",
+        "Disopyramide",
+        "Dronedarone",
+        "Dyclonine",
+        "Eslicarbazepine",
+        "Ethotoin",
+        "Etidocaine",
+        "Fosphenytoin",
+        "Hexylcaine",
+        "Indecainide"
+      ]
+    },
+    "PIEZO2": {
+      "hypothesis": "neuropathy",
+      "name": "piezo type mechanosensitive ion channel component 2",
+      "expression_tpm": {
+        "accumbens": 0.49972,
+        "hypothalamus": 1.0319,
+        "skin": 0.420421,
+        "spinal_cord": 7.18407
+      },
+      "n_marketed_drugs": 0,
+      "marketed_drugs": []
+    },
+    "TRPV1": {
+      "hypothesis": "neuropathy",
+      "name": "transient receptor potential cation channel subfamily V member 1",
+      "expression_tpm": {
+        "accumbens": 4.97782,
+        "hypothalamus": 6.5324,
+        "skin": 8.0249,
+        "spinal_cord": 7.89892
+      },
+      "n_marketed_drugs": 3,
+      "marketed_drugs": [
+        "Acetaminophen",
+        "Capsaicin",
+        "Zucapsaicin"
+      ]
+    },
+    "TRPM8": {
+      "hypothesis": "neuropathy",
+      "name": "transient receptor potential cation channel subfamily M member 8",
+      "expression_tpm": {
+        "accumbens": 0.037459,
+        "hypothalamus": 0.105666,
+        "skin": 0.014149,
+        "spinal_cord": 0.029126
+      },
+      "n_marketed_drugs": 1,
+      "marketed_drugs": [
+        "Menthol"
+      ]
+    },
+    "TRPA1": {
+      "hypothesis": "neuropathy",
+      "name": "transient receptor potential cation channel subfamily A member 1",
+      "expression_tpm": {
+        "accumbens": 0,
+        "hypothalamus": 0.018212,
+        "skin": 0.015055,
+        "spinal_cord": 0
+      },
+      "n_marketed_drugs": 1,
+      "marketed_drugs": [
+        "Menthol"
+      ]
+    },
+    "ASIC3": {
+      "hypothesis": "neuropathy",
+      "name": "acid sensing ion channel subunit 3",
+      "expression_tpm": {
+        "accumbens": 17.8347,
+        "hypothalamus": 15.4503,
+        "skin": 4.42709,
+        "spinal_cord": 21.4377
+      },
+      "n_marketed_drugs": 0,
+      "marketed_drugs": []
+    },
+    "SLC6A4": {
+      "hypothesis": "serotonin",
+      "name": "solute carrier family 6 member 4",
+      "expression_tpm": {
+        "accumbens": 0.109425,
+        "hypothalamus": 0.107531,
+        "skin": 0.525475,
+        "spinal_cord": 0.121936
+      },
+      "n_marketed_drugs": 25,
+      "marketed_drugs": [
+        "Amitriptyline",
+        "Amoxapine",
+        "Citalopram",
+        "Clomipramine",
+        "Dasotraline",
+        "Desvenlafaxine",
+        "Dothiepin",
+        "Duloxetine",
+        "Escitalopram",
+        "Fluoxetine",
+        "Fluvoxamine",
+        "Imipramine",
+        "Levomilnacipran",
+        "Lumateperone",
+        "Mazindol"
+      ]
+    },
+    "HTR1A": {
+      "hypothesis": "serotonin",
+      "name": "5-hydroxytryptamine receptor 1A",
+      "expression_tpm": {
+        "accumbens": 0.238621,
+        "hypothalamus": 1.19098,
+        "skin": 0,
+        "spinal_cord": 0.086974
+      },
+      "n_marketed_drugs": 10,
+      "marketed_drugs": [
+        "Alverine",
+        "Amisulpride",
+        "Aripiprazole",
+        "Brexpiprazole",
+        "Buspirone",
+        "Ergoloid",
+        "Gepirone",
+        "Methysergide",
+        "Vilazodone",
+        "Vortioxetine"
+      ]
+    },
+    "HTR1B": {
+      "hypothesis": "serotonin",
+      "name": "5-hydroxytryptamine receptor 1B",
+      "expression_tpm": {
+        "accumbens": 2.87865,
+        "hypothalamus": 0.678556,
+        "skin": 0.098437,
+        "spinal_cord": 0.207486
+      },
+      "n_marketed_drugs": 9,
+      "marketed_drugs": [
+        "Almotriptan",
+        "Amisulpride",
+        "Eletriptan",
+        "Ergoloid",
+        "Frovatriptan",
+        "Naratriptan",
+        "Rizatriptan",
+        "Sumatriptan",
+        "Zolmitriptan"
+      ]
+    },
+    "HTR2A": {
+      "hypothesis": "serotonin",
+      "name": "5-hydroxytryptamine receptor 2A",
+      "expression_tpm": {
+        "accumbens": 1.71037,
+        "hypothalamus": 2.77396,
+        "skin": 0.122916,
+        "spinal_cord": 0.518781
+      },
+      "n_marketed_drugs": 31,
+      "marketed_drugs": [
+        "Amisulpride",
+        "Aripiprazole",
+        "Asenapine",
+        "Blonanserin",
+        "Brexpiprazole",
+        "Chlorpromazine",
+        "Chlorprothixene",
+        "Clothiapine",
+        "Clozapine",
+        "Cyclobenzaprine",
+        "Haloperidol",
+        "Iloperidone",
+        "Loxapine",
+        "Lumateperone",
+        "Lurasidone"
+      ]
+    },
+    "HTR2C": {
+      "hypothesis": "serotonin",
+      "name": "5-hydroxytryptamine receptor 2C",
+      "expression_tpm": {
+        "accumbens": 34.0051,
+        "hypothalamus": 13.654,
+        "skin": 0,
+        "spinal_cord": 0.531684
+      },
+      "n_marketed_drugs": 15,
+      "marketed_drugs": [
+        "Amisulpride",
+        "Chlorprothixene",
+        "Clothiapine",
+        "Cyclobenzaprine",
+        "Loxapine",
+        "Methixene",
+        "Methysergide",
+        "Mirtazapine",
+        "Olanzapine",
+        "Quetiapine",
+        "Risperidone",
+        "Trazodone",
+        "Trifluoperazine",
+        "Trimipramine",
+        "Ziprasidone"
+      ]
+    },
+    "HTR3A": {
+      "hypothesis": "serotonin",
+      "name": "5-hydroxytryptamine receptor 3A",
+      "expression_tpm": {
+        "accumbens": 1.45687,
+        "hypothalamus": 0.026226,
+        "skin": 0.1235,
+        "spinal_cord": 0
+      },
+      "n_marketed_drugs": 13,
+      "marketed_drugs": [
+        "Alosetron",
+        "Amisulpride",
+        "Cilansetron",
+        "Clothiapine",
+        "Dolasetron",
+        "Granisetron",
+        "Metoclopramide",
+        "Mosapride",
+        "Ondansetron",
+        "Palonosetron",
+        "Ramosetron",
+        "Tropisetron",
+        "Vortioxetine"
+      ]
+    },
+    "HTR7": {
+      "hypothesis": "serotonin",
+      "name": "5-hydroxytryptamine receptor 7",
+      "expression_tpm": {
+        "accumbens": 0.224174,
+        "hypothalamus": 1.70175,
+        "skin": 0.37792,
+        "spinal_cord": 0.293699
+      },
+      "n_marketed_drugs": 1,
+      "marketed_drugs": [
+        "Amisulpride"
+      ]
+    },
+    "DRD2": {
+      "hypothesis": "dopamine",
+      "name": "dopamine receptor D2",
+      "expression_tpm": {
+        "accumbens": 54.2141,
+        "hypothalamus": 6.927,
+        "skin": 0.625681,
+        "spinal_cord": 0.662092
+      },
+      "n_marketed_drugs": 54,
+      "marketed_drugs": [
+        "Acetophenazine",
+        "Alizapride",
+        "Amisulpride",
+        "Amoxapine",
+        "Apomorphine",
+        "Aripiprazole",
+        "Asenapine",
+        "Benperidol",
+        "Benzquinamide",
+        "Blonanserin",
+        "Brexpiprazole",
+        "Bromocriptine",
+        "Bromopride",
+        "Bromperidol",
+        "Cabergoline"
+      ]
+    },
+    "DRD3": {
+      "hypothesis": "dopamine",
+      "name": "dopamine receptor D3",
+      "expression_tpm": {
+        "accumbens": 5.59407,
+        "hypothalamus": 0.124835,
+        "skin": 0,
+        "spinal_cord": 0.011226
+      },
+      "n_marketed_drugs": 19,
+      "marketed_drugs": [
+        "Amisulpride",
+        "Amoxapine",
+        "Apomorphine",
+        "Blonanserin",
+        "Bromocriptine",
+        "Cariprazine",
+        "Chlorpromazine",
+        "Chlorprothixene",
+        "Ergoloid",
+        "Haloperidol",
+        "Levomepromazine",
+        "Loxapine",
+        "Olanzapine",
+        "Pimozide",
+        "Pramipexole"
+      ]
+    },
+    "SRD5A1": {
+      "hypothesis": "neurosteroid",
+      "name": "steroid 5 alpha-reductase 1",
+      "expression_tpm": {
+        "accumbens": 5.84084,
+        "hypothalamus": 6.57639,
+        "skin": 22.628,
+        "spinal_cord": 5.38704
+      },
+      "n_marketed_drugs": 2,
+      "marketed_drugs": [
+        "Abiraterone",
+        "Dutasteride"
+      ]
+    },
+    "SRD5A2": {
+      "hypothesis": "neurosteroid",
+      "name": "steroid 5 alpha-reductase 2",
+      "expression_tpm": {
+        "accumbens": 0.019783,
+        "hypothalamus": 0.042941,
+        "skin": 0.052266,
+        "spinal_cord": 0.020846
+      },
+      "n_marketed_drugs": 3,
+      "marketed_drugs": [
+        "Abiraterone",
+        "Dutasteride",
+        "Finasteride"
+      ]
+    },
+    "AKR1C2": {
+      "hypothesis": "neurosteroid",
+      "name": "aldo-keto reductase family 1 member C2",
+      "expression_tpm": {
+        "accumbens": 0.790387,
+        "hypothalamus": 4.0203,
+        "skin": 8.92488,
+        "spinal_cord": 1.76827
+      },
+      "n_marketed_drugs": 0,
+      "marketed_drugs": []
+    },
+    "TSPO": {
+      "hypothesis": "neurosteroid",
+      "name": "translocator protein",
+      "expression_tpm": {
+        "accumbens": 21.5019,
+        "hypothalamus": 30.7369,
+        "skin": 397.276,
+        "spinal_cord": 65.1464
+      },
+      "n_marketed_drugs": 0,
+      "marketed_drugs": []
+    },
+    "GABRD": {
+      "hypothesis": "neurosteroid",
+      "name": "gamma-aminobutyric acid type A receptor subunit delta",
+      "expression_tpm": {
+        "accumbens": 56.8729,
+        "hypothalamus": 3.25839,
+        "skin": 0.689774,
+        "spinal_cord": 1.9787
+      },
+      "n_marketed_drugs": 49,
+      "marketed_drugs": [
+        "Acamprosate",
+        "Alprazolam",
+        "Brexanolone",
+        "Butabarbital",
+        "Butalbital",
+        "Cenobamate",
+        "Chlordiazepoxide",
+        "Cipepofol",
+        "Clobazam",
+        "Clonazepam",
+        "Clorazepate",
+        "Clorazepic",
+        "Clotiazepam",
+        "Desflurane",
+        "Diazepam"
+      ]
+    },
+    "GABRA4": {
+      "hypothesis": "neurosteroid",
+      "name": "gamma-aminobutyric acid type A receptor subunit alpha4",
+      "expression_tpm": {
+        "accumbens": 11.5761,
+        "hypothalamus": 1.90752,
+        "skin": 0.147638,
+        "spinal_cord": 0.132837
+      },
+      "n_marketed_drugs": 49,
+      "marketed_drugs": [
+        "Acamprosate",
+        "Alprazolam",
+        "Brexanolone",
+        "Butabarbital",
+        "Butalbital",
+        "Cenobamate",
+        "Chlordiazepoxide",
+        "Cipepofol",
+        "Clobazam",
+        "Clonazepam",
+        "Clorazepate",
+        "Clorazepic",
+        "Clotiazepam",
+        "Desflurane",
+        "Diazepam"
+      ]
+    },
+    "AR": {
+      "hypothesis": "hormonal",
+      "name": "androgen receptor",
+      "expression_tpm": {
+        "accumbens": 0.475394,
+        "hypothalamus": 1.07693,
+        "skin": 5.11818,
+        "spinal_cord": 0.691487
+      },
+      "n_marketed_drugs": 16,
+      "marketed_drugs": [
+        "Abiraterone",
+        "Apalutamide",
+        "Bicalutamide",
+        "Clascoterone",
+        "Danazol",
+        "Darolutamide",
+        "Enzalutamide",
+        "Ethylestrenol",
+        "Fluoxymesterone",
+        "Flutamide",
+        "Methyltestosterone",
+        "Nilutamide",
+        "Oxandrolone",
+        "Oxymetholone",
+        "Stanozolol"
+      ]
+    },
+    "ESR1": {
+      "hypothesis": "hormonal",
+      "name": "estrogen receptor 1",
+      "expression_tpm": {
+        "accumbens": 0.197663,
+        "hypothalamus": 0.444957,
+        "skin": 0.850678,
+        "spinal_cord": 0.20414
+      },
+      "n_marketed_drugs": 21,
+      "marketed_drugs": [
+        "Arzoxifene",
+        "Bazedoxifene",
+        "Clomiphene",
+        "Diethylstilbestrol",
+        "Elacestrant",
+        "Estetrol",
+        "Estradiol",
+        "Estriol",
+        "Estrogens,",
+        "Estrone",
+        "Estropipate",
+        "Ethinyl",
+        "Fulvestrant",
+        "Mestranol",
+        "Ospemifene"
+      ]
+    },
+    "PRLR": {
+      "hypothesis": "hormonal",
+      "name": "prolactin receptor",
+      "expression_tpm": {
+        "accumbens": 1.56516,
+        "hypothalamus": 1.08625,
+        "skin": 3.33767,
+        "spinal_cord": 0.124059
+      },
+      "n_marketed_drugs": 0,
+      "marketed_drugs": []
+    },
+    "NOS1": {
+      "hypothesis": "vascular",
+      "name": "nitric oxide synthase 1",
+      "expression_tpm": {
+        "accumbens": 3.59273,
+        "hypothalamus": 3.26166,
+        "skin": 2.305,
+        "spinal_cord": 1.40153
+      },
+      "n_marketed_drugs": 0,
+      "marketed_drugs": []
+    },
+    "PDE5A": {
+      "hypothesis": "vascular",
+      "name": "phosphodiesterase 5A",
+      "expression_tpm": {
+        "accumbens": 1.17415,
+        "hypothalamus": 1.75159,
+        "skin": 3.74102,
+        "spinal_cord": 1.04569
+      },
+      "n_marketed_drugs": 8,
+      "marketed_drugs": [
+        "Avanafil",
+        "Dipyridamole",
+        "Ibudilast",
+        "Pentoxifylline",
+        "Sildenafil",
+        "Tadalafil",
+        "Udenafil",
+        "Vardenafil"
+      ]
+    },
+    "OXTR": {
+      "hypothesis": "vascular",
+      "name": "oxytocin receptor",
+      "expression_tpm": {
+        "accumbens": 6.17339,
+        "hypothalamus": 4.61943,
+        "skin": 0.228303,
+        "spinal_cord": 2.71886
+      },
+      "n_marketed_drugs": 3,
+      "marketed_drugs": [
+        "Atosiban",
+        "Carbetocin",
+        "Oxytocin"
+      ]
+    },
+    "MC4R": {
+      "hypothesis": "dopamine",
+      "name": "melanocortin 4 receptor",
+      "expression_tpm": {
+        "accumbens": 1.05149,
+        "hypothalamus": 3.36494,
+        "skin": 0,
+        "spinal_cord": 0.119285
+      },
+      "n_marketed_drugs": 2,
+      "marketed_drugs": [
+        "Bremelanotide",
+        "Setmelanotide"
+      ]
+    },
+    "HRH1": {
+      "hypothesis": "serotonin",
+      "name": "histamine receptor H1",
+      "expression_tpm": {
+        "accumbens": 1.41298,
+        "hypothalamus": 1.77354,
+        "skin": 5.1462,
+        "spinal_cord": 0.765425
+      },
+      "n_marketed_drugs": 56,
+      "marketed_drugs": [
+        "Acrivastine",
+        "Alcaftadine",
+        "Antazoline",
+        "Azatadine",
+        "Azelastine",
+        "Bepotastine",
+        "Betahistine",
+        "Bilastine",
+        "Bromodiphenhydramine",
+        "Brompheniramine",
+        "Buclizine",
+        "Carbinoxamine",
+        "Cetirizine",
+        "Chlorpheniramine",
+        "Chlorphenoxamine"
+      ]
+    },
+    "ADRA2A": {
+      "hypothesis": "serotonin",
+      "name": "adrenoceptor alpha 2A",
+      "expression_tpm": {
+        "accumbens": 0.532985,
+        "hypothalamus": 6.17038,
+        "skin": 10.4507,
+        "spinal_cord": 0.964415
+      },
+      "n_marketed_drugs": 31,
+      "marketed_drugs": [
+        "Alseroxylon",
+        "Apraclonidine",
+        "Brimonidine",
+        "Celiprolol",
+        "Clonidine",
+        "Dexmedetomidine",
+        "Dipivefrin",
+        "Droxidopa",
+        "Ephedrine",
+        "Epinephrine",
+        "Ergoloid",
+        "Ergotamine",
+        "Guanabenz",
+        "Guanfacine",
+        "Hydroxyamphetamine"
+      ]
+    },
+    "SIGMAR1": {
+      "hypothesis": "serotonin",
+      "name": "sigma non-opioid intracellular receptor 1",
+      "expression_tpm": {
+        "accumbens": 24.4941,
+        "hypothalamus": 29.4264,
+        "skin": 64.2356,
+        "spinal_cord": 27.0545
+      },
+      "n_marketed_drugs": 3,
+      "marketed_drugs": [
+        "Carbetapentane",
+        "Dextromethorphan",
+        "Pentazocine"
+      ]
+    },
+    "OPRM1": {
+      "hypothesis": "experience",
+      "name": "opioid receptor mu 1",
+      "expression_tpm": {
+        "accumbens": 1.37617,
+        "hypothalamus": 1.19748,
+        "skin": 0,
+        "spinal_cord": 0.113761
+      },
+      "n_marketed_drugs": 37,
+      "marketed_drugs": [
+        "Alfentanil",
+        "Alvimopan",
+        "Anileridine",
+        "Benzhydrocodone",
+        "Buprenorphine",
+        "Butorphanol",
+        "Codeine",
+        "Dextromoramide",
+        "Dezocine",
+        "Dihydrocodeine",
+        "Diphenoxylate",
+        "Fentanyl",
+        "Hydrocodone",
+        "Hydromorphone",
+        "Levallorphan"
+      ]
+    },
+    "CNR1": {
+      "hypothesis": "experience",
+      "name": "cannabinoid receptor 1",
+      "expression_tpm": {
+        "accumbens": 7.72004,
+        "hypothalamus": 9.09803,
+        "skin": 2.62335,
+        "spinal_cord": 1.67681
+      },
+      "n_marketed_drugs": 3,
+      "marketed_drugs": [
+        "Cannabidiol",
+        "Dronabinol",
+        "Nabilone"
+      ]
+    },
+    "NTRK1": {
+      "hypothesis": "neuropathy",
+      "name": "neurotrophic receptor tyrosine kinase 1",
+      "expression_tpm": {
+        "accumbens": 1.14261,
+        "hypothalamus": 0.494947,
+        "skin": 0.089853,
+        "spinal_cord": 0.238367
+      },
+      "n_marketed_drugs": 6,
+      "marketed_drugs": [
+        "Cenegermin",
+        "Entrectinib",
+        "Larotrectinib",
+        "Lestaurtinib",
+        "Regorafenib",
+        "Repotrectinib"
+      ]
+    },
+    "TACR1": {
+      "hypothesis": "neuropathy",
+      "name": "tachykinin receptor 1",
+      "expression_tpm": {
+        "accumbens": 2.08591,
+        "hypothalamus": 1.17299,
+        "skin": 3.28372,
+        "spinal_cord": 0.159568
+      },
+      "n_marketed_drugs": 6,
+      "marketed_drugs": [
+        "Aprepitant",
+        "Elinzanetant",
+        "Fosaprepitant",
+        "Fosnetupitant",
+        "Netupitant",
+        "Rolapitant"
+      ]
+    },
+    "HCRTR2": {
+      "hypothesis": "experience",
+      "name": "hypocretin receptor 2",
+      "expression_tpm": {
+        "accumbens": 0.236543,
+        "hypothalamus": 0.785818,
+        "skin": 0,
+        "spinal_cord": 0.038078
+      },
+      "n_marketed_drugs": 3,
+      "marketed_drugs": [
+        "Daridorexant",
+        "Lemborexant",
+        "Suvorexant"
+      ]
+    },
+    "CHRM1": {
+      "hypothesis": "experience",
+      "name": "cholinergic receptor muscarinic 1",
+      "expression_tpm": {
+        "accumbens": 40.8562,
+        "hypothalamus": 1.61566,
+        "skin": 3.16258,
+        "spinal_cord": 0.299308
+      },
+      "n_marketed_drugs": 27,
+      "marketed_drugs": [
+        "Anisotropine",
+        "Atropine",
+        "Benztropine",
+        "Biperiden",
+        "Cevimeline",
+        "Clidinium",
+        "Cycrimine",
+        "Dicyclomine",
+        "Diphemanil",
+        "Diphenidol",
+        "Ethopropazine",
+        "Glycopyrronium",
+        "Hexocyclium",
+        "Isopropamide",
+        "Mepenzolate"
+      ]
+    },
+    "CHRM3": {
+      "hypothesis": "vascular",
+      "name": "cholinergic receptor muscarinic 3",
+      "expression_tpm": {
+        "accumbens": 0.497079,
+        "hypothalamus": 0.886746,
+        "skin": 0.623603,
+        "spinal_cord": 0.055802
+      },
+      "n_marketed_drugs": 35,
+      "marketed_drugs": [
+        "Acetylcholine",
+        "Aclidinium",
+        "Anisotropine",
+        "Atropine",
+        "Bethanechol",
+        "Carbachol",
+        "Cevimeline",
+        "Clidinium",
+        "Cyclopentolate",
+        "Darifenacin",
+        "Dicyclomine",
+        "Diphemanil",
+        "Fesoterodine",
+        "Glycopyrronium",
+        "Hexocyclium"
+      ]
+    },
+    "TGFB1": {
+      "hypothesis": "vascular",
+      "name": "transforming growth factor beta 1",
+      "expression_tpm": {
+        "accumbens": 8.62599,
+        "hypothalamus": 12.3887,
+        "skin": 41.0515,
+        "spinal_cord": 18.1904
+      },
+      "n_marketed_drugs": 1,
+      "marketed_drugs": [
+        "Luspatercept"
+      ]
+    }
+  },
+  "faers_clean_genital_numbness": {
+    "mirtazapine": {
+      "group": "Focus (NaSSA)",
+      "drug_total_clean": 61940,
+      "cases_a": 23,
+      "ror": 25.695752770689612,
+      "ror_lo": 16.764275414729234,
+      "ror_hi": 39.38563964848027,
+      "signal": true
+    },
+    "aripiprazole": {
+      "group": "Focus (Antipsychotic)",
+      "drug_total_clean": 95054,
+      "cases_a": 14,
+      "ror": 9.818295454545453,
+      "ror_lo": 5.734264190198516,
+      "ror_hi": 16.811036679740177,
+      "signal": true
+    },
+    "olanzapine": {
+      "group": "Focus (Antipsychotic)",
+      "drug_total_clean": 83826,
+      "cases_a": 5,
+      "ror": 3.8453315435986823,
+      "ror_lo": 1.5875411736151779,
+      "ror_hi": 9.314136178605535,
+      "signal": true
+    },
+    "quetiapine": {
+      "group": "Focus (Antipsychotic)",
+      "drug_total_clean": 134378,
+      "cases_a": 7,
+      "ror": 3.3735121306075917,
+      "ror_lo": 1.5927731947888435,
+      "ror_hi": 7.145137884408782,
+      "signal": true
+    },
+    "risperidone": {
+      "group": "Focus (Antipsychotic)",
+      "drug_total_clean": 111013,
+      "cases_a": 2,
+      "ror": 1.1467862617748001,
+      "ror_lo": 0.2853427098017775,
+      "ror_hi": 4.608909514839227,
+      "signal": false
+    },
+    "bupropion": {
+      "group": "Active psych comparator",
+      "drug_total_clean": 106545,
+      "cases_a": 10,
+      "ror": 6.157485945008825,
+      "ror_lo": 3.2746263342743487,
+      "ror_hi": 11.57830826868466,
+      "signal": true
+    },
+    "lamotrigine": {
+      "group": "Active psych comparator",
+      "drug_total_clean": 102865,
+      "cases_a": 0,
+      "ror": null,
+      "ror_lo": null,
+      "ror_hi": null,
+      "signal": false
+    },
+    "lithium": {
+      "group": "Active psych comparator",
+      "drug_total_clean": 31091,
+      "cases_a": 2,
+      "ror": 4.1137878822280625,
+      "ror_lo": 1.0235576466169085,
+      "ror_hi": 16.533754396639658,
+      "signal": false
+    },
+    "buspirone": {
+      "group": "Active psych comparator",
+      "drug_total_clean": 5889,
+      "cases_a": 0,
+      "ror": null,
+      "ror_lo": null,
+      "ror_hi": null,
+      "signal": false
+    },
+    "metformin": {
+      "group": "Non-psych comparator",
+      "drug_total_clean": 386693,
+      "cases_a": 6,
+      "ror": 0.9864466146768633,
+      "ror_lo": 0.4392324492591214,
+      "ror_hi": 2.215403086108025,
+      "signal": false
+    },
+    "atorvastatin": {
+      "group": "Non-psych comparator",
+      "drug_total_clean": 215965,
+      "cases_a": 2,
+      "ror": 0.5859067702501327,
+      "ror_lo": 0.1457858727723753,
+      "ror_hi": 2.3547325738546494,
+      "signal": false
+    },
+    "omeprazole": {
+      "group": "Non-psych comparator",
+      "drug_total_clean": 362803,
+      "cases_a": 9,
+      "ror": 1.597209352446073,
+      "ror_lo": 0.8219421780479275,
+      "ror_hi": 3.103719195430376,
+      "signal": false
+    },
+    "amoxicillin": {
+      "group": "Non-psych comparator",
+      "drug_total_clean": 88300,
+      "cases_a": 1,
+      "ror": 0.7191811687785594,
+      "ror_lo": 0.10093893218903133,
+      "ror_hi": 5.124103676439519,
+      "signal": false
+    }
+  },
+  "faers_temporal_split": [
+    {
+      "drug": "mirtazapine",
+      "group": "Focus (NaSSA)",
+      "pre_drug_total": 31218,
+      "pre_a": 2,
+      "pre_ror": 5.773047559955758,
+      "pre_lo": 1.4229241025054986,
+      "pre_hi": 23.42224583224553,
+      "pre_signal": false,
+      "post_drug_total": 30721,
+      "post_a": 21,
+      "post_ror": 38.5971247807567,
+      "post_lo": 24.47013974931907,
+      "post_hi": 60.87983381389385,
+      "post_signal": true
+    },
+    {
+      "drug": "aripiprazole",
+      "group": "Focus (Antipsychotic)",
+      "pre_drug_total": 59206,
+      "pre_a": 0,
+      "pre_ror": null,
+      "pre_lo": null,
+      "pre_hi": null,
+      "pre_signal": false,
+      "post_drug_total": 35844,
+      "post_a": 14,
+      "post_ror": 21.088178840434292,
+      "post_lo": 12.216035783051087,
+      "post_hi": 36.40389523278467,
+      "post_signal": true
+    },
+    {
+      "drug": "olanzapine",
+      "group": "Focus (Antipsychotic)",
+      "pre_drug_total": 45787,
+      "pre_a": 2,
+      "pre_ror": 3.9293379238201434,
+      "pre_lo": 0.9685054122427282,
+      "pre_hi": 15.941776188754718,
+      "pre_signal": false,
+      "post_drug_total": 38038,
+      "post_a": 3,
+      "post_ror": 3.986806616410475,
+      "post_lo": 1.2733179578829743,
+      "post_hi": 12.482842088460636,
+      "post_signal": true
+    },
+    {
+      "drug": "quetiapine",
+      "group": "Focus (Antipsychotic)",
+      "pre_drug_total": 80080,
+      "pre_a": 1,
+      "pre_ror": 1.107133398477337,
+      "pre_lo": 0.15436736583361485,
+      "pre_hi": 7.940437121568485,
+      "pre_signal": false,
+      "post_drug_total": 54294,
+      "post_a": 6,
+      "post_ror": 5.673937828656522,
+      "post_lo": 2.513700613014897,
+      "post_hi": 12.807241370262853,
+      "post_signal": true
+    },
+    {
+      "drug": "risperidone",
+      "group": "Focus (Antipsychotic)",
+      "pre_drug_total": 77295,
+      "pre_a": 2,
+      "pre_ror": 2.3189863315735684,
+      "pre_lo": 0.5715920294271934,
+      "pre_hi": 9.40827955808649,
+      "pre_signal": false,
+      "post_drug_total": 33717,
+      "post_a": 0,
+      "post_ror": null,
+      "post_lo": null,
+      "post_hi": null,
+      "post_signal": false
+    },
+    {
+      "drug": "bupropion",
+      "group": "Active psych comparator",
+      "pre_drug_total": 58764,
+      "pre_a": 1,
+      "pre_ror": 1.5125193928719318,
+      "pre_lo": 0.21088931443405112,
+      "pre_hi": 10.847941347588227,
+      "pre_signal": false,
+      "post_drug_total": 47781,
+      "post_a": 9,
+      "post_ror": 9.851793788351813,
+      "post_lo": 5.037894490012796,
+      "post_hi": 19.265556482101083,
+      "post_signal": true
+    },
+    {
+      "drug": "lamotrigine",
+      "group": "Active psych comparator",
+      "pre_drug_total": 61840,
+      "pre_a": 0,
+      "pre_ror": null,
+      "pre_lo": null,
+      "pre_hi": null,
+      "pre_signal": false,
+      "post_drug_total": 41024,
+      "post_a": 0,
+      "post_ror": null,
+      "post_lo": null,
+      "post_hi": null,
+      "post_signal": false
+    },
+    {
+      "drug": "lithium",
+      "group": "Active psych comparator",
+      "pre_drug_total": 19562,
+      "pre_a": 0,
+      "pre_ror": null,
+      "pre_lo": null,
+      "pre_hi": null,
+      "pre_signal": false,
+      "post_drug_total": 11529,
+      "post_a": 2,
+      "post_ror": 8.74619638364585,
+      "post_lo": 2.1698820595559845,
+      "post_hi": 35.2535064495408,
+      "post_signal": false
+    },
+    {
+      "drug": "buspirone",
+      "group": "Active psych comparator",
+      "pre_drug_total": 2320,
+      "pre_a": 0,
+      "pre_ror": null,
+      "pre_lo": null,
+      "pre_hi": null,
+      "pre_signal": false,
+      "post_drug_total": 3568,
+      "post_a": 0,
+      "post_ror": null,
+      "post_lo": null,
+      "post_hi": null,
+      "post_signal": false
+    }
+  ],
+  "faers_case_audits": [
+    {
+      "drug": "mirtazapine",
+      "n": 35,
+      "primary_suspect": 28,
+      "no_ssri_snri_5ari": 23,
+      "ps_and_no_ssri_snri_5ari": 21,
+      "strict_monotherapy": 12,
+      "sex": {
+        "male": 28,
+        "unknown": 2,
+        "female": 5
+      },
+      "age_n": 31,
+      "age_median": 31.0,
+      "age_range": "17\u201369",
+      "serious": 34,
+      "disability": 14,
+      "hospitalization": 5,
+      "years": {
+        "2013": 1,
+        "2017": 1,
+        "2019": 1,
+        "2020": 1,
+        "2021": 6,
+        "2022": 8,
+        "2023": 8,
+        "2024": 3,
+        "2025": 4,
+        "2026": 2
+      },
+      "top_co_reactions": [
+        [
+          "ERECTILE DYSFUNCTION",
+          23
+        ],
+        [
+          "LOSS OF LIBIDO",
+          11
+        ],
+        [
+          "SEXUAL DYSFUNCTION",
+          10
+        ],
+        [
+          "ANHEDONIA",
+          9
+        ],
+        [
+          "FATIGUE",
+          8
+        ],
+        [
+          "COGNITIVE DISORDER",
+          8
+        ],
+        [
+          "ORGASMIC SENSATION DECREASED",
+          7
+        ],
+        [
+          "WEIGHT DECREASED",
+          6
+        ]
+      ],
+      "top_co_drugs": [
+        [
+          "escitalopram oxalate",
+          12
+        ],
+        [
+          "escitalopram",
+          12
+        ],
+        [
+          "escitslopram",
+          9
+        ],
+        [
+          "atorvastatin calcium",
+          8
+        ],
+        [
+          "sotalol hydrochloride",
+          8
+        ],
+        [
+          "atenolol",
+          8
+        ]
+      ]
+    },
+    {
+      "drug": "aripiprazole",
+      "n": 23,
+      "primary_suspect": 15,
+      "no_ssri_snri_5ari": 14,
+      "ps_and_no_ssri_snri_5ari": 11,
+      "strict_monotherapy": 3,
+      "sex": {
+        "male": 20,
+        "female": 3
+      },
+      "age_n": 21,
+      "age_median": 35.0,
+      "age_range": "21\u201346",
+      "serious": 23,
+      "disability": 13,
+      "hospitalization": 2,
+      "years": {
+        "2019": 6,
+        "2020": 2,
+        "2021": 7,
+        "2022": 1,
+        "2023": 1,
+        "2024": 2,
+        "2025": 2,
+        "2026": 2
+      },
+      "top_co_reactions": [
+        [
+          "ERECTILE DYSFUNCTION",
+          15
+        ],
+        [
+          "SEXUAL DYSFUNCTION",
+          9
+        ],
+        [
+          "ANORGASMIA",
+          8
+        ],
+        [
+          "EJACULATION DELAYED",
+          7
+        ],
+        [
+          "SUICIDAL IDEATION",
+          7
+        ],
+        [
+          "ANHEDONIA",
+          7
+        ],
+        [
+          "LIBIDO DECREASED",
+          6
+        ],
+        [
+          "ORGANIC ERECTILE DYSFUNCTION",
+          4
+        ]
+      ],
+      "top_co_drugs": [
+        [
+          "escitalopram",
+          8
+        ],
+        [
+          "escitalopram oxalate",
+          8
+        ],
+        [
+          "escitslopram",
+          8
+        ],
+        [
+          "omeprazole",
+          7
+        ],
+        [
+          "omeprazole magnesium",
+          7
+        ],
+        [
+          "methylphenidate hydrochloride",
+          6
+        ]
+      ]
+    },
+    {
+      "drug": "quetiapine",
+      "n": 13,
+      "primary_suspect": 6,
+      "no_ssri_snri_5ari": 7,
+      "ps_and_no_ssri_snri_5ari": 5,
+      "strict_monotherapy": 0,
+      "sex": {
+        "male": 11,
+        "unknown": 1,
+        "female": 1
+      },
+      "age_n": 11,
+      "age_median": 39.0,
+      "age_range": "27\u201366",
+      "serious": 11,
+      "disability": 5,
+      "hospitalization": 2,
+      "years": {
+        "2010": 1,
+        "2012": 1,
+        "2017": 1,
+        "2021": 1,
+        "2022": 1,
+        "2023": 5,
+        "2025": 2,
+        "2026": 1
+      },
+      "top_co_reactions": [
+        [
+          "ERECTILE DYSFUNCTION",
+          8
+        ],
+        [
+          "MUSCLE DISORDER",
+          4
+        ],
+        [
+          "DYSPNOEA",
+          4
+        ],
+        [
+          "ANXIETY",
+          4
+        ],
+        [
+          "DYSURIA",
+          3
+        ],
+        [
+          "CONSTIPATION",
+          3
+        ],
+        [
+          "APATHY",
+          3
+        ],
+        [
+          "PALPITATIONS",
+          3
+        ]
+      ],
+      "top_co_drugs": [
+        [
+          "ergocalciferol",
+          5
+        ],
+        [
+          "citalopram",
+          4
+        ],
+        [
+          "finasteride",
+          4
+        ],
+        [
+          "citalopram hydrobromide",
+          3
+        ],
+        [
+          "sertraline",
+          2
+        ],
+        [
+          "bupropion hydrochloride",
+          1
+        ]
+      ]
+    },
+    {
+      "drug": "olanzapine",
+      "n": 5,
+      "primary_suspect": 4,
+      "no_ssri_snri_5ari": 5,
+      "ps_and_no_ssri_snri_5ari": 4,
+      "strict_monotherapy": 1,
+      "sex": {
+        "male": 5
+      },
+      "age_n": 4,
+      "age_median": 33.5,
+      "age_range": "29\u201338",
+      "serious": 4,
+      "disability": 1,
+      "hospitalization": 0,
+      "years": {
+        "2018": 1,
+        "2019": 1,
+        "2021": 1,
+        "2025": 2
+      },
+      "top_co_reactions": [
+        [
+          "ERECTILE DYSFUNCTION",
+          5
+        ],
+        [
+          "SEXUAL DYSFUNCTION",
+          3
+        ],
+        [
+          "EJACULATION DISORDER",
+          2
+        ],
+        [
+          "DISTURBANCE IN SEXUAL AROUSAL",
+          2
+        ],
+        [
+          "PENILE SIZE REDUCED",
+          2
+        ],
+        [
+          "LIBIDO DECREASED",
+          2
+        ],
+        [
+          "ORGASM ABNORMAL",
+          2
+        ],
+        [
+          "LOSS OF LIBIDO",
+          2
+        ]
+      ],
+      "top_co_drugs": [
+        [
+          "tadalafil",
+          1
+        ],
+        [
+          "aripiprazole",
+          1
+        ],
+        [
+          "lithium carbonate",
+          1
+        ],
+        [
+          "bupropion",
+          1
+        ]
+      ]
+    }
+  ],
+  "faers_stratified": [
+    {
+      "drug": "mirtazapine",
+      "group": "Focus (NaSSA)",
+      "primary_suspect_drug_total": 61521,
+      "primary_suspect_a": 23,
+      "primary_suspect_ror": 25.83518098408668,
+      "primary_suspect_lo": 16.855232021040855,
+      "primary_suspect_hi": 39.59937042974605,
+      "primary_suspect_signal": true,
+      "male_drug_total": 24655,
+      "male_a": 20,
+      "male_ror": 30.896117713521875,
+      "male_lo": 19.3969200195524,
+      "male_hi": 49.21245686457328,
+      "male_signal": true,
+      "female_drug_total": 32500,
+      "female_a": 3,
+      "female_ror": 11.618004359517274,
+      "female_lo": 3.6615260460324457,
+      "female_hi": 36.863871402477606,
+      "female_signal": true
+    },
+    {
+      "drug": "aripiprazole",
+      "group": "Focus (Antipsychotic)",
+      "primary_suspect_drug_total": 94553,
+      "primary_suspect_a": 14,
+      "primary_suspect_ror": 9.856748659690302,
+      "primary_suspect_lo": 5.7567212007617545,
+      "primary_suspect_hi": 16.876880215677378,
+      "primary_suspect_signal": true,
+      "male_drug_total": 34903,
+      "male_a": 12,
+      "male_ror": 12.432655464680915,
+      "male_lo": 6.918612023081854,
+      "male_hi": 22.3413195287987,
+      "male_signal": true,
+      "female_drug_total": 45367,
+      "female_a": 2,
+      "female_ror": 5.465690599670541,
+      "female_lo": 1.3416859374099417,
+      "female_hi": 22.265846945520476,
+      "female_signal": false
+    },
+    {
+      "drug": "olanzapine",
+      "group": "Focus (Antipsychotic)",
+      "primary_suspect_drug_total": 83178,
+      "primary_suspect_a": 5,
+      "primary_suspect_ror": 3.8699958348114563,
+      "primary_suspect_lo": 1.5977234781725511,
+      "primary_suspect_hi": 9.373879752075938,
+      "primary_suspect_signal": true,
+      "male_drug_total": 39538,
+      "male_a": 5,
+      "male_ror": 4.382517637605085,
+      "male_lo": 1.8010693881680278,
+      "male_hi": 10.663920540815846,
+      "male_signal": true,
+      "female_drug_total": 35897,
+      "female_a": 0,
+      "female_ror": null,
+      "female_lo": null,
+      "female_hi": null,
+      "female_signal": false
+    },
+    {
+      "drug": "quetiapine",
+      "group": "Focus (Antipsychotic)",
+      "primary_suspect_drug_total": 133336,
+      "primary_suspect_a": 7,
+      "primary_suspect_ror": 3.39529576846079,
+      "primary_suspect_lo": 1.6030579031289254,
+      "primary_suspect_hi": 7.191276954392465,
+      "primary_suspect_signal": true,
+      "male_drug_total": 51770,
+      "male_a": 6,
+      "male_ror": 4.031596164509102,
+      "male_lo": 1.7860969373630784,
+      "male_hi": 9.100159847808097,
+      "male_signal": true,
+      "female_drug_total": 72122,
+      "female_a": 0,
+      "female_ror": null,
+      "female_lo": null,
+      "female_hi": null,
+      "female_signal": false
+    },
+    {
+      "drug": "risperidone",
+      "group": "Focus (Antipsychotic)",
+      "primary_suspect_drug_total": 110507,
+      "primary_suspect_a": 2,
+      "primary_suspect_ror": 1.1504514701224593,
+      "primary_suspect_lo": 0.2862546685365123,
+      "primary_suspect_hi": 4.623640172834799,
+      "primary_suspect_signal": false,
+      "male_drug_total": 65983,
+      "male_a": 2,
+      "male_ror": 1.0277403668155551,
+      "male_lo": 0.25500173436106277,
+      "male_hi": 4.142129716210491,
+      "male_signal": false,
+      "female_drug_total": 31785,
+      "female_a": 0,
+      "female_ror": null,
+      "female_lo": null,
+      "female_hi": null,
+      "female_signal": false
+    },
+    {
+      "drug": "bupropion",
+      "group": "Active psych comparator",
+      "primary_suspect_drug_total": 106297,
+      "primary_suspect_a": 10,
+      "primary_suspect_ror": 6.163267280043086,
+      "primary_suspect_lo": 3.277700699787553,
+      "primary_suspect_hi": 11.589180051647725,
+      "primary_suspect_signal": true,
+      "male_drug_total": 26511,
+      "male_a": 2,
+      "male_ror": 2.575066796721329,
+      "male_lo": 0.6389026850449779,
+      "male_hi": 10.378683894730907,
+      "male_signal": false,
+      "female_drug_total": 67271,
+      "female_a": 6,
+      "female_ror": 11.662557262851621,
+      "female_lo": 5.066217152794315,
+      "female_hi": 26.847495440315416,
+      "female_signal": true
+    },
+    {
+      "drug": "lamotrigine",
+      "group": "Active psych comparator",
+      "primary_suspect_drug_total": 102379,
+      "primary_suspect_a": 0,
+      "primary_suspect_ror": null,
+      "primary_suspect_lo": null,
+      "primary_suspect_hi": null,
+      "primary_suspect_signal": false,
+      "male_drug_total": 29206,
+      "male_a": 0,
+      "male_ror": null,
+      "male_lo": null,
+      "male_hi": null,
+      "male_signal": false,
+      "female_drug_total": 58756,
+      "female_a": 0,
+      "female_ror": null,
+      "female_lo": null,
+      "female_hi": null,
+      "female_signal": false
+    },
+    {
+      "drug": "lithium",
+      "group": "Active psych comparator",
+      "primary_suspect_drug_total": 30823,
+      "primary_suspect_a": 2,
+      "primary_suspect_ror": 4.143815952454114,
+      "primary_suspect_lo": 1.0310285768749627,
+      "primary_suspect_hi": 16.654446863014176,
+      "primary_suspect_signal": false,
+      "male_drug_total": 12264,
+      "male_a": 1,
+      "male_ror": 2.7740551770662676,
+      "male_lo": 0.38855135380278794,
+      "male_hi": 19.805315436666863,
+      "male_signal": false,
+      "female_drug_total": 15994,
+      "female_a": 1,
+      "female_ror": 7.672991100273037,
+      "female_lo": 1.066755860715839,
+      "female_hi": 55.1905029004122,
+      "female_signal": false
+    },
+    {
+      "drug": "buspirone",
+      "group": "Active psych comparator",
+      "primary_suspect_drug_total": 5879,
+      "primary_suspect_a": 0,
+      "primary_suspect_ror": null,
+      "primary_suspect_lo": null,
+      "primary_suspect_hi": null,
+      "primary_suspect_signal": false,
+      "male_drug_total": 1430,
+      "male_a": 0,
+      "male_ror": null,
+      "male_lo": null,
+      "male_hi": null,
+      "male_signal": false,
+      "female_drug_total": 3995,
+      "female_a": 0,
+      "female_ror": null,
+      "female_lo": null,
+      "female_hi": null,
+      "female_signal": false
+    },
+    {
+      "drug": "metformin",
+      "group": "Non-psych comparator",
+      "primary_suspect_drug_total": 385207,
+      "primary_suspect_a": 6,
+      "primary_suspect_ror": 0.9889237706369773,
+      "primary_suspect_lo": 0.44033543536536024,
+      "primary_suspect_hi": 2.220966439640281,
+      "primary_suspect_signal": false,
+      "male_drug_total": 167905,
+      "male_a": 4,
+      "male_ror": 0.80305676965641,
+      "male_lo": 0.29801648314298446,
+      "male_hi": 2.1639748529666853,
+      "male_signal": false,
+      "female_drug_total": 188164,
+      "female_a": 2,
+      "female_ror": 1.2972421406855563,
+      "female_lo": 0.3184467397970048,
+      "female_hi": 5.284516879159058,
+      "female_signal": false
+    },
+    {
+      "drug": "atorvastatin",
+      "group": "Non-psych comparator",
+      "primary_suspect_drug_total": 215695,
+      "primary_suspect_a": 2,
+      "primary_suspect_ror": 0.5858196535326217,
+      "primary_suspect_lo": 0.14576419512586558,
+      "primary_suspect_hi": 2.3543824748508726,
+      "primary_suspect_signal": false,
+      "male_drug_total": 93412,
+      "male_a": 2,
+      "male_ror": 0.7225978252557848,
+      "male_lo": 0.17929122423339375,
+      "male_hi": 2.9122876442891585,
+      "male_signal": false,
+      "female_drug_total": 106853,
+      "female_a": 0,
+      "female_ror": null,
+      "female_lo": null,
+      "female_hi": null,
+      "female_signal": false
+    },
+    {
+      "drug": "omeprazole",
+      "group": "Non-psych comparator",
+      "primary_suspect_drug_total": 361655,
+      "primary_suspect_a": 9,
+      "primary_suspect_ror": 1.6001015274083827,
+      "primary_suspect_lo": 0.8234305033003404,
+      "primary_suspect_hi": 3.1093393889985386,
+      "primary_suspect_signal": false,
+      "male_drug_total": 133651,
+      "male_a": 6,
+      "male_ror": 1.540039105958244,
+      "male_lo": 0.6822945099880177,
+      "male_hi": 3.476094872758567,
+      "male_signal": false,
+      "female_drug_total": 190437,
+      "female_a": 2,
+      "female_ror": 1.281435887537707,
+      "female_lo": 0.31456665122979893,
+      "female_hi": 5.220127204997237,
+      "female_signal": false
+    },
+    {
+      "drug": "amoxicillin",
+      "group": "Non-psych comparator",
+      "primary_suspect_drug_total": 88060,
+      "primary_suspect_a": 1,
+      "primary_suspect_ror": 0.7201387664372708,
+      "primary_suspect_lo": 0.1010733304309034,
+      "primary_suspect_hi": 5.1309266323258615,
+      "primary_suspect_signal": false,
+      "male_drug_total": 33831,
+      "male_a": 1,
+      "male_ror": 1.0019420296670518,
+      "male_lo": 0.14034533732229876,
+      "male_hi": 7.15298313408114,
+      "male_signal": false,
+      "female_drug_total": 46955,
+      "female_a": 0,
+      "female_ror": null,
+      "female_lo": null,
+      "female_hi": null,
+      "female_signal": false
+    }
+  ],
+  "alphagenome_priors": {
+    "rs3813929_htr2c": {
+      "gene": "HTR2C",
+      "hg38": "chrX:114584047 C>T",
+      "median_lfc_neural": 0.0538,
+      "empirical_rank": 2,
+      "empirical_total_variants": 31,
+      "empirical_percentile": 96.7,
+      "median_control_abs_lfc": 0.0042
+    },
+    "srd5a2_neural_chromatin": {
+      "gene": "SRD5A2",
+      "tss_hg38": "chr2:31581000",
+      "dominant_mark": "H3K27me3",
+      "brain_signal_peak": 1906.0,
+      "spinal_cord_signal_peak": 1694.0,
+      "tibial_nerve_distal_dnase_hg38": "chr2:31558500"
+    }
+  },
+  "cellgemma_control_free_leads": {
+    "human_hypothalamus_nac_neuron": [
+      {
+        "gene": "DPYSL2",
+        "direction": "+",
+        "focus_hits": [
+          "mirtazapine",
+          "olanzapine"
+        ],
+        "ssri_hits": [
+          "fluoxetine",
+          "sertraline"
+        ]
+      },
+      {
+        "gene": "ARID4B",
+        "direction": "-",
+        "focus_hits": [
+          "aripiprazole",
+          "quetiapine"
+        ],
+        "ssri_hits": [
+          "fluoxetine",
+          "sertraline"
+        ]
+      },
+      {
+        "gene": "SLC2A1",
+        "direction": "+",
+        "focus_hits": [
+          "mirtazapine",
+          "quetiapine"
+        ],
+        "ssri_hits": [
+          "fluoxetine",
+          "sertraline"
+        ]
+      },
+      {
+        "gene": "MAP1A",
+        "direction": "+",
+        "focus_hits": [
+          "aripiprazole",
+          "olanzapine"
+        ],
+        "ssri_hits": [
+          "fluoxetine",
+          "paroxetine"
+        ]
+      }
+    ],
+    "human_drg_sensory_neuron": [
+      {
+        "gene": "WDR1",
+        "direction": "-",
+        "focus_hits": [
+          "olanzapine",
+          "quetiapine"
+        ],
+        "ssri_hits": [
+          "fluoxetine",
+          "paroxetine",
+          "sertraline"
+        ]
+      },
+      {
+        "gene": "SF3B4",
+        "direction": "-",
+        "focus_hits": [
+          "aripiprazole",
+          "olanzapine",
+          "quetiapine"
+        ],
+        "ssri_hits": [
+          "fluoxetine",
+          "sertraline"
+        ]
+      },
+      {
+        "gene": "SAPCD2",
+        "direction": "+",
+        "focus_hits": [
+          "aripiprazole",
+          "olanzapine",
+          "quetiapine"
+        ],
+        "ssri_hits": [
+          "fluoxetine",
+          "paroxetine",
+          "sertraline"
+        ]
+      },
+      {
+        "gene": "CGNL1",
+        "direction": "+",
+        "focus_hits": [
+          "mirtazapine",
+          "quetiapine"
+        ],
+        "ssri_hits": [
+          "fluoxetine",
+          "paroxetine",
+          "sertraline"
+        ]
+      },
+      {
+        "gene": "PLEKHH2",
+        "direction": "-",
+        "focus_hits": [
+          "aripiprazole",
+          "mirtazapine",
+          "olanzapine"
+        ],
+        "ssri_hits": [
+          "fluoxetine",
+          "paroxetine"
+        ]
+      },
+      {
+        "gene": "BMERB1",
+        "direction": "-",
+        "focus_hits": [
+          "aripiprazole",
+          "quetiapine"
+        ],
+        "ssri_hits": [
+          "fluoxetine",
+          "paroxetine",
+          "sertraline"
+        ]
+      }
+    ]
+  }
+}
