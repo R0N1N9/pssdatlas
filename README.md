@@ -1,5 +1,12 @@
 # PSSD Atlas
 
+> **Start here**
+> - **New to this, or a patient or family member?** Read **[GUIDE.md](GUIDE.md)**: what PSSD is, what this project has found, and what the findings do and do not mean, in plain English.
+> - **Researcher or clinician?** Read **[RESEARCHERS.md](RESEARCHERS.md)**: every analysis with its methods, numbers, limitations and how to reproduce it.
+> - **Just want to browse the studies?** Open the [report page](docs/index.html) and use the *Plain English* switch at the top.
+>
+> Not medical advice.
+
 A living evidence map for post-SSRI sexual dysfunction (PSSD) and related
 persistent post-drug syndromes.
 
