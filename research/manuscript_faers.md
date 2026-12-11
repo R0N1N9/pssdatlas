@@ -1,7 +1,7 @@
 # Unmasking Genital Numbness Signals for Non-SSRI Psychotropics in FAERS: A Co-Prescription, Active-Comparator, and Temporal Sensitivity Study
 
-**Status:** Preprint-ready draft (`2026-12-10`) — open for review and academic co-authorship.  
-**Code & Data Repository:** https://github.com/R0N1N9/pssdatlas (`research/faers_sensitivity.py`, `research/faers_deep_dive.py`, `research/faers_publication.py`)
+**Status:** Draft (`2026-12-11`), not yet submitted. Bayesian shrinkage, expanded limitations and references added; see `preprint_checklist.md` for what is still needed before a medRxiv submission.  
+**Code & Data Repository:** https://github.com/R0N1N9/pssdatlas (`research/faers_sensitivity.py`, `research/faers_deep_dive.py`, `research/faers_publication.py`, `research/faers_bayesian.py`)
 
 ---
 
@@ -39,6 +39,9 @@ To address both co-prescription confounding and masking bias simultaneously, we 
 We evaluated 5 focus non-SSRI psychotropics (`mirtazapine`, `aripiprazole`, `olanzapine`, `quetiapine`, `risperidone`), 4 **active psychiatric comparators** (`bupropion`, `lamotrigine`, `lithium`, `buspirone`) to test psychiatric indication confounding, and 4 **non-psychiatric negative controls** (`metformin`, `atorvastatin`, `omeprazole`, `amoxicillin`). Disproportionality was quantified via ROR with Woolf 95% confidence intervals; a screening signal required `a ≥ 3` and `ROR lower 95% CI > 1.0`.
 
 For `mirtazapine`, `aripiprazole`, `olanzapine`, and `quetiapine`, we retrieved all individual anonymized FAERS records coded with `GENITAL HYPOAESTHESIA` or `GENITAL ANAESTHESIA` to audit Primary Suspect designation (`drugcharacterization = 1`), strict single-drug monotherapy, age, sex, and seriousness/disability flags. Finally, we stratified the clean universe before (`2004-01-01` to `2019-05-31`, `n = 8,591,357`) vs. after (`2019-06-01` to `2026-12-31`, `n = 8,833,227`) the EMA's June 2019 PSSD label update to evaluate notoriety bias.
+
+### 2.4 Bayesian Shrinkage
+Because most focus-drug cells contain fewer than 25 reports, we also computed the information component (IC) with closed-form shrinkage, IC = log2((a + 0.5) / (E + 0.5)) with E the count expected under independence, and its 95% credibility interval from the Gamma(a + 0.5, E + 0.5) distribution (Norén et al., 2013). A signal required IC025 > 0. The IC was computed from the same 2×2 counts as the ROR (`research/faers_bayesian.py`); no additional queries were made.
 
 ---
 
@@ -88,6 +91,9 @@ Stratifying the SSRI/SNRI/5-ARI-excluded universe by biological sex (`male n = 5
 - **Mirtazapine** signaled in **both** men (`a = 20`, ROR `30.90`, CI `19.40–49.21`) and women (`a = 3`, ROR `11.62`, CI `3.66–36.86`).
 - In the **male** stratum, **all four focus drugs signaled**—**mirtazapine** (`30.90`), **aripiprazole** (`12.43`, CI `6.92–22.34`), **olanzapine** (`4.38`, CI `1.80–10.66`), and **quetiapine** (`4.03`, CI `1.79–9.10`)—while **0/8 comparators** (including `bupropion`: `a = 2`, ROR `2.58`, CI `0.64–10.38`; `lamotrigine`: `0`; `lithium`: `1`; `buspirone`: `0`; plus all 4 non-psych controls) met signal criteria. `Bupropion`'s overall signal was concentrated in the female stratum (`a = 6`, ROR `11.66`).
 
+### 3.5 Bayesian Shrinkage (`research/faers_bayesian.md`)
+IC and ROR agreed on signal status for all 65 drug-endpoint pairs. For the composite genital-numbness endpoint, shrinkage left the mirtazapine (IC `4.00`, 95% CrI `3.35` to `4.52`) and aripiprazole (IC `2.86`, `2.01` to `3.52`) signals clearly positive, but the olanzapine (IC `1.60`, `0.07` to `2.59`) and quetiapine (IC `1.52`, `0.26` to `2.40`) signals only just exceeded the threshold. Bupropion also signaled (IC `2.27`, `1.24` to `3.03`). The olanzapine and quetiapine signals therefore rest on 5 and 7 reports and should be described as weak.
+
 ---
 
 ## 4. Discussion
@@ -97,9 +103,25 @@ Three insights emerge from this sensitivity framework. First, **competition mask
 Pharmacologically, convergence across SSRIs, mirtazapine, olanzapine, quetiapine, and aripiprazole challenges `SERT`-only models and motivates testing shared downstream mechanisms: neuroactive steroid (`allopregnanolone`/`SRD5A2`) disruption, `HTR2A`/`HTR2C`/`HTR7`/`ADRA2A`/`HRH1` receptor-adaptation cascades, hypothalamic sleep–autonomic coupling, and peripheral small-fiber sensory neuropathy.
 
 ### Limitations
-FAERS spontaneous reports cannot establish causality, true incidence, or whether symptoms persisted after drug discontinuation. Most critically, FAERS does not capture *historical* SSRI or finasteride exposures discontinued prior to the reported event, so sequential-switch confounding cannot be excluded for mirtazapine, aripiprazole, or bupropion without longitudinal electronic health record (EHR) or prospective cohort data. Small case counts (`a = 5` to `23`) yield wide confidence intervals.
+FAERS spontaneous reports cannot establish causality, true incidence, or whether symptoms persisted after drug discontinuation. Most critically, FAERS does not capture *historical* SSRI or finasteride exposures discontinued prior to the reported event, so sequential-switch confounding cannot be excluded for mirtazapine, aripiprazole, or bupropion without longitudinal electronic health record (EHR) or prospective cohort data. Small case counts (`a = 5` to `23`) yield wide confidence intervals; after Bayesian shrinkage the olanzapine and quetiapine signals are only marginally above threshold (section 3.5).
+
+Further limits a reviewer will raise:
+- **Augmentation and switching.** Aripiprazole and quetiapine are widely used to augment antidepressants, and mirtazapine is often added to or substituted for an SSRI. An SSRI stopped before the reported event is invisible in FAERS, so the excluded universe removes concurrent but not previous SSRI exposure. Bupropion's signal shows this mechanism operating.
+- **Population evidence pointing the other way.** In a 2022 survey of 2,179 young people in the US and Canada who had used psychiatric medication, persistent genital numbness after stopping was reported by 13.2% of antidepressant users but 1.0% of those who had used sedatives or antipsychotics only (Pirani et al., 2025). Mirtazapine falls inside the antidepressant group there. The antipsychotic signals here are compatible with a rare effect but cannot establish it.
+- **Persistence is not captured.** The endpoint is genital numbness at any time, not numbness persisting after discontinuation, which is what defines PSSD (Healy et al., 2022).
+- **Notoriety.** Most focus-drug cases were reported after June 2019 (section 3.3); stimulated reporting may differ by drug class.
+- **Multiplicity.** Five endpoints across 13 drugs were screened without correction; the composite endpoint was prespecified as primary.
 
 ---
 
 ## 5. Data and Code Availability
 All collection scripts, raw count tables, case-audit outputs, and the SVG forest plot are openly available under MIT / CC BY 4.0 at https://github.com/R0N1N9/pssdatlas (`research/`).
+
+---
+
+## References
+
+1. Healy D, Bahrick A, Bak M, et al. Diagnostic criteria for enduring sexual dysfunction after treatment with antidepressants, finasteride and isotretinoin. *Int J Risk Saf Med.* 2022;33(1):65-76. doi:10.3233/JRS-210023
+2. Fusaroli M, Salvo F, Begaud B, et al. The Reporting of a Disproportionality Analysis for Drug Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): development and statement. *Drug Saf.* 2024;47(6):575-584. doi:10.1007/s40264-024-01421-9
+3. Norén GN, Hopstadius J, Bate A. Shrinkage observed-to-expected ratios for robust and transparent large-scale pattern discovery. *Stat Methods Med Res.* 2013;22(1):57-69. doi:10.1177/0962280211403604
+4. Pirani et al. Antidepressant use and persistent genital numbness in young people (UnACoRN survey). *Soc Psychiatry Psychiatr Epidemiol.* 2025. `[full citation and DOI to be checked against the original]`
