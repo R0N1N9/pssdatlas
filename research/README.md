@@ -16,6 +16,8 @@
 | `faers_deep_dive.py`, `faers_deep_dive.json`, `faers_deep_dive.md` | Deep case-level FAERS audit (Primary Suspect, monotherapy, demographics, seriousness, year trends, co-reported symptom clusters) across mirtazapine, aripiprazole, quetiapine, and olanzapine |
 | `faers_publication.py`, `faers_publication.csv`, `faers_publication.json`, `faers_publication.md`, `faers_forest_plot.svg` | Peer-review FAERS suite: active psychiatric comparators (`bupropion`, `lamotrigine`, `lithium`, `buspirone`), pre/post-June 2019 notoriety split, and SVG forest plot |
 | `faers_stratified.py`, `faers_stratified.csv`, `faers_stratified.json`, `faers_stratified.md` | Primary-Suspect and Male/Female sex-stratified FAERS sensitivity analysis (`0/8` comparators signal in men vs. `4/4` focus drugs) |
+| `faers_bayesian.py`, `faers_bayesian.csv`, `faers_bayesian.json`, `faers_bayesian.md` | Bayesian shrinkage (BCPNN information component, Norén 2013) on the same counts; olanzapine and quetiapine only marginal |
+| `preprint_checklist.md` | What is left before submitting `manuscript_faers.md` to medRxiv |
 | `ehr_cohort_protocol.md` | Longitudinal SSRI-naive new-user EHR cohort protocol (RxNorm / ICD-10-CM) for NIH *All of Us*, TriNetX, or UK Biobank |
 | `build_pssdsim_bundle.py`, `pssdsim_data_bundle.json` | Unified machine-readable JSON bundle consolidating ChEMBL `pKi`, GTEx neural TPMs, FAERS RORs, AlphaGenome priors, and CellGemma leads for downstream modeling (`pssdsim`) |
 | `manuscript_faers.md` | Preprint-ready pharmacovigilance short report draft aligned with READUS-PV guidelines |
