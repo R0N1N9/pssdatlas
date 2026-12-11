@@ -1,6 +1,6 @@
 # Persistent sexual and sensory dysfunction after non-SSRI psychotropics: a stratification-first research proposal
 
-**Status:** partial full-text verification pass completed (`2026-12-10`; see `fulltext_verification.md`). Five of 15 cited PMIDs were verified against Europe PMC open-access full-text XML (`31272082`, `40723915`, `41303228`, `36135826`, `36358917`); the remaining 10 remain abstract-only/paywalled and are marked `[abstract-only]` below. Every remaining paywalled citation should be checked against the full text before submission.
+**Status:** partial full-text verification pass completed (`2026-12-10`; see `fulltext_verification.md`). Five of 15 cited PMIDs were verified against Europe PMC open-access full-text XML (`31272082`, `40723915`, `41303228`, `36135826`, `36358917`); the remaining 10 remain abstract-only/paywalled and are marked `[abstract-only]` below. Every remaining paywalled citation should be checked against the full text before submission. **Literature update `2026-12-11`:** 2025-2026 human and animal results added to H2, H4, H6, sections 2a, 3 and 5 (see `literature_update_2026-12.md`); conference abstracts are marked `[conference abstract]` and second-hand meeting reports `[meeting report, unpublished]`.
 
 ## 1. The problem
 
@@ -24,7 +24,8 @@ Each hypothesis names its evidence, the test that would confirm or exclude it in
 
 ### H2. Small-fibre or pudendal neuropathy (peripheral)
 - **Evidence.** Two patients with unexplained genital sensory loss had small-fibre neuropathy (PMID 28870595 `[title-only; no abstract/OA XML]`). PFS patients with severe erectile dysfunction had abnormal pudendal somatosensory evoked potentials (PMID 28408350 `[abstract-only]`). Of 44 men with penile sensory loss from any cause, 38% had abnormal perineal electrophysiology (PMID 24010926 `[abstract-only]`). In three post-drug patients, corneal confocal microscopy showed neuropathy in two (PMID 39934554 `[abstract-only]`).
-- **Weakness.** Tiny numbers. In the 44-patient series, 62% had normal electrophysiology, so standard nerve tests miss most cases or most cases are not peripheral.
+- **2025-2026 evidence.** In a tertiary unit series (2019-2024), all 9 PSSD patients had an abnormal clinical genital sensory exam (worst over the glans and distal shaft), but tibial, dermatomal S2/S3 and pudendal somatosensory evoked potentials were normal in 8 of 9, and the authors conclude the loss is likely central (ICS 2026 abstract 302 `[conference abstract]`). A 15-year retrospective review of 43 men with PSSD reported abnormal quantitative sensory testing in 89% (Goldstein et al., *J Sex Med* 2025;22 Suppl 4 `[conference abstract]`).
+- **Weakness.** Tiny numbers. In the 44-patient series, 62% had normal electrophysiology, so standard nerve tests miss most cases or most cases are not peripheral. The 2026 series points the same way. Abnormal QST alongside normal evoked potentials fits either small-fibre loss (which evoked potentials, carried by large fibres, do not detect) or a central cause; only skin biopsy or corneal confocal microscopy in the same patients can separate the two (section 2a).
 - **Test.** Quantitative sensory testing of genital skin, pudendal evoked potentials, skin biopsy for nerve fibre density, corneal confocal microscopy.
 - **Treatment class.** Peripheral neuromodulation. Three patients given 16 weeks of electrical stimulation plus shockwave had mild improvement in erection and sensitivity, with central symptoms unchanged (PMID 39934554 `[abstract-only]`). A single-blind four-arm sham-controlled RCT (`n = 93` randomized, `82` completing 3-month follow-up) of pudendal TENS and/or low-level laser therapy improved IIEF-15 erectile scores and genital hypoesthesia in post-COVID erectile dysfunction—not post-drug patients—though authors noted sham-blinding limits and measured tactile sensation on a subjective 10-point scale rather than QST (PMID 41303228 `[full-text verified]`).
 
@@ -36,6 +37,7 @@ Each hypothesis names its evidence, the test that would confirm or exclude it in
 
 ### H4. Secondary tissue change (end organ)
 - **Evidence.** Loss of nocturnal and spontaneous erections is expected to cause smooth-muscle loss and fibrosis, as after prostatectomy. Penile skin from 26 PFS patients showed large gene-expression differences from controls, including higher androgen receptor expression (PMID 34247957).
+- **2025-2026 evidence.** In the 43-man PSSD review, penile ultrasound resembled older men with vasculogenic erectile dysfunction rather than young men with trauma-related ED, and hormone levels did not explain the dysfunction; the authors propose oxidative smooth-muscle cell loss (Goldstein et al. 2025 `[conference abstract]`). At the April 2026 Enduring Sexual Dysfunction World Congress, imaging was reported to show smooth-muscle loss rather than added fibrosis (RxISK blog, 28 April 2026 `[meeting report, unpublished]`). If confirmed, H4 is a primary, measurable and partly treatable component, not only a downstream one.
 - **Test.** Penile Doppler ultrasound, nocturnal erection monitoring.
 - **Treatment class.** Existing urological rehabilitation. This is the only arm treatable today, and it is downstream of whichever of H1-H3 or H5 applies.
 
@@ -50,13 +52,28 @@ Each hypothesis names its evidence, the test that would confirm or exclude it in
 - **Observation to explain.** Patients after olanzapine, quetiapine and mirtazapine describe loss of sleepiness, hunger, sexual arousal and emotional intensity together, and loss of the calm state in which erections and sleep onset previously occurred.
 - **Rationale (inference from physiology, no patient data).** All three drugs block histamine H1 and serotonin 5-HT2 receptors, which drive sedation and appetite during treatment; mirtazapine and quetiapine also block alpha-2 adrenoceptors. Abrupt withdrawal after adaptation could leave the opposite state: reduced homeostatic drive signals and raised noradrenergic tone. Erection and sleep onset both require low sympathetic tone, and the preoptic hypothalamus regulates both. Sleep-related erections occur in REM sleep, and testosterone is secreted during sleep, so severe insomnia would itself remove nocturnal erections and lower testosterone, feeding H4.
 - **Weakness.** Not tested. Insomnia could be a consequence of distress rather than a shared cause.
+- **Observation any persistence mechanism must explain.** Patients describe temporary "windows" of recovery after fever, anaesthesia or physical stress (April 2026 World Congress `[meeting report, unpublished]`). A self-sustaining stuck state (bistability, as modelled in `R0N1N9/pssdsim`) predicts such transient escapes after a large perturbation; fixed nerve or tissue damage does not. Systematic collection of window reports (trigger, onset, duration, which symptoms lift) is cheap and could discriminate between mechanisms.
 - **Test.** Polysomnography with sleep-related erection recording; heart rate variability and resting heart rate; morning cortisol and testosterone; actigraphy.
 - **Sub-hypothesis H6a: serotonin 5-HT2C rebound.** 5-HT2C is blocked by all three drugs and regulates the functions lost together: stimulating it suppresses appetite, reduces deep sleep and restrains dopamine release in the reward system. If the receptor's signalling is left overactive after months of blockade and abrupt withdrawal (through changed receptor number, coupling or RNA editing of the HTR2C transcript), loss of hunger, loss of restful sleep, anhedonia and a tense, alert state would follow. Against it: 5-HT2C stimulation promotes erection in rats, so it does not explain erectile loss without a second mechanism. Stated from general pharmacology, not checked against sources in this draft. Genetic angle: a sequence-to-function model predicted that the common promoter variant rs3813929 (-759 C/T) raises HTR2C expression by a few per cent in brain tissues, the only clear effect among 12 candidate variants scored (see `alphagenome_results.md`). Test: compare rs3813929 genotype frequency in affected patients against drug-exposed unaffected controls.
 - **Treatment class.** Insomnia treatment as a first, low-risk intervention with sexual and cognitive outcomes measured before and after. If treating sleep restores nocturnal erections, the coupling is confirmed.
 
+## 2a. Central versus peripheral: the evidence so far
+
+| Study | n | Peripheral measures | Result | Reading |
+|---|---|---|---|---|
+| PMID 24010926 `[abstract-only]` | 44, penile sensory loss, any cause | Perineal electrophysiology | 38% abnormal | Mixed |
+| PMID 28870595 `[title-only]` | 2 | Skin biopsy | Small-fibre neuropathy in both | Peripheral |
+| PMID 39934554 `[abstract-only]` | 3, post-drug | Corneal confocal microscopy | Neuropathy in 2 | Peripheral |
+| Goldstein et al. 2025 `[conference abstract]` | 43 PSSD | QST, penile ultrasound | 89% abnormal QST; vasculogenic-like ultrasound | Peripheral sensory and end-organ |
+| ICS 2026 abstract 302 `[conference abstract]` | 9 PSSD (55 genital sensory loss) | von Frey, Neurotip, SEPs | Exam abnormal in all; SEPs normal in 8/9 | Central (authors' reading) |
+
+None of these measured skin nerve-fibre density, QST and evoked potentials in the same PSSD patients. That single combination is the most informative next measurement for this question, and it belongs in Stage B.
+
 ## 3. Contrary evidence that must be answered
 
 A 20-year Medicare-linked follow-up of the placebo-controlled Prostate Cancer Prevention Trial (`18,880` eligible men; `15,122` linked to Medicare; `14,239` with `≥ 1 year` continuous coverage; `267,983` person-years) found none of 22 PFS-attributed conditions associated with treatment arm (PMID 42628582 `[abstract-only]`). It used insurance claims in older men, which may miss the syndrome described in young men, but it is the largest dataset and it is negative. Any proposal in this field has to show objective findings, not symptom reports, to be taken seriously.
+
+For the non-SSRI focus of this proposal specifically: in a 2022 online survey of 2,179 young people in the US and Canada who had used psychiatric medication, persistent genital numbness after stopping was reported by 13.2% of antidepressant users but only 1.0% of those who had used sedatives or antipsychotics without antidepressants (Pirani et al., *Soc Psychiatry Psychiatr Epidemiol* 2025 `[verified via secondary report only]`). The survey did not separate antidepressant types, so mirtazapine is inside the antidepressant group, but it suggests persistent numbness after antipsychotics alone is rare. The FAERS signals in section 4 have to be read against that.
 
 ## 4. Proposed work
 
@@ -76,6 +93,13 @@ A 20-year Medicare-linked follow-up of the placebo-controlled Prostate Cancer Pr
 ## 5. Groups to approach
 
 To be confirmed from full texts: the University of Milan group behind the neurosteroid and transcriptome papers (Melcangi, Giatti, Diviccaro); the urology group that published the peripheral-treatment case series (PMID 39934554); small-fibre neuropathy specialists (Oaklander, PMID 28870595).
+
+Added `2026-12-11` (details and sources in `literature_update_2026-12.md`):
+- **DAWN study, Florey Institute (Melbourne):** population-based PSSD case-control study with matched controls, objective skin-numbness assessment and biosamples; phase 1 funded, Australia only, about to recruit. The natural home for a Stage B-like protocol; ask whether non-SSRI cases can be included as a comparison arm.
+- **PSSD Network patient and control registry:** recruiting; defines PSSD as genital numbness 3 or more months after a serotonergic antidepressant, so non-SSRI cases may fall outside it.
+- **Goldstein group (San Diego Sexual Medicine):** largest clinical PSSD series with QST and ultrasound.
+- **Monks (Toronto) and Csoka (Howard):** rat genital-stimulation, FOS mapping and hypothalamic DNA methylation after SSRI.
+- **Enduring Sexual Dysfunction World Congress (chair: Ken Peters):** consensus statement expected by end of 2026; a clinician there reported collecting genomes from PFS, PSSD and unaffected exposed people.
 
 ## 6. What this draft does not contain
 

@@ -24,4 +24,5 @@
 | `outreach_brief.md` | 1-page Researcher Outreach Brief + tailored email templates for academic labs and advocacy cohorts |
 | `open_trials.py`, `open_trials.csv`, `open_trials.md` | ClinicalTrials.gov v2 query for open recruiting trials (Peyronie's, penile tissue engineering, small-fibre neuropathy, post-drug sexual dysfunction) plus explicit lookup of `NCT03463239` |
 | `verify_proposal.py`, `fulltext_verification.md`, `fulltext_verification.json` | Europe PMC / PubMed full-text availability and verification audit for all 15 PMIDs cited in `proposal.md` |
+| `literature_update_2026-12.md` | 2025-2026 results (ICS 2026, Goldstein 2025, Cioffi 2026, Pirani 2025, World Congress 2026) and a tracker of studies in progress (DAWN, PSSD Network registry, Melcangi, Monks/Csoka, consensus statement) |
 | `HANDOFF.md` | Next steps: FAERS disproportionality, open trials, transcriptome reanalysis, full-text verification, variant scoring |
