@@ -11,7 +11,7 @@
   --bg: #f6f5f2; --surface: #fcfcfb; --border: #dedcd5; --grid: #e7e5df;
   --text: #0b0b0b; --text-2: #52514e; --text-3: #7a7973;
   --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --seq: 42,120,214;
-  --warn-bg: #fdf1d8; --warn-text: #6b4a00; --good: #0a6b3d; --muted-mark: #a3a199;
+  --warn-bg: #fdf1d8; --warn-text: #6b4a00; --good: #0a6b3d; --muted-mark: #a3a199; --brand-red: #c8102e;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
@@ -19,7 +19,7 @@
     --bg: #111110; --surface: #1a1a19; --border: #34332f; --grid: #2a2926;
     --text: #f0efec; --text-2: #c3c2b7; --text-3: #8f8e85;
     --s1: #3987e5; --s2: #d95926; --s3: #199e70; --seq: 57,135,229;
-    --warn-bg: #3a2f12; --warn-text: #f0d48a; --good: #5fd39a; --muted-mark: #6f6e67;
+    --warn-bg: #3a2f12; --warn-text: #f0d48a; --good: #5fd39a; --muted-mark: #6f6e67; --brand-red: #ff4d5e;
   }
 }
 :root[data-theme="dark"] {
@@ -27,7 +27,7 @@
   --bg: #111110; --surface: #1a1a19; --border: #34332f; --grid: #2a2926;
   --text: #f0efec; --text-2: #c3c2b7; --text-3: #8f8e85;
   --s1: #3987e5; --s2: #d95926; --s3: #199e70; --seq: 57,135,229;
-  --warn-bg: #3a2f12; --warn-text: #f0d48a; --good: #5fd39a; --muted-mark: #6f6e67;
+  --warn-bg: #3a2f12; --warn-text: #f0d48a; --good: #5fd39a; --muted-mark: #6f6e67; --brand-red: #ff4d5e;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
@@ -97,14 +97,32 @@ button:disabled { opacity: 0.6; cursor: default; }
 .plain-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 8px; }
 .plain-hint { background: var(--bg); border: 1px solid var(--border); border-left: 3px solid var(--s3); border-radius: 6px; padding: 8px 10px; font-size: 13.5px; color: var(--text-2); margin: 8px 0 10px; }
 :root[data-plain="off"] .plain-only { display: none !important; }
+.byline { margin: 0; font-size: 13.5px; color: var(--text-2); letter-spacing: 0.01em; }
+.byline b { color: var(--text); font-weight: 700; }
+.byline .sec { color: var(--brand-red); }
+#settings { font-size: 16px; line-height: 1; padding-left: 10px; padding-right: 10px; }
+#settingsDlg { width: min(720px, calc(100vw - 32px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); color: var(--text); }
+#settingsDlg::backdrop { background: rgba(0,0,0,0.45); }
+#settingsDlg .dlg-head { position: sticky; top: 0; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 14px 18px; background: var(--surface); border-bottom: 1px solid var(--border); }
+#settingsDlg .dlg-head h2 { margin: 0; font-size: 18px; }
+#settingsDlg .dlg-body { padding: 6px 18px 18px; font-size: 14px; }
+#settingsDlg h3 { font-size: 15px; margin: 18px 0 6px; }
+#settingsDlg .set-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--grid); }
+#settingsDlg .set-row p { margin: 2px 0 0; color: var(--text-2); font-size: 13px; }
+#settingsDlg details { border-top: 1px solid var(--grid); padding: 9px 0; }
+#settingsDlg summary { cursor: pointer; font-weight: 600; }
+#settingsDlg details > *:not(summary) { margin-top: 8px; }
+#settingsDlg ul, #settingsDlg dl { margin: 6px 0; padding-left: 20px; }
+#settingsDlg li { margin: 4px 0; }
+#settingsDlg code { background: var(--grid); padding: 1px 5px; border-radius: 4px; font-size: 12.5px; }
 #plainToggle[aria-pressed="true"] { border-color: var(--s1); color: var(--s1); font-weight: 600; }
 footer { color: var(--text-3); font-size: 12.5px; margin-top: 24px; }
 </style>
 </head>
 <body>
 <main>
-<div class="top"><h1>PSSD Atlas</h1>
-<div class="tools"><button id="plainToggle" aria-pressed="true" aria-label="Toggle Plain English explanations">Plain English: ON</button><button id="theme" aria-label="Switch colour theme"></button><button id="update" class="primary">Update data</button></div></div>
+<div class="top"><div><h1>PSSD Atlas</h1><p class="byline">by <b>Ronin<span class="sec">Sec</span></b></p></div>
+<div class="tools"><button id="plainToggle" aria-pressed="true" aria-label="Toggle Plain English explanations">Plain English: ON</button><button id="theme" aria-label="Switch colour theme"></button><button id="update" class="primary">Update data</button><button id="settings" aria-label="Settings and documentation" aria-haspopup="dialog" title="Settings and documentation">⚙</button></div></div>
 <p class="sub">A living evidence map for post-SSRI sexual dysfunction and related persistent post-drug syndromes: every indexed paper, preprint and registered trial, tagged by hypothesis and study design, alongside drug-safety signals from FDA adverse-event reports.</p>
 <p class="small" id="stamp"></p>
 <div id="upBox" role="status" aria-live="polite"></div>
@@ -225,6 +243,74 @@ footer { color: var(--text-3); font-size: 12.5px; margin-top: 24px; }
 
 <footer>Sources: PubMed (NCBI E-utilities), Europe PMC preprints, ClinicalTrials.gov, openFDA drug adverse-event reports, Open Targets Platform, ChEMBL. Generated by pssd-atlas.</footer>
 </main>
+<dialog id="settingsDlg" aria-labelledby="settingsTitle">
+<div class="dlg-head"><h2 id="settingsTitle">Settings and documentation</h2><button id="settingsClose" aria-label="Close">Close</button></div>
+<div class="dlg-body">
+<h3>Settings</h3>
+<div class="set-row"><div><b>Colour theme</b><p>Light or dark. Follows your device until you choose.</p></div><button id="setTheme"></button></div>
+<div class="set-row"><div><b>Plain English</b><p>Shows short everyday-language explanations beside the scientific content.</p></div><button id="setPlain"></button></div>
+<div class="set-row"><div><b>Reset preferences</b><p>Clears the saved theme and Plain English choice in this browser.</p></div><button id="setReset">Reset</button></div>
+
+<h3>Documentation</h3>
+<details open><summary>What this is</summary>
+<p>PSSD Atlas is an evidence map for post-SSRI sexual dysfunction and related persistent syndromes after other drugs (antipsychotics, mirtazapine, finasteride, isotretinoin). It gathers the published research, registered trials, drug-safety reports and patient accounts into one page and shows where evidence exists and where it is missing.</p>
+<p>It is a research and reading aid. It is not medical advice, and nothing here should be used to start, stop or change a medication.</p></details>
+<details><summary>How to use the page</summary>
+<ul>
+<li><b>Drug group selector</b> (below the title): narrows every section to SSRIs and related drugs, or to another drug group.</li>
+<li><b>Section links</b>: jump to any part of the page.</li>
+<li><b>Hover or tap</b> a chart cell or mark to see the numbers behind it.</li>
+<li><b>Paper explorer</b>: search and filter every indexed paper, and follow the link to its source.</li>
+</ul></details>
+<details><summary>What each section shows</summary>
+<ul>
+<li><b>Background guide</b>: short briefs on the condition, proposed mechanisms and research avenues.</li>
+<li><b>Timeline</b>: papers per year, by scope and study design.</li>
+<li><b>Evidence matrix</b>: each hypothesis against each study design, so untested ideas stand out.</li>
+<li><b>Research gaps</b>: hypotheses and symptoms with little or no direct evidence.</li>
+<li><b>Treatments</b>: what has been tried, and in what kind of study.</li>
+<li><b>Trials</b>: registered studies and their status.</li>
+<li><b>Drug-safety signals</b>: counts of FDA adverse-event reports by drug and reaction.</li>
+<li><b>Drug targets</b>: receptors and enzymes each drug acts on.</li>
+<li><b>Patient reports</b>: public posts and articles, reduced to tags and links.</li>
+</ul></details>
+<details><summary>How papers are tagged</summary>
+<ul>
+<li><b>Scope</b>: <i>core</i> is persistent dysfunction after psychotropic drugs; <i>related</i> is the post-finasteride and post-retinoid literature; <i>adjacent</i> is dysfunction during treatment.</li>
+<li><b>Study design</b>: randomised trial, observational study, case report, animal study, review and others.</li>
+<li><b>Hypotheses</b>: the mechanisms a paper discusses, such as neurosteroids, serotonin receptors or neuropathy.</li>
+</ul>
+<p>Tags are assigned automatically from titles and abstracts, so some will be wrong. Check the paper itself before relying on a tag.</p></details>
+<details><summary>Updating the data</summary>
+<p>The page is a snapshot. The date of the snapshot is shown under the introduction.</p>
+<ul>
+<li><code>pssd-atlas update</code> fetches all sources, re-tags and rebuilds the page.</li>
+<li><code>pssd-atlas report</code> rebuilds the page from the data already saved.</li>
+<li><code>pssd-atlas serve</code> runs the page locally so that the <b>Update data</b> button works.</li>
+<li><code>pssd-atlas new</code> lists records first seen since a date.</li>
+<li><code>pssd-atlas import</code> adds saved forum pages as patient reports.</li>
+</ul>
+<p>Opened as a plain file, the <b>Update data</b> button cannot fetch anything and will tell you so.</p></details>
+<details><summary>Data sources</summary>
+<ul>
+<li>PubMed (NCBI E-utilities) and Europe PMC preprints</li>
+<li>ClinicalTrials.gov</li>
+<li>openFDA drug adverse-event reports (FAERS)</li>
+<li>Open Targets Platform and ChEMBL</li>
+<li>Public patient posts, blogs and advocacy sites</li>
+</ul></details>
+<details><summary>Limits to keep in mind</summary>
+<ul>
+<li>Adverse-event reports are voluntary. A count shows that reports exist, not how often a reaction happens or that the drug caused it.</li>
+<li>Patient posts are self-selected and unverified.</li>
+<li>A gap in the matrix means no indexed study was found, not that the idea is wrong.</li>
+<li>Draft material under <code>research/</code> in the repository is unverified.</li>
+</ul></details>
+<details><summary>Privacy</summary>
+<p>The page stores only your theme and Plain English choice, in this browser. It sends nothing anywhere unless you press <b>Update data</b> while running it locally.</p></details>
+<p class="small" style="margin-top:16px">PSSD Atlas by <b>Ronin<span style="color:var(--brand-red)">Sec</span></b>.</p>
+</div>
+</dialog>
 <div id="tip" role="tooltip"></div>
 
 <script>const DATA = /*__DATA__*/null;</script>
@@ -243,6 +329,27 @@ footer { color: var(--text-3); font-size: 12.5px; margin-top: 24px; }
   }
   btn.addEventListener('click', function () { on = !on; sync(); });
   sync();
+})();
+</script>
+<script>
+(function () {
+  var dlg = document.getElementById('settingsDlg'), open = document.getElementById('settings');
+  if (!dlg || !open) return;
+  var theme = document.getElementById('theme'), plain = document.getElementById('plainToggle');
+  var setTheme = document.getElementById('setTheme'), setPlain = document.getElementById('setPlain');
+  function mirror() { setTheme.textContent = theme.textContent; setPlain.textContent = plain.textContent; setPlain.setAttribute('aria-pressed', plain.getAttribute('aria-pressed')); }
+  open.addEventListener('click', function () { mirror(); if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', ''); });
+  document.getElementById('settingsClose').addEventListener('click', function () { if (dlg.close) dlg.close(); else dlg.removeAttribute('open'); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg && dlg.close) dlg.close(); });
+  setTheme.addEventListener('click', function () { theme.click(); mirror(); });
+  setPlain.addEventListener('click', function () { plain.click(); mirror(); });
+  document.getElementById('setReset').addEventListener('click', function () {
+    try { localStorage.removeItem('pssd-theme'); localStorage.removeItem('pssd-plain'); } catch (e) {}
+    document.documentElement.removeAttribute('data-theme');
+    if (plain.getAttribute('aria-pressed') !== 'true') plain.click();
+    window.dispatchEvent(new Event('resize'));
+    location.reload();
+  });
 })();
 </script>
 </body>
