@@ -4,6 +4,8 @@
 > - **New to this, or a patient or family member?** Read **[GUIDE.md](GUIDE.md)**: what PSSD is, what this project has found, and what the findings do and do not mean, in plain English.
 > - **Researcher or clinician?** Read **[RESEARCHERS.md](RESEARCHERS.md)**: every analysis with its methods, numbers, limitations and how to reproduce it.
 > - **Just want to browse the studies?** Open the [report page](docs/index.html) and use the *Plain English* switch at the top.
+> - **What changed this week?** Read the [latest research report](reports/latest.md). A new one is written every Monday, with a ranked agenda of what to look at next.
+> - **What do the papers actually say?** The [evidence graph](docs/evidence/index.html) quotes only sentences checked against PubMed. The [simulator](docs/sim/index.html) explores one hypothesis.
 >
 > Not medical advice.
 
@@ -209,6 +211,7 @@ pssd/               shared foundation for every module (being merged in; see bel
   ledger.py         citation ledger: every paper re-checked against PubMed / Europe PMC
   analyses/         registry of every research analysis (inputs, outputs, sources, cadence)
                     and a runner that re-runs only what is out of date: python -m pssd.analyses status
+  loop/             weekly research loop: diff against last week, agenda, report (python -m pssd.loop run)
   graph/            GenesisLab evidence graph (formerly R0N1N9/genesislab): python -m pssd.graph
   sim/              hypothesis simulator (formerly R0N1N9/pssdsim): python -m pssd.sim
 pssd_atlas/
@@ -223,6 +226,8 @@ pssd_atlas/
   config.toml       searches, trial filters, FAERS reactions, partitions, community sources
   guide.toml        background guide text
 data/               papers, trials, FAERS, targets and community data (JSON, CSV)
+reports/            weekly research reports (latest.md is the newest)
+data/loop/          last week's state, the research agenda, the last run's summary
 data/analyses/      run manifest (input/output hashes, source versions, run times)
 data/ledger/        citation ledger;  data/graph/  evidence graph and quoted statements
 docs/index.html     the self-contained report

@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   update:
@@ -91,4 +92,28 @@ jobs:
           else
             git commit -m "chore: weekly simulator rebuild ($(date -u +%Y-%m-%d))"
             git push
+          fi
+
+      # The research loop: compare this week's state with last week's, update the
+      # agenda, write reports/YYYY-Www.md, and open an issue when something changed
+      # (GitHub emails the repository owner about new issues).
+      - name: Weekly research report
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          git pull --rebase --quiet || true
+          python -m pssd.loop run
+          git add reports/ data/loop/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: weekly research report ($(date -u +%Y-%m-%d))"
+            git push
+          fi
+          if python -c "import json,sys; sys.exit(0 if json.load(open('data/loop/summary.json'))['changed'] else 1)"; then
+            week=$(python -c "import json; print(json.load(open('data/loop/summary.json'))['week'])")
+            head=$(python -c "import json; print(json.load(open('data/loop/summary.json'))['headline'])")
+            { cat reports/latest.md; echo; echo "---"; echo "Workflow run: $RUN_URL"; } > /tmp/issue.md
+            gh issue create --title "Research report $week: $head" --body-file /tmp/issue.md --label "weekly-report" \
+              || gh issue create --title "Research report $week: $head" --body-file /tmp/issue.md
           fi
