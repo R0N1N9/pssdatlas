@@ -1,0 +1,220 @@
+{
+ "alphagenome": {
+  "inputs": {},
+  "note": "baseline: outputs committed before the registry existed",
+  "outputs": {
+   "research/alphagenome_controls_scores.csv": null,
+   "research/srd5a2_neural_regulatory_peaks.csv": null
+  },
+  "ran": "2026-12-14T17:54:43+00:00",
+  "sources": {}
+ },
+ "cellgemma": {
+  "inputs": {},
+  "note": "baseline: outputs committed before the registry existed",
+  "outputs": {
+   "research/cellgemma_results.csv": null,
+   "research/cellgemma_summary.md": "6b19a000aeb8ef16"
+  },
+  "ran": "2026-12-14T17:54:43+00:00",
+  "sources": {}
+ },
+ "corpus": {
+  "inputs": {},
+  "note": "baseline: outputs committed before the registry existed",
+  "outputs": {
+   "research/corpus.json": "8c93a0ca9601525c"
+  },
+  "ran": "2026-12-14T17:54:43+00:00",
+  "sources": {
+   "pubmed": "2026-12"
+  }
+ },
+ "cross_class": {
+  "inputs": {
+   "data/faers.csv": "9ba5c4c48a48a1bc",
+   "data/targets.json": "be16e27415c67285"
+  },
+  "note": "baseline: outputs committed before the registry existed",
+  "outputs": {
+   "research/cross_class_summary.md": "8a2f9b79b184d8d7"
+  },
+  "ran": "2026-12-14T17:54:43+00:00",
+  "sources": {
+   "openfda": null
+  }
+ },
+ "faers_bayesian": {
+  "inputs": {
+   "research/faers_publication.json": "c4c976d47be74955"
+  },
+  "note": "baseline: outputs committed before the registry existed",
+  "outputs": {
+   "research/faers_bayesian.csv": "356392e9b3ea1f90",
+   "research/faers_bayesian.json": "93fd8b3c5f8aa534",
+   "research/faers_bayesian.md": "509ba05549baad48"
+  },
+  "ran": "2026-12-14T17:54:43+00:00",
+  "sources": {}
+ },
+ "faers_deep_dive": {
+  "inputs": {},
+  "note": "baseline: outputs committed before the registry existed",
+  "outputs": {
+   "research/faers_deep_dive.json": "316e2d1287e0fef1",
+   "research/faers_deep_dive.md": "334a91c52fd9dc13"
+  },
+  "ran": "2026-12-14T17:54:43+00:00",
+  "sources": {
+   "openfda": null
+  }
+ },
+ "faers_publication": {
+  "inputs": {},
+  "note": "baseline: outputs committed before the registry existed",
+  "outputs": {
+   "research/faers_forest_plot.svg": "1c6e2e27d6ab35cb",
+   "research/faers_publication.csv": "87f65bd92274eb3f",
+   "research/faers_publication.json": "c4c976d47be74955",
+   "research/faers_publication.md": "527f6efbffa21e8b"
+  },
+  "ran": "2026-12-14T17:54:43+00:00",
+  "sources": {
+   "openfda": null
+  }
+ },
+ "faers_sensitivity": {
+  "inputs": {},
+  "note": "baseline: outputs committed before the registry existed",
+  "outputs": {
+   "research/faers_sensitivity.csv": "82ee5e044d743c40",
+   "research/faers_sensitivity.json": "4f4e3b5c752415ea",
+   "research/faers_sensitivity.md": "4281e04d9048a2d7"
+  },
+  "ran": "2026-12-14T17:54:43+00:00",
+  "sources": {
+   "openfda": null
+  }
+ },
+ "faers_stratified": {
+  "inputs": {},
+  "note": "baseline: outputs committed before the registry existed",
+  "outputs": {
+   "research/faers_stratified.csv": "96e45ef009137c49",
+   "research/faers_stratified.json": "f4fa860a60a73ada",
+   "research/faers_stratified.md": "25deee00757a737d"
+  },
+  "ran": "2026-12-14T17:54:43+00:00",
+  "sources": {
+   "openfda": null
+  }
+ },
+ "geo_catalogue": {
+  "inputs": {
+   "analysis/geo_manual_notes.json": "f1217838235545d6"
+  },
+  "note": "baseline: outputs committed before the registry existed",
+  "outputs": {
+   "analysis/GEO_CATALOGUE.md": "dd11dc7dddedb49a",
+   "analysis/geo_datasets.json": "d89cece7d53e95ca"
+  },
+  "ran": "2026-12-14T17:54:43+00:00",
+  "sources": {
+   "geo": "2026-12"
+  }
+ },
+ "geo_reanalysis": {
+  "inputs": {
+   "analysis/geo_datasets.json": "d89cece7d53e95ca"
+  },
+  "note": "baseline: outputs committed before the registry existed",
+  "outputs": {
+   "analysis/results/candidate_panel.csv": "7957c9fc5dc95516",
+   "analysis/results/contrast_summary.csv": "7a93008705dccbdc",
+   "analysis/results/finasteride_hippocampus_T0_top_genes.csv": "84095d8acd27d812",
+   "analysis/results/finasteride_hippocampus_T1_top_genes.csv": "f811ccbeed43484d",
+   "analysis/results/finasteride_hypothalamus_T0_top_genes.csv": "cdf14d04d565262f",
+   "analysis/results/finasteride_hypothalamus_T1_top_genes.csv": "1a05f38086d47c65",
+   "analysis/results/paroxetine_hypothalamus_T0_top_genes.csv": "0dfa5cd018a2c28a",
+   "analysis/results/paroxetine_hypothalamus_T1_top_genes.csv": "4a1289cf02ead788",
+   "analysis/results/paroxetine_nucleus_accumbens_T0_top_genes.csv": "1651680029ebbc85",
+   "analysis/results/paroxetine_nucleus_accumbens_T1_top_genes.csv": "8ce07379719f4de9",
+   "analysis/results/persistence_genes.csv": "62fd3f5178494446",
+   "analysis/results/persistence_summary.csv": "de07dab2a0ef2aa1",
+   "analysis/results/run_log.txt": "d52c3f002c07166e"
+  },
+  "ran": "2026-12-14T17:54:43+00:00",
+  "sources": {}
+ },
+ "open_trials": {
+  "inputs": {},
+  "note": "baseline: outputs committed before the registry existed",
+  "outputs": {
+   "research/open_trials.csv": "d20fc58d8b9b2001",
+   "research/open_trials.md": "9e47bc8149139273"
+  },
+  "ran": "2026-12-14T17:54:43+00:00",
+  "sources": {
+   "ctgov": "2026-W51"
+  }
+ },
+ "sim_bundle": {
+  "inputs": {
+   "data/targets.json": "be16e27415c67285",
+   "research/faers_deep_dive.json": "316e2d1287e0fef1",
+   "research/faers_publication.json": "c4c976d47be74955",
+   "research/faers_stratified.json": "f4fa860a60a73ada"
+  },
+  "note": "baseline: outputs committed before the registry existed",
+  "outputs": {
+   "research/pssdsim_data_bundle.json": "d137a03fda09b19e"
+  },
+  "ran": "2026-12-14T17:54:43+00:00",
+  "sources": {}
+ },
+ "sim_snapshot": {
+  "inputs": {
+   "analysis/results/persistence_genes.csv": "62fd3f5178494446",
+   "data/targets.json": "be16e27415c67285",
+   "research/cellgemma_summary.md": "6b19a000aeb8ef16",
+   "research/faers_sensitivity.json": "4f4e3b5c752415ea",
+   "research/pssdsim_data_bundle.json": "d137a03fda09b19e"
+  },
+  "note": "baseline: outputs committed before the registry existed",
+  "outputs": {
+   "data/sim/atlas_snapshot.json": "6540917aaf29846e"
+  },
+  "ran": "2026-12-14T17:54:43+00:00",
+  "sources": {}
+ },
+ "trial_candidates": {
+  "inputs": {
+   "data/papers.json": "8c6f5d59a7db09c4",
+   "data/targets.json": "be16e27415c67285",
+   "data/trials.json": "d253b63e233149f1",
+   "pssd/vocab/vocab.toml": "c137da9af7314754"
+  },
+  "note": "baseline: outputs committed before the registry existed",
+  "outputs": {
+   "research/trial_candidates.csv": "250c7108fee8df98",
+   "research/trial_candidates.md": "500a9fdf966d3c50"
+  },
+  "ran": "2026-12-14T17:54:43+00:00",
+  "sources": {}
+ },
+ "verify_proposal": {
+  "inputs": {
+   "research/proposal.md": "b6bd373f8de6123f"
+  },
+  "note": "baseline: outputs committed before the registry existed",
+  "outputs": {
+   "research/fulltext_verification.json": "41588238464b92ef",
+   "research/fulltext_verification.md": "5ea0e1834fab297a"
+  },
+  "ran": "2026-12-14T17:54:43+00:00",
+  "sources": {
+   "europepmc": "2026-12",
+   "pubmed": "2026-12"
+  }
+ }
+}

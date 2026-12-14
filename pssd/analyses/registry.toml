@@ -1,0 +1,179 @@
+# Every research analysis in this repository, declared once.
+#
+# The runner (python -m pssd.analyses) uses this to know what each analysis reads,
+# what it writes, what it needs, and therefore when its results are out of date.
+#
+#   run       command, run from the repository root
+#   inputs    files it reads; a change to any of them makes it stale
+#   sources   live services it queries (see [source] below for how each is versioned)
+#   outputs   files it writes (globs allowed)
+#   after     analyses whose outputs it reads, so they run first
+#   cadence   auto   = re-run by the weekly loop when stale
+#             manual = needs a GPU, an API key or heavy dependencies; the loop
+#                      only reports when it is stale
+#   needs     what a manual run requires
+
+# ---------------------------------------------------------------- FAERS (openFDA)
+[[analysis]]
+id = "faers_publication"
+title = "FAERS sensitivity suite: active comparators, pre/post-2019 split, forest plot"
+run = "python research/faers_publication.py"
+sources = ["openfda"]
+outputs = ["research/faers_publication.csv", "research/faers_publication.json", "research/faers_publication.md", "research/faers_forest_plot.svg"]
+cadence = "auto"
+
+[[analysis]]
+id = "faers_bayesian"
+title = "FAERS Bayesian shrinkage (BCPNN information component)"
+run = "python research/faers_bayesian.py"
+inputs = ["research/faers_publication.json"]
+outputs = ["research/faers_bayesian.csv", "research/faers_bayesian.json", "research/faers_bayesian.md"]
+after = ["faers_publication"]
+cadence = "auto"
+
+[[analysis]]
+id = "faers_sensitivity"
+title = "FAERS co-prescription and monotherapy sensitivity"
+run = "python research/faers_sensitivity.py"
+sources = ["openfda"]
+outputs = ["research/faers_sensitivity.csv", "research/faers_sensitivity.json", "research/faers_sensitivity.md"]
+cadence = "auto"
+
+[[analysis]]
+id = "faers_stratified"
+title = "FAERS primary-suspect and sex-stratified sensitivity"
+run = "python research/faers_stratified.py"
+sources = ["openfda"]
+outputs = ["research/faers_stratified.csv", "research/faers_stratified.json", "research/faers_stratified.md"]
+cadence = "auto"
+
+[[analysis]]
+id = "faers_deep_dive"
+title = "FAERS case-level audit of genital numbness reports"
+run = "python research/faers_deep_dive.py"
+sources = ["openfda"]
+outputs = ["research/faers_deep_dive.json", "research/faers_deep_dive.md"]
+cadence = "auto"
+
+[[analysis]]
+id = "cross_class"
+title = "Cross-class FAERS signals and ChEMBL target overlap"
+run = "python research/cross_class_analysis.py"
+inputs = ["data/faers.csv", "data/targets.json"]
+sources = ["openfda"]
+outputs = ["research/cross_class_summary.md"]
+cadence = "auto"
+
+# ---------------------------------------------------------------- Targets and trials
+[[analysis]]
+id = "trial_candidates"
+title = "Target tractability and trial-candidate matrix"
+run = "python research/trial_candidates.py"
+inputs = ["data/targets.json", "data/papers.json", "data/trials.json", "pssd/vocab/vocab.toml"]
+outputs = ["research/trial_candidates.csv", "research/trial_candidates.md"]
+cadence = "auto"
+
+[[analysis]]
+id = "open_trials"
+title = "Open trials on ClinicalTrials.gov (Peyronie's, small-fibre neuropathy, post-drug syndromes)"
+run = "python research/open_trials.py"
+sources = ["ctgov"]
+outputs = ["research/open_trials.csv", "research/open_trials.md"]
+cadence = "auto"
+
+[[analysis]]
+id = "verify_proposal"
+title = "Citation check of the research proposal against PubMed and Europe PMC full text"
+run = "python research/verify_proposal.py"
+inputs = ["research/proposal.md"]
+sources = ["pubmed", "europepmc"]
+outputs = ["research/fulltext_verification.json", "research/fulltext_verification.md"]
+cadence = "auto"
+
+# ---------------------------------------------------------------- Simulator inputs
+[[analysis]]
+id = "sim_bundle"
+title = "Data bundle for the simulator and outside modellers"
+run = "python research/build_pssdsim_bundle.py"
+inputs = ["data/targets.json", "research/faers_publication.json", "research/faers_deep_dive.json", "research/faers_stratified.json"]
+outputs = ["research/pssdsim_data_bundle.json"]
+after = ["faers_publication", "faers_deep_dive", "faers_stratified"]
+cadence = "auto"
+
+[[analysis]]
+id = "sim_snapshot"
+title = "Simulator data snapshot"
+run = "python -m pssd.sim sync-atlas"
+inputs = ["data/targets.json", "research/faers_sensitivity.json", "research/cellgemma_summary.md", "analysis/results/persistence_genes.csv", "research/pssdsim_data_bundle.json"]
+outputs = ["data/sim/atlas_snapshot.json"]
+after = ["faers_sensitivity", "sim_bundle"]
+cadence = "auto"
+
+# ---------------------------------------------------------------- Manual (GPU, API keys, heavy deps)
+[[analysis]]
+id = "geo_catalogue"
+title = "GEO expression-dataset catalogue"
+run = "python analysis/geo_search.py --out analysis"
+inputs = ["analysis/geo_manual_notes.json"]
+sources = ["geo"]
+outputs = ["analysis/geo_datasets.json", "analysis/GEO_CATALOGUE.md"]
+cadence = "manual"
+needs = ["network access to NCBI E-utilities"]
+
+[[analysis]]
+id = "geo_reanalysis"
+title = "Re-analysis of rat washout expression datasets (persistence genes)"
+run = "python analysis/reanalysis.py"
+inputs = ["analysis/geo_datasets.json"]
+outputs = ["analysis/results/*.csv", "analysis/results/run_log.txt"]
+after = ["geo_catalogue"]
+cadence = "manual"
+needs = ["numpy", "pandas", "scipy", "openpyxl"]
+
+[[analysis]]
+id = "cellgemma"
+title = "CellGemma virtual cross-class perturbation screen"
+run = "python research/cellgemma_screen.py"
+outputs = ["research/cellgemma_results.csv", "research/cellgemma_summary.md"]
+cadence = "manual"
+needs = ["GPU (Colab L4/T4/A100)", "Gemma licence on Hugging Face"]
+
+[[analysis]]
+id = "alphagenome"
+title = "AlphaGenome promoter benchmark and SRD5A2 regulatory map"
+run = "python research/alphagenome_followup.py"
+outputs = ["research/alphagenome_controls_scores.csv", "research/srd5a2_neural_regulatory_peaks.csv"]
+cadence = "manual"
+needs = ["ALPHAGENOME_API_KEY", "alphagenome, pandas, numpy"]
+
+[[analysis]]
+id = "corpus"
+title = "Local PubMed corpus of persistent post-treatment sexual dysfunction"
+run = "python research/build_corpus.py research/corpus.json"
+sources = ["pubmed"]
+outputs = ["research/corpus.json"]
+cadence = "manual"
+needs = ["network access to NCBI E-utilities"]
+
+# ---------------------------------------------------------------- How each live source is versioned
+# A source-backed analysis is stale when its source has a newer version than the
+# one recorded at its last run. `version` is how the runner finds the current one.
+[source.openfda]
+label = "FDA Adverse Event Reporting System (openFDA)"
+version = "openfda_last_updated"   # changes once a quarter
+
+[source.ctgov]
+label = "ClinicalTrials.gov"
+version = "week"                   # re-checked weekly
+
+[source.pubmed]
+label = "PubMed"
+version = "month"
+
+[source.europepmc]
+label = "Europe PMC"
+version = "month"
+
+[source.geo]
+label = "NCBI GEO"
+version = "month"
