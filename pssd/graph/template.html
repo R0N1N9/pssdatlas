@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en" data-plain="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GenesisLab · What the PSSD papers actually say</title>
+<meta name="description" content="A sentence-level evidence graph for post-SSRI sexual dysfunction research. Every link is an exact quote from a paper, re-checked against PubMed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&family=Zen+Antique&display=swap">
+<meta name="theme-color" content="#121412">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23B03A36'/%3E%3Cpath d='M9 16h14M16 9v14' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#121412; --panel:#191C1B; --raise:#212524; --line:#2D3230; --line-soft:#232726;
+  --text:#DAD6CA; --strong:#F1EEE4; --muted:#9A978A; --faint:#6F6D64;
+  --accent:#B03A36; --hi:#D0605A; --accent-soft:rgba(176,58,54,.14);
+  --improves:#63B8A0; --worsens:#E0705F; --no_effect:#9A978A; --persists_after:#DDAE4E;
+  --increases:#7FB0E0; --decreases:#B49AE0; --binds:#7C8581; --reports:#DDAE4E;
+  --mark:rgba(221,174,78,.20);
+  --sans:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --serif:'IBM Plex Serif',Georgia,serif;
+  --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+  --display:'Zen Antique','Hiragino Mincho ProN',Georgia,serif;
+}
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg:#F5F4F0; --panel:#FFFFFF; --raise:#FAF9F6; --line:#DCD8CE; --line-soft:#E9E6DE;
+  --text:#2A2C2B; --strong:#121412; --muted:#63635B; --faint:#8C8A80;
+  --accent:#A3302C; --hi:#A3302C; --accent-soft:rgba(163,48,44,.08);
+  --improves:#1F7A63; --worsens:#B5372F; --no_effect:#6F6E66; --persists_after:#946500;
+  --increases:#2B6CB0; --decreases:#6B4FB0; --binds:#8A8F8B; --reports:#946500;
+  --mark:rgba(221,174,78,.30);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--text);text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--hi)}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2{font-family:var(--display);font-weight:400;color:var(--strong)}
+h3{font-size:15px;font-weight:600;color:var(--strong);margin:0}
+:focus-visible{outline:2px solid var(--hi);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 24px}
+:root[data-plain="on"] .sci-only{display:none !important}
+:root[data-plain="off"] .plain-only{display:none !important}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.logo{font-family:var(--mono);font-weight:500;letter-spacing:.02em;text-decoration:none;white-space:nowrap}
+.logo span{color:var(--hi)}
+.by{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
+.family{display:flex;gap:2px;margin-left:auto;font-size:13.5px}
+.family a{padding:6px 11px;border-radius:6px;text-decoration:none;color:var(--muted);white-space:nowrap}
+.family a:hover{color:var(--strong);background:var(--raise)}
+.family a[aria-current]{color:var(--strong);background:var(--accent-soft);box-shadow:inset 0 -2px 0 var(--accent)}
+.switches{display:flex;gap:8px}
+.switch{background:none;border:1px solid var(--line);border-radius:6px;padding:6px 11px;font-size:13px;color:var(--muted);white-space:nowrap}
+.switch:hover{color:var(--strong);border-color:var(--muted)}
+.switch[aria-pressed="true"]{color:var(--strong);border-color:var(--accent)}
+@media (max-width:1060px){.family a:not([aria-current]){display:none}.by{display:none}}
+@media (max-width:560px){.family{display:none}.switches{margin-left:auto}}
+
+/* opening */
+.open{padding:72px 0 40px;background:radial-gradient(900px 320px at 88% -10%,var(--accent-soft),transparent 70%)}
+.open h1{font-size:clamp(34px,5.2vw,60px);line-height:1.06;letter-spacing:-.015em;margin:0 0 20px;max-width:17ch}
+.open .lede{font-size:19px;color:var(--muted);max-width:62ch;margin:0 0 34px}
+.open .lede b{color:var(--text);font-weight:500}
+.ask{position:relative;max-width:640px}
+.ask input{width:100%;font:inherit;font-size:18px;padding:16px 18px 16px 50px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--strong)}
+.ask input::placeholder{color:var(--faint)}
+.ask input:focus{outline:none;border-color:var(--hi);box-shadow:0 0 0 4px var(--accent-soft)}
+.ask svg{position:absolute;left:18px;top:50%;transform:translateY(-50%);color:var(--faint)}
+.suggest{position:absolute;left:0;right:0;top:calc(100% + 6px);background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.35);overflow:hidden;z-index:15;max-height:360px;overflow-y:auto}
+.suggest button{display:flex;justify-content:space-between;gap:16px;width:100%;text-align:left;background:none;border:0;padding:11px 18px;border-bottom:1px solid var(--line-soft)}
+.suggest button:last-child{border-bottom:0}
+.suggest button:hover,.suggest button.on{background:var(--raise)}
+.suggest small{color:var(--muted);white-space:nowrap}
+.suggest .none{padding:14px 18px;color:var(--muted);font-size:14.5px}
+.starts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center;font-size:14px;color:var(--muted)}
+.starts button{background:none;border:1px solid var(--line);border-radius:999px;padding:5px 13px;color:var(--text)}
+.starts button:hover{border-color:var(--hi);color:var(--strong)}
+.caution{margin-top:34px;font-size:14px;color:var(--muted);max-width:74ch;border-left:2px solid var(--accent);padding-left:14px}
+
+.opening{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:24px 64px;align-items:center}
+.opening .caution{grid-column:1/-1}
+.specimen{margin:0;position:relative;padding:30px 30px 26px;border:1px solid var(--line);border-radius:4px 16px 16px 4px;border-left:3px solid var(--persists_after);background:var(--panel)}
+.specimen figcaption{font-size:13.5px;color:var(--muted);margin-bottom:14px}
+.specimen blockquote{font-size:21px;line-height:1.5;color:var(--strong);margin-bottom:18px}
+.specimen .reads{font-size:14.5px;margin:0 0 8px;color:var(--text)}
+.specimen .reads em{font-style:normal;color:var(--persists_after)}
+.specimen button{background:none;border:0;padding:0;font-size:14px;color:var(--muted);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
+@media (max-width:980px){.opening{grid-template-columns:1fr}}
+/* explorer */
+.lab{padding:28px 0 72px}
+.frame{display:grid;grid-template-columns:216px minmax(0,1fr) 400px;border:1px solid var(--line);border-radius:14px;background:var(--panel);overflow:hidden;min-height:640px}
+.browse{border-right:1px solid var(--line);display:flex;flex-direction:column;max-height:820px}
+.browse input{margin:14px;padding:8px 11px;font:inherit;font-size:14px;border-radius:7px;border:1px solid var(--line);background:var(--bg);color:var(--strong)}
+.browse .list{overflow-y:auto;padding:0 8px 14px}
+.browse h3{font-size:12.5px;font-weight:500;color:var(--muted);padding:14px 8px 6px}
+.browse button{display:flex;justify-content:space-between;align-items:baseline;gap:8px;width:100%;text-align:left;background:none;border:0;border-radius:6px;padding:5px 8px;font-size:14px;color:var(--text)}
+.browse button:hover{background:var(--raise)}
+.browse button[aria-current]{background:var(--accent-soft);color:var(--strong)}
+.browse small{color:var(--faint);font-variant-numeric:tabular-nums}
+
+.map{position:relative;padding:20px 22px 26px;min-width:0;display:flex;flex-direction:column}
+.layers{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);margin-bottom:18px}
+.layer{display:inline-flex;align-items:center;gap:7px;background:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:var(--muted)}
+.layer i{width:16px;height:0;border-top:2px solid var(--text)}
+.layer[data-layer="binding"] i{border-top-style:dashed;border-color:var(--binds)}
+.layer[data-layer="reports"] i{border-top-style:dotted;border-color:var(--reports)}
+.layer[aria-pressed="true"]{color:var(--strong);border-color:var(--muted)}
+.layer[aria-pressed="false"]{opacity:.55}
+.stage{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 168px minmax(0,1fr);gap:44px;align-items:start;flex:1}
+.stage.no-in{grid-template-columns:0 168px minmax(0,1fr);gap:0 44px}.stage.no-in .col.in{display:none}
+.stage.no-out{grid-template-columns:minmax(0,1fr) 168px 0;gap:0 44px}.stage.no-out .col.out{display:none}
+.stage.no-in .focus{grid-column:2}.stage.no-out .focus{grid-column:2}
+.stage svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.stage path{fill:none;stroke-linecap:round;opacity:.55;transition:opacity .15s}
+.stage path.on{opacity:1}
+.stage path.dim{opacity:.12}
+.col{display:flex;flex-direction:column;gap:6px;position:relative;z-index:1}
+.col.in{align-items:flex-end}
+.col h3{font-size:12.5px;font-weight:500;color:var(--muted);margin:10px 0 2px}
+.col.in h3{text-align:right;width:100%}
+.col .empty{color:var(--faint);font-size:13.5px;max-width:22ch}
+.sidenote{color:var(--faint);font-size:13px;margin:14px 0 0}
+.col.in .empty{text-align:right}
+.nb{display:block;width:100%;max-width:260px;text-align:left;background:var(--bg);border:1px solid var(--line);border-left:3px solid var(--c,var(--line));border-radius:7px;padding:6px 11px;line-height:1.3}
+.col.in .nb{border-left:1px solid var(--line);border-right:3px solid var(--c,var(--line));text-align:right}
+.nb b{display:block;font-weight:500;font-size:14.5px;color:var(--strong);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nb span{display:block;font-size:12.5px;color:var(--c,var(--muted));overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nb:hover{background:var(--raise)}
+.nb[aria-pressed="true"]{background:var(--raise);border-color:var(--c,var(--muted));box-shadow:0 0 0 1px var(--c,var(--muted))}
+.read .more{align-self:flex-start}
+.more{background:none;border:0;color:var(--muted);font-size:13px;text-decoration:underline;text-decoration-color:var(--line);padding:2px 0}
+.focus{position:sticky;top:96px;margin-top:34px;z-index:1;text-align:center;border:1px solid var(--accent);background:var(--accent-soft);border-radius:12px;padding:18px 14px}
+.focus small{display:block;color:var(--muted);font-size:12.5px;margin-bottom:4px}
+.focus b{font-family:var(--display);font-weight:400;font-size:19px;line-height:1.2;color:var(--strong)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:22px;font-size:12.5px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:10px;height:10px;border-radius:2px;background:var(--c)}
+
+.read{border-left:1px solid var(--line);background:var(--raise);display:flex;flex-direction:column;max-height:820px}
+.read header{padding:20px 22px 16px;border-bottom:1px solid var(--line)}
+.read h2{font-size:23px;line-height:1.2;margin:0 0 6px}
+.read header p{margin:0;font-size:14.5px;color:var(--muted)}
+.read header .links{margin-top:10px;font-size:13.5px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.read .back{background:none;border:0;padding:0;margin-bottom:10px;font-size:13.5px;color:var(--muted);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
+.read .cards{overflow-y:auto;padding:16px 22px 24px;display:flex;flex-direction:column;gap:14px}
+.read .hint{color:var(--muted);font-size:14.5px}
+
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.claim{font-size:14px;font-weight:500;color:var(--strong);margin:0 0 10px;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline}
+.claim em{font-style:normal;color:var(--c);border-bottom:2px solid var(--c);padding-bottom:1px}
+blockquote{margin:0 0 12px;font-family:var(--serif);font-size:16px;line-height:1.62;color:var(--text)}
+blockquote mark{background:var(--mark);color:var(--strong);border-radius:3px;padding:0 2px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.chip{font-size:12.5px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--muted)}
+.chip.strong{color:var(--strong);border-color:var(--muted)}
+.chip.after{color:var(--persists_after);border-color:currentColor}
+.chip.soft{font-style:italic}
+.src{font-size:13px;color:var(--muted);margin:0}
+.src a{color:var(--text);white-space:nowrap}
+.measure{font-size:14.5px;color:var(--text);margin:0 0 10px}
+.measure b{color:var(--strong);font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:4px;background:var(--line-soft);position:relative;margin:10px 0 6px}
+.bar i{position:absolute;top:0;bottom:0;left:0;border-radius:4px;background:var(--binds)}
+.ror{position:relative;height:26px;margin:12px 0 4px;border-bottom:1px solid var(--line)}
+.ror .one{position:absolute;top:0;bottom:-4px;border-left:1px dashed var(--muted)}
+.ror .ci{position:absolute;top:11px;height:3px;background:var(--reports);border-radius:2px}
+.ror .pt{position:absolute;top:6px;width:13px;height:13px;margin-left:-6px;border-radius:50%;background:var(--reports);border:2px solid var(--panel)}
+.scale{display:flex;justify-content:space-between;font-size:11.5px;color:var(--faint);font-variant-numeric:tabular-nums}
+
+/* lower sections */
+.band{padding:64px 0;border-top:1px solid var(--line)}
+.band h2{font-size:clamp(26px,3.2vw,36px);line-height:1.15;margin:0 0 12px;max-width:24ch}
+.band .intro{color:var(--muted);max-width:68ch;margin:0 0 30px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:18px;background:var(--panel)}
+.pair>header{grid-column:1/-1;padding:14px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;align-items:baseline;flex-wrap:wrap}
+.pair>header button{background:none;border:0;padding:0;font-size:13.5px;color:var(--muted);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
+.pair .side{padding:18px 20px}
+.pair .side+.side{border-left:1px solid var(--line)}
+.pair .side .card{border:0;padding:0;background:none}
+.gaps{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.gaps h3{font-size:17px;margin-bottom:6px}
+.gaps p{color:var(--muted);font-size:14.5px;margin:0 0 14px;max-width:52ch}
+.rows{border-top:1px solid var(--line)}
+.rows button{display:flex;justify-content:space-between;gap:14px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:9px 4px;font-size:14.5px}
+.rows button:hover{background:var(--panel)}
+.rows small{color:var(--muted);white-space:nowrap}
+.ledger{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:12px;background:var(--panel);overflow:hidden}
+.ledger div{padding:22px 22px 24px;border-left:1px solid var(--line)}
+.ledger div:first-child{border-left:0}
+.ledger b{display:block;font-family:var(--display);font-weight:400;font-size:34px;line-height:1.1;color:var(--strong);font-variant-numeric:tabular-nums}
+.ledger b small{font-size:17px;color:var(--muted)}
+.ledger h3{margin:8px 0 6px}
+.ledger p{margin:0;font-size:14px;color:var(--muted)}
+.limits{columns:2;column-gap:44px;margin:30px 0 0;padding-left:18px;color:var(--muted);font-size:15px;max-width:1000px}
+.limits li{margin-bottom:9px;break-inside:avoid}
+.limits b{color:var(--text);font-weight:500}
+.fam{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.fam a{display:block;border:1px solid var(--line);border-radius:10px;padding:18px;text-decoration:none;background:var(--panel)}
+.fam a:hover{border-color:var(--hi)}
+.fam a[aria-current]{border-color:var(--accent);background:var(--accent-soft)}
+.fam b{display:block;font-family:var(--mono);font-weight:500;font-size:15px;color:var(--strong);margin-bottom:6px}
+.fam span{font-size:14px;color:var(--muted)}
+.get{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px}
+.get button{background:none;border:1px solid var(--line);border-radius:6px;padding:9px 15px;font-size:14px}
+.get button:hover{border-color:var(--hi)}
+footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px}
+footer p{margin:0 0 6px;max-width:84ch}
+
+@media (max-width:1180px){
+  .frame{grid-template-columns:200px minmax(0,1fr)}
+  .read{grid-column:1/-1;border-left:0;border-top:1px solid var(--line);max-height:none}
+}
+@media (max-width:820px){
+  .frame{grid-template-columns:1fr}
+  .browse{border-right:0;border-bottom:1px solid var(--line);max-height:230px}
+  .stage{grid-template-columns:1fr;gap:16px}
+  .stage svg{display:none}
+  .col.in{align-items:stretch}.col.in .nb,.col.in h3,.col.in .empty{text-align:left}
+  .col.in .nb{border-right:1px solid var(--line);border-left:3px solid var(--c,var(--line))}
+  .pair,.gaps{grid-template-columns:1fr}.pair .side+.side{border-left:0;border-top:1px solid var(--line)}
+  .ledger{grid-template-columns:1fr 1fr}.ledger div:nth-child(3){border-left:0}.ledger div:nth-child(n+3){border-top:1px solid var(--line)}
+  .fam{grid-template-columns:1fr 1fr}.limits{columns:1}
+  .open{padding-top:44px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.stage path{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top">Genesis<span>Lab</span></a>
+  <span class="by">by RoninSec</span>
+  <nav class="family" aria-label="PSSD research projects" id="familyNav"></nav>
+  <div class="switches">
+    <button class="switch" id="plainToggle" aria-pressed="true">Plain English</button>
+    <button class="switch" id="themeToggle" aria-label="Switch between dark and light">Light</button>
+  </div>
+</div></header>
+
+<main id="top">
+<section class="open"><div class="wrap opening">
+ <div>
+  <h1>What do the papers actually say?</h1>
+  <p class="lede plain-only">Research on post-SSRI sexual dysfunction (PSSD) gets summarised, repeated and exaggerated. GenesisLab goes back to the source: it keeps <b>only statements it can show you as an exact sentence from a published paper</b>, so you can read the evidence yourself.</p>
+  <p class="lede sci-only">A sentence-level evidence graph over the PSSD Atlas corpus. Each edge is a verbatim abstract sentence from a paper whose title and abstract were re-fetched from PubMed, joined with ChEMBL binding affinities and FAERS disproportionality.</p>
+  <div class="ask">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="ask" type="search" autocomplete="off" placeholder="Type a drug, a symptom or a receptor" aria-label="Find a drug, symptom or receptor" aria-controls="suggest">
+    <div class="suggest" id="suggest" role="listbox" hidden></div>
+  </div>
+  <div class="starts" id="starts"><span>Or start with</span></div>
+ </div>
+ <figure class="specimen" id="specimen"></figure>
+  <p class="caution">This is a reading aid, not medical advice. A sentence in a paper is a claim, not a fact, and nothing here shows that any treatment works for PSSD. Do not start, stop or change a medication because of this page.</p>
+</div></section>
+
+<section class="lab" id="explore"><div class="wrap">
+  <div class="frame">
+    <aside class="browse" aria-label="Browse everything in the graph">
+      <input id="filter" type="search" placeholder="Filter the list" aria-label="Filter the list">
+      <div class="list" id="browse"></div>
+    </aside>
+    <div class="map">
+      <div class="layers" id="layers">
+        <span>Show</span>
+        <button class="layer" data-layer="text" aria-pressed="true"><i></i>Sentences from papers</button>
+        <button class="layer" data-layer="binding" aria-pressed="true"><i></i><span class="plain-only">What the drug sticks to</span><span class="sci-only">Binding (ChEMBL)</span></button>
+        <button class="layer" data-layer="reports" aria-pressed="true"><i></i><span class="plain-only">FDA side-effect reports</span><span class="sci-only">FAERS signal</span></button>
+      </div>
+      <div class="stage" id="stage">
+        <svg id="wires" aria-hidden="true"></svg>
+        <div class="col in" id="colIn"></div>
+        <div class="focus" id="focusCard"></div>
+        <div class="col out" id="colOut"></div>
+      </div>
+      <div class="legend" id="legend"></div>
+    </div>
+    <aside class="read" id="read" aria-live="polite"></aside>
+  </div>
+</div></section>
+
+<section class="band" id="disagree"><div class="wrap">
+  <h2>Where the sources do not agree</h2>
+  <p class="intro">The same drug and the same outcome, with sentences that do not line up. Often the studies measured different things or different people, so read both before deciding there is a real contradiction.</p>
+  <div id="conflicts"></div>
+</div></section>
+
+<section class="band" id="gaps"><div class="wrap">
+  <h2>What nobody has checked yet</h2>
+  <p class="intro">Gaps in this set of papers. A gap means the question is open, not that the answer is no.</p>
+  <div class="gaps">
+    <div><h3>Helped while on the drug, never tested after stopping</h3>
+      <p>These were reported to ease sexual side effects in people still taking an antidepressant or antipsychotic. No sentence here says what they do for symptoms that persist after stopping, which is the question that matters for PSSD.</p>
+      <div class="rows" id="gapAfter"></div></div>
+    <div><h3>Body-chemistry claims not yet shown in an original human study</h3>
+      <p>Statements about what a drug does to a hormone, messenger or receptor, where every sentence comes from an animal study, a review, or is worded as a possibility.</p>
+      <div class="rows" id="gapHuman"></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="checked"><div class="wrap">
+  <h2>How this was checked</h2>
+  <p class="intro">An earlier version of this project cited papers that did not exist. This version is built so that cannot pass unnoticed, and it tells you how often its own reading is wrong.</p>
+  <div class="ledger" id="ledger"></div>
+  <ul class="limits">
+    <li><b>It misses most of what the papers say.</b> The reader only accepts simple, direct sentences, so a paper that is not quoted here has not been judged irrelevant.</li>
+    <li><b>It reads abstracts, not full papers.</b> Abstracts leave out doses, drop-outs and caveats.</li>
+    <li><b>The label can be wrong even when the quote is right.</b> A program reads the sentences. The quote is exact; whether it says "improves" or "worsens" is the program's reading.</li>
+    <li><b>One sentence is not a finding.</b> Reviews repeat each other, so several sentences can trace back to one small study.</li>
+    <li><b>Most evidence is about people still on the drug.</b> Each quote is marked with whether its paper is about symptoms during treatment or after stopping.</li>
+    <li><b>Binding and FDA reports are context.</b> A drug sticking to a receptor in a dish, or being reported often, does not show cause.</li>
+  </ul>
+  <div class="get">
+    <button id="getCsv">Download every statement (CSV)</button>
+    <button id="getJson">Download the whole graph (JSON)</button>
+  </div>
+</div></section>
+
+<section class="band" id="family"><div class="wrap">
+  <h2>One project, four parts</h2>
+  <p class="intro">GenesisLab does not search for papers itself. It reads the collection that PSSD Atlas maintains, so every part of the project works from the same evidence.</p>
+  <div class="fam" id="fam"></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p id="stamp"></p>
+  <p>Independent research tooling by RoninSec. Not affiliated with RxISK.org, PubMed, ChEMBL or the FDA. Not medical advice. If you are in crisis, contact your local emergency number or a crisis line.</p>
+</div></footer>
+
+<script id="data" type="application/json">/*DATA*/</script>
+<script>/*APP*/</script>
+</body>
+</html>

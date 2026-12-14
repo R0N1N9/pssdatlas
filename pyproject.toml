@@ -7,14 +7,16 @@ dependencies = []
 
 [project.scripts]
 pssd-atlas = "pssd_atlas.cli:main"
+genesislab = "pssd.graph.cli:main"
 
 [build-system]
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
-packages = ["pssd", "pssd.core", "pssd.vocab", "pssd_atlas"]
+packages = ["pssd", "pssd.core", "pssd.graph", "pssd.vocab", "pssd_atlas"]
 
 [tool.setuptools.package-data]
 "pssd.vocab" = ["vocab.toml"]
+"pssd.graph" = ["template.html", "app.js"]
 pssd_atlas = ["config.toml", "template.html", "app.js", "guide.toml"]

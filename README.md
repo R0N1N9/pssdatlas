@@ -203,6 +203,11 @@ numpy, pandas, scipy and openpyxl; the atlas itself does not.
 ## Structure
 
 ```
+pssd/               shared foundation for every module (being merged in; see below)
+  core/             HTTP client, PubMed, Europe PMC, PubChem, citation text checks
+  vocab/vocab.toml  the one list of drugs, classes, hypotheses, targets, molecules, outcomes
+  ledger.py         citation ledger: every paper re-checked against PubMed / Europe PMC
+  graph/            GenesisLab evidence graph (formerly R0N1N9/genesislab): python -m pssd.graph
 pssd_atlas/
   cli.py            update, report, new, serve, import
   pubmed.py, europepmc.py, trials.py, faers.py, targets.py
@@ -212,10 +217,12 @@ pssd_atlas/
   classify.py       scope, study design, hypothesis and treatment tagging
   report.py         builds docs/index.html from template.html and app.js
   server.py         local server behind the report's Update data button
-  config.toml       searches, hypotheses, treatments, drug groups, FAERS grid
+  config.toml       searches, trial filters, FAERS reactions, partitions, community sources
   guide.toml        background guide text
 data/               papers, trials, FAERS, targets and community data (JSON, CSV)
+data/ledger/        citation ledger;  data/graph/  evidence graph and quoted statements
 docs/index.html     the self-contained report
+docs/evidence/      the evidence graph page (what the papers actually say, sentence by sentence)
 analysis/           expression-dataset catalogue and re-analysis
 tests/              unittest suite
 ```

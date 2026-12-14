@@ -17,12 +17,6 @@
 # Drug classes
 # --------------------------------------------------------------------------
 [[class]]
-id = 'antidepressant'
-label = 'Antidepressants (any)'
-plain = 'Antidepressant drugs as a group, when a paper does not name one.'
-patterns = ['antidepressants?(?: drugs?| medications?| treatment| therapy)?', 'serotonergic antidepressants?']
-
-[[class]]
 id = 'ssri'
 label = 'SSRIs'
 parent = 'antidepressant'
@@ -35,6 +29,12 @@ label = 'SNRIs'
 parent = 'antidepressant'
 plain = 'Antidepressants that act on serotonin and noradrenaline (venlafaxine, duloxetine).'
 patterns = ['SNRIs?', 'serotonin[- ](?:and )?nor(?:adrenaline|epinephrine) reuptake inhibitors?']
+
+[[class]]
+id = 'antidepressant'
+label = 'Antidepressants (any)'
+plain = 'Antidepressant drugs as a group, when a paper does not name one.'
+patterns = ['antidepressants?(?: drugs?| medications?| treatment| therapy)?', 'serotonergic antidepressants?']
 
 [[class]]
 id = 'tricyclic'
