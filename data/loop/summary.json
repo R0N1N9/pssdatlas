@@ -1,0 +1,10 @@
+{
+ "week": "2026-W51",
+ "changed": true,
+ "headline": "Baseline: the loop starts tracking from this snapshot.",
+ "report": "reports/2026-W51.md",
+ "opened": [
+  "sim-faers-check"
+ ],
+ "closed": []
+}

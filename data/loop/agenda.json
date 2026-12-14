@@ -1,0 +1,12 @@
+{
+ "sim-faers-check": {
+  "closed": "",
+  "id": "sim-faers-check",
+  "kind": "condition",
+  "opened": "2026-12-14",
+  "priority": "medium",
+  "status": "open",
+  "title": "Simulator fails its FAERS check (rank correlation -0.03 over 6 drugs)",
+  "why": "Calibrate the model or revise the hypothesis; more drugs with binding data would also sharpen the test."
+ }
+}
