@@ -208,6 +208,7 @@ pssd/               shared foundation for every module (being merged in; see bel
   vocab/vocab.toml  the one list of drugs, classes, hypotheses, targets, molecules, outcomes
   ledger.py         citation ledger: every paper re-checked against PubMed / Europe PMC
   graph/            GenesisLab evidence graph (formerly R0N1N9/genesislab): python -m pssd.graph
+  sim/              hypothesis simulator (formerly R0N1N9/pssdsim): python -m pssd.sim
 pssd_atlas/
   cli.py            update, report, new, serve, import
   pubmed.py, europepmc.py, trials.py, faers.py, targets.py
@@ -223,6 +224,7 @@ data/               papers, trials, FAERS, targets and community data (JSON, CSV
 data/ledger/        citation ledger;  data/graph/  evidence graph and quoted statements
 docs/index.html     the self-contained report
 docs/evidence/      the evidence graph page (what the papers actually say, sentence by sentence)
+data/sim/, docs/sim/  simulator data snapshot, evidence-page cache, model page, evidence page, report
 analysis/           expression-dataset catalogue and re-analysis
 tests/              unittest suite
 ```

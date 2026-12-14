@@ -1,4 +1,4 @@
-name: Weekly PSSD Atlas and evidence graph update
+name: Weekly PSSD Atlas, evidence graph and simulator update
 
 on:
   schedule:
@@ -44,5 +44,32 @@ jobs:
             echo "No changes to commit."
           else
             git commit -m "chore: weekly PSSD Atlas snapshot update ($(date -u +%Y-%m-%d))"
+            git push
+          fi
+
+      # Simulator (formerly R0N1N9/pssdsim). Runs after the Atlas and graph are
+      # committed, so a failure here never holds back fresh literature data.
+      - name: Rebuild the simulator's data snapshot from this week's Atlas data
+        run: python -m pssd.sim sync-atlas
+
+      - name: Install RDKit (structure checks on the simulator's evidence page)
+        run: python -m pip install --quiet rdkit
+
+      - name: Re-check papers and structures for the simulator's evidence page
+        run: python -m pssd.sim verify-workbench
+
+      - name: Simulator tests
+        run: python -m unittest tests.test_sim
+
+      - name: Run the simulator analyses and rebuild docs/sim/
+        run: python -m pssd.sim build --variants 100 --out docs/sim
+
+      - name: Commit the rebuilt simulator pages if changed
+        run: |
+          git add data/sim/ docs/sim/
+          if git diff --cached --quiet; then
+            echo "No simulator changes to commit."
+          else
+            git commit -m "chore: weekly simulator rebuild ($(date -u +%Y-%m-%d))"
             git push
           fi
