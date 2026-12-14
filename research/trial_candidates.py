@@ -2,7 +2,7 @@
 
 Combines data/targets.json (Open Targets small-molecule tractability, marketed drugs,
 GTEx hypothalamus / nucleus accumbens / spinal cord TPM expression, ChEMBL drug binding),
-pssd_atlas/config.toml (target-to-hypothesis map), and data/papers.json & data/trials.json
+pssd/vocab/vocab.toml (target-to-hypothesis map), and data/papers.json & data/trials.json
 to rank testable therapeutic targets and existing drug classes per hypothesis (H1-H6).
 
 Strictly a research-trial prioritization matrix for clinicians/researchers, not medical advice.
@@ -16,14 +16,16 @@ from __future__ import annotations
 import csv
 import datetime as dt
 import json
-import tomllib
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from pssd import vocab  # noqa: E402
 TARGETS_JSON = ROOT / "data" / "targets.json"
 PAPERS_JSON = ROOT / "data" / "papers.json"
 TRIALS_JSON = ROOT / "data" / "trials.json"
-CONFIG_TOML = ROOT / "pssd_atlas" / "config.toml"
 OUT_DIR = Path(__file__).resolve().parent
 
 AP_MIRT = ["olanzapine", "quetiapine", "mirtazapine"]
@@ -34,7 +36,7 @@ def main() -> None:
     targets_data = json.loads(TARGETS_JSON.read_text(encoding="utf-8"))
     papers = json.loads(PAPERS_JSON.read_text(encoding="utf-8"))
     trials = json.loads(TRIALS_JSON.read_text(encoding="utf-8"))
-    cfg = tomllib.loads(CONFIG_TOML.read_text(encoding="utf-8"))
+    targets = [t for t in vocab.default().targets if t.get("atlas", True)]
 
     dossiers = {d["symbol"]: d for d in targets_data.get("targets", [])}
     binding = targets_data.get("binding", {})
@@ -49,7 +51,7 @@ def main() -> None:
                 hyp_papers[h][sc] += 1
 
     rows = []
-    for t in cfg.get("target", []):
+    for t in targets:
         sym = t["symbol"]
         hyp = t["hypothesis"]
         dos = dossiers.get(sym, {})
@@ -102,7 +104,7 @@ def main() -> None:
     lines = [
         "# Target tractability & clinical-trial candidate matrix",
         "",
-        f"Generated on **{today}** from committed `data/targets.json`, `pssd_atlas/config.toml`, and `data/papers.json`.",
+        f"Generated on **{today}** from committed `data/targets.json`, `pssd/vocab/vocab.toml`, and `data/papers.json`.",
         "",
         "> **Research use only:** This matrix maps molecular targets, neural expression (GTEx), cross-class drug binding (`pKi >= 6.0` in ChEMBL), and existing marketed drugs (Open Targets) to help clinicians and researchers prioritize **controlled trials and biomarker studies**. It is not medical advice or a self-treatment list.",
         "",
