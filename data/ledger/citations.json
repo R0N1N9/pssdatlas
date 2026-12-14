@@ -1,0 +1,3134 @@
+{
+ "PMID:10074875": {
+  "checked": "2026-12-12",
+  "key": "551c5a9cc83aa8377958",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:10081736": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:10082074": {
+  "checked": "2026-12-12",
+  "key": "28271d19b7d9881d8f1f",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:10221289": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:10370443": {
+  "checked": "2026-12-12",
+  "key": "f2ecf0d03fd5165cb860",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:10374238": {
+  "checked": "2026-12-12",
+  "key": "c9aafe3205451c881250",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:10408423": {
+  "checked": "2026-12-12",
+  "key": "2b04e9cfa75a779d1700",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:10431684": {
+  "checked": "2026-12-12",
+  "key": "1e93bfa6daa266a8e906",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:10445658": {
+  "checked": "2026-12-12",
+  "key": "a3163cf3fdc1c47883de",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:10446740": {
+  "checked": "2026-12-12",
+  "key": "adf4d10c13d6372274d5",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:10560894": {
+  "checked": "2026-12-12",
+  "key": "3b52edd713686a8d4a04",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:10584770": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:10626096": {
+  "checked": "2026-12-12",
+  "key": "c2ca2e2d8ca255fad525",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:10647977": {
+  "checked": "2026-12-12",
+  "key": "5fd169cf95ce87d5553a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:10665635": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:10665636": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:10671393": {
+  "checked": "2026-12-12",
+  "key": "58d3952916140649c632",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:10701478": {
+  "checked": "2026-12-12",
+  "key": "17fa09d8f534e0a4f840",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:10742880": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:10760378": {
+  "checked": "2026-12-12",
+  "key": "d2c77b1df3efd4968cb2",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:10784488": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:10813082": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:10815649": {
+  "checked": "2026-12-12",
+  "key": "a5d2fda84bea3acddc05",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:10830148": {
+  "checked": "2026-12-12",
+  "key": "1936de04637323c40778",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:10847310": {
+  "checked": "2026-12-12",
+  "key": "016664f669d7e217178a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:10993131": {
+  "checked": "2026-12-12",
+  "key": "0781eec73956f0a60970",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:11111311": {
+  "checked": "2026-12-12",
+  "key": "726176c8ce6954eeda8a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:11219477": {
+  "checked": "2026-12-12",
+  "key": "313be0d1ef22a0864b89",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:11229449": {
+  "checked": "2026-12-12",
+  "key": "0eb59c6d0824a9f39429",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:11229451": {
+  "checked": "2026-12-12",
+  "key": "169f4547d98c8afaf0c1",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:11280093": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:11281983": {
+  "checked": "2026-12-12",
+  "key": "82ac8fc54b878e4fe1c0",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:11305705": {
+  "checked": "2026-12-12",
+  "key": "bf6014fcc5fc4b8774c2",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:11420570": {
+  "checked": "2026-12-12",
+  "key": "9f29333faa5c2bbd9c53",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:11488359": {
+  "checked": "2026-12-12",
+  "key": "fb79c3583b4572a9ee35",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:11824487": {
+  "checked": "2026-12-12",
+  "key": "d8d43ebbf321120c78d8",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:11874223": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:11886692": {
+  "checked": "2026-12-12",
+  "key": "3d6a37f099f31d93b03f",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:11897751": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:12000211": {
+  "checked": "2026-12-12",
+  "key": "eada309a86bc65b9c574",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:12073168": {
+  "checked": "2026-12-12",
+  "key": "4c90c5c0557a52749ec9",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:12135539": {
+  "checked": "2026-12-12",
+  "key": "5936de935f86a24614ba",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:12243609": {
+  "checked": "2026-12-12",
+  "key": "df555ef499d54fde76dd",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:12355680": {
+  "checked": "2026-12-12",
+  "key": "99003282b1d15f964ce3",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:12385082": {
+  "checked": "2026-12-12",
+  "key": "699b17dcada2b0e3b5a5",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:12404672": {
+  "checked": "2026-12-12",
+  "key": "98eaba85d55493718d0a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:12409684": {
+  "checked": "2026-12-12",
+  "key": "fdc34b3119cca5d21db9",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:12503977": {
+  "checked": "2026-12-12",
+  "key": "fb7b955629b96aaeb697",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:12585563": {
+  "checked": "2026-12-12",
+  "key": "257879db6f48a4fd25b9",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:12585567": {
+  "checked": "2026-12-12",
+  "key": "b74beb24c759e6502971",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:12595814": {
+  "checked": "2026-12-12",
+  "key": "195e968f96a4688a1a66",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:12681083": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:12766932": {
+  "checked": "2026-12-12",
+  "key": "bb65a2237a4b9577be82",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:12801428": {
+  "checked": "2026-12-12",
+  "key": "8559756ce96db5fe27af",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:12832947": {
+  "checked": "2026-12-12",
+  "key": "f33e0617ed5f6399e99e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:12876963": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:12949690": {
+  "checked": "2026-12-12",
+  "key": "cf0eeba63a84a8a0ed14",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:12954039": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:12971811": {
+  "checked": "2026-12-12",
+  "key": "f7488611eca1d133d990",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:1349651": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:1362589": {
+  "checked": "2026-12-12",
+  "key": "bbeaf14efe88e26de626",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:14601579": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:14640925": {
+  "checked": "2026-12-12",
+  "key": "83d3902499d94255a1ec",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:14660288": {
+  "checked": "2026-12-12",
+  "key": "81fc29363861f51edf28",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:14702134": {
+  "checked": "2026-12-12",
+  "key": "082b9f6bc96a09388996",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:14742097": {
+  "checked": "2026-12-12",
+  "key": "3656c5032fad7a37128d",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:14744170": {
+  "checked": "2026-12-12",
+  "key": "8e4ac1a7f3871d44c8ac",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:15014670": {
+  "checked": "2026-12-12",
+  "key": "c5b8931c49a3c7d7a563",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:15018922": {
+  "checked": "2026-12-12",
+  "key": "adee8cf100599e61a030",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:15107659": {
+  "checked": "2026-12-12",
+  "key": "27f39b0d099cb01137d4",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:15322407": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:15322410": {
+  "checked": "2026-12-12",
+  "key": "796b8d5411ab991eb431",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:15495050": {
+  "checked": "2026-12-12",
+  "key": "c34bfb31c183962e189b",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:15503738": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:15589385": {
+  "checked": "2026-12-12",
+  "key": "db09dfc7c9a84b996f9b",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:15602104": {
+  "checked": "2026-12-12",
+  "key": "9b41565bf222a2b597ad",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:15669896": {
+  "checked": "2026-12-12",
+  "key": "bc00b30965e3f3871b83",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:15672600": {
+  "checked": "2026-12-12",
+  "key": "2961854ab35245d0f859",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:15814076": {
+  "checked": "2026-12-12",
+  "key": "459255ed1c0c3d45908a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:15913872": {
+  "checked": "2026-12-12",
+  "key": "b0cb68a9cdadd930a4b2",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:15960560": {
+  "checked": "2026-12-12",
+  "key": "e9aba91afb703291e9ad",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:15990510": {
+  "checked": "2026-12-12",
+  "key": "9540035fd90fe924387f",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:16013899": {
+  "checked": "2026-12-12",
+  "key": "992641a8ec5c568538f5",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:16020143": {
+  "checked": "2026-12-12",
+  "key": "91a0c0fd273386604cf9",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:16027765": {
+  "checked": "2026-12-12",
+  "key": "c493819a639d4d674b55",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:16086629": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:16106478": {
+  "checked": "2026-12-12",
+  "key": "e340dc1be0cb4aaad803",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:16162361": {
+  "checked": "2026-12-12",
+  "key": "e80a73827acd055b69c9",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:16165100": {
+  "checked": "2026-12-12",
+  "key": "793e6cc006893f906cc4",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:16192844": {
+  "checked": "2026-12-12",
+  "key": "bffd13ac942517984d7f",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:16240977": {
+  "checked": "2026-12-12",
+  "key": "a4a97f8d318ee87d1c93",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:16298106": {
+  "checked": "2026-12-12",
+  "key": "c530272cf428a44b9834",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:16490023": {
+  "checked": "2026-12-12",
+  "key": "bbccf9f1660f00b1a8ea",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:16490037": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:16566614": {
+  "checked": "2026-12-12",
+  "key": "3ca03e34e8fba61c5250",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:16595040": {
+  "checked": "2026-12-12",
+  "key": "4af6a5da2b1cdf3ccba6",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:16629348": {
+  "checked": "2026-12-12",
+  "key": "4aaa74e87b33315152eb",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:16636635": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:16709553": {
+  "checked": "2026-12-12",
+  "key": "7cda7dc8a19d4b3bb446",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:1672523": {
+  "checked": "2026-12-12",
+  "key": "6f1007c9d7899e1f35cc",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:16848675": {
+  "checked": "2026-12-12",
+  "key": "80a2ed2cbc9a6f1d3f70",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:16871135": {
+  "checked": "2026-12-12",
+  "key": "5b610bd417b0c25b7f29",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:16871270": {
+  "checked": "2026-12-12",
+  "key": "c4e5acfdb719831c0bcf",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:1687486": {
+  "checked": "2026-12-12",
+  "key": "e0c08ff21c38ea1086a0",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:16946173": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:16953246": {
+  "checked": "2026-12-12",
+  "key": "537adf828a675a7fd556",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:17094922": {
+  "checked": "2026-12-12",
+  "key": "791ac754fd0ef463f61a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:17107261": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:17143162": {
+  "checked": "2026-12-12",
+  "key": "c49b7ee56a4adc881309",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:17253492": {
+  "checked": "2026-12-12",
+  "key": "cb619908d6811c21a14b",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:17262163": {
+  "checked": "2026-12-12",
+  "key": "0b807bbe9e1122c6360a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:17453658": {
+  "checked": "2026-12-12",
+  "key": "6626fe35d408329e7e5e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:17474807": {
+  "checked": "2026-12-12",
+  "key": "00ee8985997481dfb85f",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:1753492": {
+  "checked": "2026-12-12",
+  "key": "35c544b06dc76f244f43",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:17627739": {
+  "checked": "2026-12-12",
+  "key": "d6ae6cf5189d59e85221",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:17715211": {
+  "checked": "2026-12-12",
+  "key": "13ec2d3be6354b3dc408",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:17874315": {
+  "checked": "2026-12-12",
+  "key": "59c22c838b51838d2924",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:17874347": {
+  "checked": "2026-12-12",
+  "key": "38ccede84721e1e17a02",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:18052582": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:18173768": {
+  "checked": "2026-12-12",
+  "key": "1a0903ba23a2b71c49d0",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:18278806": {
+  "checked": "2026-12-12",
+  "key": "ea0a5986892882bc57b3",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:18389091": {
+  "checked": "2026-12-12",
+  "key": "9cfe865415e5218ef369",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:18391559": {
+  "checked": "2026-12-12",
+  "key": "5ba1945e5bfafb017d83",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:18465372": {
+  "checked": "2026-12-12",
+  "key": "8cef16c194f33c8166d9",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:18466271": {
+  "checked": "2026-12-12",
+  "key": "23c680639afc1049b1ca",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:18480691": {
+  "checked": "2026-12-12",
+  "key": "92c91bdd533b3ff66d93",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:18626269": {
+  "checked": "2026-12-12",
+  "key": "435e6b269d82dbc618cc",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:18647982": {
+  "checked": "2026-12-12",
+  "key": "16b1a9730d94d187ac8b",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:18801111": {
+  "checked": "2026-12-12",
+  "key": "e12588cbffeb5ea09525",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:18833436": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:18978492": {
+  "checked": "2026-12-12",
+  "key": "1d9e2a95cfcd5d5e7c9f",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:19033581": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:19033582": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:19103903": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:19157098": {
+  "checked": "2026-12-12",
+  "key": "4165fca1d8e16745a7ad",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:19204908": {
+  "checked": "2026-12-12",
+  "key": "b698c44aa1adffe08b5a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:19329551": {
+  "checked": "2026-12-12",
+  "key": "a0f0ee568c22b6efc129",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:19435548": {
+  "checked": "2026-12-12",
+  "key": "7cc393add9e801f78269",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:19440080": {
+  "checked": "2026-12-12",
+  "key": "f8fd4844c689b23ba44b",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:19473282": {
+  "checked": "2026-12-12",
+  "key": "17dad310e23367bfc28c",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:19512961": {
+  "checked": "2026-12-12",
+  "key": "4851edaadbc41e84e938",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:19573505": {
+  "checked": "2026-12-12",
+  "key": "50292e591db9239230e5",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:1968768": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:1979045": {
+  "checked": "2026-12-12",
+  "key": "d2b47412710f35ada646",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:1979500": {
+  "checked": "2026-12-12",
+  "key": "cb3515ac0c3d1346c4dd",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:1979658": {
+  "checked": "2026-12-12",
+  "key": "e62d361094a42cb3ce17",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:1979705": {
+  "checked": "2026-12-12",
+  "key": "c7d90c662d7cec87f1bd",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:1980934": {
+  "checked": "2026-12-12",
+  "key": "28d3ff582fed83414c4c",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:20080928": {
+  "checked": "2026-12-12",
+  "key": "127c5a99adfbf96d197b",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:20192279": {
+  "checked": "2026-12-12",
+  "key": "ddd67fed0dfca33155b0",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:20214720": {
+  "checked": "2026-12-12",
+  "key": "6e65ed4a27bc1152ae0c",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:20220721": {
+  "checked": "2026-12-12",
+  "key": "d90f603c319dc67e5cd9",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:20381875": {
+  "checked": "2026-12-12",
+  "key": "7715111958a412b53438",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:20396434": {
+  "checked": "2026-12-12",
+  "key": "25629d9770b74f25bee2",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:20646181": {
+  "checked": "2026-12-12",
+  "key": "cd8c8281a2e86e040c68",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:20874703": {
+  "checked": "2026-12-12",
+  "key": "01cec0e58d3b59f667c2",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:20887583": {
+  "checked": "2026-12-12",
+  "key": "a2c3ae6424f9faa47a90",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:21316088": {
+  "checked": "2026-12-12",
+  "key": "03378d1ddbe339c3b124",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:21398094": {
+  "checked": "2026-12-12",
+  "key": "af0c997343ae170f2294",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:21418145": {
+  "checked": "2026-12-12",
+  "key": "b3062a0fc264a316b266",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:21519907": {
+  "checked": "2026-12-12",
+  "key": "3e9240b5d59c605bb2a6",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:21544071": {
+  "checked": "2026-12-12",
+  "key": "42275e8e85ec8aaee8be",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:21694618": {
+  "checked": "2026-12-12",
+  "key": "973277ed096057095bb8",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:21701626": {
+  "checked": "2026-12-12",
+  "key": "334de34187599d0af54d",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:21762384": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:21772780": {
+  "checked": "2026-12-12",
+  "key": "7ed12394bc9c1d2aa04d",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:21835598": {
+  "checked": "2026-12-12",
+  "key": "dd4c1428dc7943d34cbe",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:21845006": {
+  "checked": "2026-12-12",
+  "key": "d9d380ee56c1bc00a55c",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:22102540": {
+  "checked": "2026-12-12",
+  "key": "6816ba228f8718d7599a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:22121855": {
+  "checked": "2026-12-12",
+  "key": "51f78653430e38e44bf9",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:22121997": {
+  "checked": "2026-12-12",
+  "key": "1fd22c12a473a6486255",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:22372025": {
+  "checked": "2026-12-12",
+  "key": "549bfd925b641f413500",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:22407277": {
+  "checked": "2026-12-12",
+  "key": "860c2cf733ac82fe084f",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:22429396": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:22466675": {
+  "checked": "2026-12-12",
+  "key": "3ece7c35611427e0ce08",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:22514604": {
+  "checked": "2026-12-12",
+  "key": "a2c977345e2c60b9e576",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:22515703": {
+  "checked": "2026-12-12",
+  "key": "79169fca8f1464717c9e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:22533871": {
+  "checked": "2026-12-12",
+  "key": "ba1efe1db3a87a9f825a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:22534499": {
+  "checked": "2026-12-12",
+  "key": "87b902fc95f2eabf9ade",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:22612784": {
+  "checked": "2026-12-12",
+  "key": "c16e0fcf94c080c95887",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:22789024": {
+  "checked": "2026-12-12",
+  "key": "7db28cbaf93178c4787a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:22835821": {
+  "checked": "2026-12-12",
+  "key": "5929e492f04b206d4e08",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:22905811": {
+  "checked": "2026-12-12",
+  "key": "6490e3f76e3a4b257454",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:22939118": {
+  "checked": "2026-12-12",
+  "key": "95c95bca2b79d5b70265",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:2295587": {
+  "checked": "2026-12-12",
+  "key": "db2605e7517eb5ea9546",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:2295589": {
+  "checked": "2026-12-12",
+  "key": "b677de2ae15bd3e9952f",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:23115503": {
+  "checked": "2026-12-12",
+  "key": "49a84b13362ad8bd3c54",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:23152218": {
+  "checked": "2026-12-12",
+  "key": "c6118b7be97a52fcf0ec",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:23252878": {
+  "checked": "2026-12-12",
+  "key": "fbba8da508531062784a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:2325687": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:23376864": {
+  "checked": "2026-12-12",
+  "key": "51c1e4c463733031c607",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:23421328": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:23431429": {
+  "checked": "2026-12-12",
+  "key": "91ce740b29be571c1325",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:23538970": {
+  "checked": "2026-12-12",
+  "key": "82b9406d6c5e32d70974",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:23592073": {
+  "checked": "2026-12-12",
+  "key": "0b0b65da494d0fecd8b8",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:23596605": {
+  "checked": "2026-12-12",
+  "key": "82d713a735e7591107cb",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:23639184": {
+  "checked": "2026-12-12",
+  "key": "f901912d6f96e2b836ad",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:23686043": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:23728643": {
+  "checked": "2026-12-12",
+  "key": "a467f0961e135f64bee7",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:23728950": {
+  "checked": "2026-12-12",
+  "key": "023c0385e5c9ab6d8dfb",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:23763349": {
+  "checked": "2026-12-12",
+  "key": "5cd4dc36b84747a490c0",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:23768246": {
+  "checked": "2026-12-12",
+  "key": "23bdfcff425366f93fcf",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:23890183": {
+  "checked": "2026-12-12",
+  "key": "cade5ca1e04c91d218a6",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:23972007": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:24005532": {
+  "checked": "2026-12-12",
+  "key": "a842392770a704bf860e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:24082814": {
+  "checked": "2026-12-12",
+  "key": "ee99040cd0bb785eb3a6",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:24128918": {
+  "checked": "2026-12-12",
+  "key": "93b435463493decb7bff",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:24222012": {
+  "checked": "2026-12-12",
+  "key": "ab673de1210dfd56212e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:24239785": {
+  "checked": "2026-12-12",
+  "key": "afee52f3535a013baf0b",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:24295631": {
+  "checked": "2026-12-12",
+  "key": "47654f2a42c2279ebaa6",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:24333547": {
+  "checked": "2026-12-12",
+  "key": "8821108cba9b70a50153",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:24341301": {
+  "checked": "2026-12-12",
+  "key": "b653aa4a50857b622de1",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:24379512": {
+  "checked": "2026-12-12",
+  "key": "5501287f2d0b0373c65e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:24474992": {
+  "checked": "2026-12-12",
+  "key": "b6784527ecaad95f468d",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:24587934": {
+  "checked": "2026-12-12",
+  "key": "addc55dd7b2f0ad86a78",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:24717976": {
+  "checked": "2026-12-12",
+  "key": "1ae245f6dcf9ec55205a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:24838589": {
+  "checked": "2026-12-12",
+  "key": "f0ba79b397f9af8e8af4",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:24855036": {
+  "checked": "2026-12-12",
+  "key": "172520238ac271ec0dfd",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:24902508": {
+  "checked": "2026-12-12",
+  "key": "441535b6c55f04867aca",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:24927307": {
+  "checked": "2026-12-12",
+  "key": "f008b5575c91d152c06e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:24928450": {
+  "checked": "2026-12-12",
+  "key": "521d4c46c57433122f26",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:24959691": {
+  "checked": "2026-12-12",
+  "key": "3c6b65700401649c25b1",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:24992086": {
+  "checked": "2026-12-12",
+  "key": "cd1aff3185687baa70a2",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:25145538": {
+  "checked": "2026-12-12",
+  "key": "a2e77b6f1fa917fbc3fc",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:25148932": {
+  "checked": "2026-12-12",
+  "key": "e7121fe8e0ac43263dc2",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:25229565": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:25268732": {
+  "checked": "2026-12-12",
+  "key": "0a9835d64f319455411a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:25335956": {
+  "checked": "2026-12-12",
+  "key": "983f394f6de544693c7d",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:25405774": {
+  "checked": "2026-12-12",
+  "key": "59e9ae4a7dea34d2ed92",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:25460030": {
+  "checked": "2026-12-12",
+  "key": "58d3284d6154a2b29976",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:25467077": {
+  "checked": "2026-12-12",
+  "key": "12f7ff6106c3dc1ffa6a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:25483212": {
+  "checked": "2026-12-12",
+  "key": "361a12574bd09a3bb7ad",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:25575488": {
+  "checked": "2026-12-12",
+  "key": "051fca866bec494e5954",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:25584139": {
+  "checked": "2026-12-12",
+  "key": "fe2531e1e6131490c76e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:25619161": {
+  "checked": "2026-12-12",
+  "key": "1862986c0e117d70e585",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:25627832": {
+  "checked": "2026-12-12",
+  "key": "35f0206af8b856609d58",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:2564626": {
+  "checked": "2026-12-12",
+  "key": "bf4d4026d99cdda5b026",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:2567492": {
+  "checked": "2026-12-12",
+  "key": "f3a92b69493cb1b90dfd",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:25721311": {
+  "checked": "2026-12-12",
+  "key": "3f66a296a06341d297e5",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:25815755": {
+  "checked": "2026-12-12",
+  "key": "e4cec3ad7f16fad84b90",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:25834441": {
+  "checked": "2026-12-12",
+  "key": "30e6463b58a954925b6c",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:25841603": {
+  "checked": "2026-12-12",
+  "key": "c4351e0b4d0e681c01d7",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:25871957": {
+  "checked": "2026-12-12",
+  "key": "9f7ed022c1315eaa386d",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:25954318": {
+  "checked": "2026-12-12",
+  "key": "ff2e3e85647436f9aa2a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:26003261": {
+  "checked": "2026-12-12",
+  "key": "06474325acd10d996908",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:26098128": {
+  "checked": "2026-12-12",
+  "key": "0d1da19ba79a35609ebc",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:26133534": {
+  "checked": "2026-12-12",
+  "key": "020ae5760b6b39724d9f",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:26185449": {
+  "checked": "2026-12-12",
+  "key": "820fcb746f83f9eb417d",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:26274043": {
+  "checked": "2026-12-12",
+  "key": "4f951010471a14eb4e57",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:26331383": {
+  "checked": "2026-12-12",
+  "key": "3d1cb1eff626d2574777",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:26440559": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:26569417": {
+  "checked": "2026-12-12",
+  "key": "b66dd8863c7234835de3",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:26575433": {
+  "checked": "2026-12-12",
+  "key": "92fa599837eae5d377cc",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:26744632": {
+  "checked": "2026-12-12",
+  "key": "eb6ab0cf7d323a32bd81",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:26758283": {
+  "checked": "2026-12-12",
+  "key": "c370a5557d333a31359b",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:26763726": {
+  "checked": "2026-12-12",
+  "key": "f4507c5c464653f07481",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:26768685": {
+  "checked": "2026-12-12",
+  "key": "60977fa365f94af35fe5",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:26868914": {
+  "checked": "2026-12-12",
+  "key": "a50ada63174fb0d883b0",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:27176752": {
+  "checked": "2026-12-12",
+  "key": "2df3a54f7dc529673b99",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:27298504": {
+  "checked": "2026-12-12",
+  "key": "7942b95e51715de808a7",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:27514298": {
+  "checked": "2026-12-12",
+  "key": "ec634733c42fae25a376",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:27570347": {
+  "checked": "2026-12-12",
+  "key": "f16ad98fb50562b83f47",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:27644029": {
+  "checked": "2026-12-12",
+  "key": "48091ac03606e4c52625",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:27662439": {
+  "checked": "2026-12-12",
+  "key": "d3b98630aa6b85ec9acd",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:27672412": {
+  "checked": "2026-12-12",
+  "key": "23486b8b1d2ab25b36fb",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:27701952": {
+  "checked": "2026-12-12",
+  "key": "aff2c2d12471d230ab60",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:27784541": {
+  "checked": "2026-12-12",
+  "key": "dee88877e22ebe58ede8",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:28024997": {
+  "checked": "2026-12-12",
+  "key": "5656a70ad755a60d4647",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:28161756": {
+  "checked": "2026-12-12",
+  "key": "86b6fe664249529adefb",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:28222425": {
+  "checked": "2026-12-12",
+  "key": "f01aa07ff9a6a1d1fc7f",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:28289563": {
+  "checked": "2026-12-12",
+  "key": "c4f41ecaee96b87c712e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:28408350": {
+  "checked": "2026-12-12",
+  "key": "659cfcf4bc0a91e5b5c5",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:28583166": {
+  "checked": "2026-12-12",
+  "key": "2887c6aace1bdbb6bbca",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:2858474": {
+  "checked": "2026-12-12",
+  "key": "4d31caeaca54ccf71e1c",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:28586448": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:28586449": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:2860666": {
+  "checked": "2026-12-12",
+  "key": "4808dc5b3b0c5975fcae",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:2864031": {
+  "checked": "2026-12-12",
+  "key": "63ade044a06c43866840",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:28642048": {
+  "checked": "2026-12-12",
+  "key": "9aa14bdcc270e38937fb",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:28663124": {
+  "checked": "2026-12-12",
+  "key": "123b9ad032e79c4a03d2",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:2869062": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:28778697": {
+  "checked": "2026-12-12",
+  "key": "677ecc98cb10016c4891",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:2886062": {
+  "checked": "2026-12-12",
+  "key": "acac62b922869f779e8a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:2895467": {
+  "checked": "2026-12-12",
+  "key": "a4a6bed7e9157de70ab3",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:2897825": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:2903141": {
+  "checked": "2026-12-12",
+  "key": "d6a4af56a830e5063643",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:2905362": {
+  "checked": "2026-12-12",
+  "key": "b8f9b32d07331fe5bdb5",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:2905648": {
+  "checked": "2026-12-12",
+  "key": "366c661892159140fcc5",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:29318957": {
+  "checked": "2026-12-12",
+  "key": "8c2a18e5d71b9560471e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:29344340": {
+  "checked": "2026-12-12",
+  "key": "a9efa9fdd8b107c29222",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:29352532": {
+  "checked": "2026-12-12",
+  "key": "49aaceafd05932253de5",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:29433810": {
+  "checked": "2026-12-12",
+  "key": "4cc0a00cab2d3bff255f",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:29463440": {
+  "checked": "2026-12-12",
+  "key": "ad8d4e512506bfd6c87b",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:29624646": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:29649948": {
+  "checked": "2026-12-12",
+  "key": "6a3a22a44ff696e7b5d2",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:29674777": {
+  "checked": "2026-12-12",
+  "key": "e37fab282309ae94d369",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:29675596": {
+  "checked": "2026-12-12",
+  "key": "59055cd1a1cdb85dfa84",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:29733030": {
+  "checked": "2026-12-12",
+  "key": "dd513e56fb080581d476",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:29758951": {
+  "checked": "2026-12-12",
+  "key": "70558643c8098322aa0b",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:29909472": {
+  "checked": "2026-12-12",
+  "key": "d6bae3cec2a6fd8c0c8c",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:29949052": {
+  "checked": "2026-12-12",
+  "key": "3bf56ac133acb4699236",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:29955469": {
+  "checked": "2026-12-12",
+  "key": "51a00156d11f411f0865",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:29971200": {
+  "checked": "2026-12-12",
+  "key": "fa15e5f608690936bfa4",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:30528171": {
+  "checked": "2026-12-12",
+  "key": "e34eeaa873c6b070b57f",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:30640584": {
+  "checked": "2026-12-12",
+  "key": "cd0aa48ae1172aa95d12",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:30651009": {
+  "checked": "2026-12-12",
+  "key": "02176a5c152804648cb4",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:30678046": {
+  "checked": "2026-12-12",
+  "key": "9621c341afd903709690",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:30783332": {
+  "checked": "2026-12-12",
+  "key": "2a314e94ae82c4527ef2",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:30790204": {
+  "checked": "2026-12-12",
+  "key": "8f7614cd3139ddfa5478",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:30862199": {
+  "checked": "2026-12-12",
+  "key": "3270bc4dc8efca502641",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:30888217": {
+  "checked": "2026-12-12",
+  "key": "3126565514eebd538838",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:30897009": {
+  "checked": "2026-12-12",
+  "key": "ad34493f70b2a0eb0450",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:31010445": {
+  "checked": "2026-12-12",
+  "key": "af2051a28ed3aa47cd2d",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:31272082": {
+  "checked": "2026-12-12",
+  "key": "a05d94780a5614c23bb4",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:31399423": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:31405765": {
+  "checked": "2026-12-12",
+  "key": "55f42a6c07d3b37a2f41",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:31450514": {
+  "checked": "2026-12-12",
+  "key": "a6011157bbd890bafac4",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:31537609": {
+  "checked": "2026-12-12",
+  "key": "29438bd23fbcccaff9bb",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:31538095": {
+  "checked": "2026-12-12",
+  "key": "496cd88552f920f042e7",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:31543091": {
+  "checked": "2026-12-12",
+  "key": "807cc02f1a55ed646a7b",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:31559258": {
+  "checked": "2026-12-12",
+  "key": "b11dfb9517834208a688",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:31585803": {
+  "checked": "2026-12-12",
+  "key": "ee408bb8bf7592fb4f53",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:31588045": {
+  "checked": "2026-12-12",
+  "key": "b662cf23d63d6180dc1d",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:31591339": {
+  "checked": "2026-12-12",
+  "key": "ab18b9e8cb4bbe99958b",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:31736582": {
+  "checked": "2026-12-12",
+  "key": "cbcb0bf701ba811b5c36",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:31879463": {
+  "checked": "2026-12-12",
+  "key": "b2fdf739e6e4edd4e8ac",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:31935720": {
+  "checked": "2026-12-12",
+  "key": "80c67b9b5778bf0a9e2e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:31982896": {
+  "checked": "2026-12-12",
+  "key": "bd3f3f3faf527124e05d",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:32033719": {
+  "checked": "2026-12-12",
+  "key": "9b2707cca8201849b1fd",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:32033721": {
+  "checked": "2026-12-12",
+  "key": "700c22b02f967e4b7efe",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:32107204": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:32172535": {
+  "checked": "2026-12-12",
+  "key": "5a9c4f2f0adf744f1121",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:32235609": {
+  "checked": "2026-12-12",
+  "key": "90ef5eac431730cd6f6a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:32236977": {
+  "checked": "2026-12-12",
+  "key": "7d29a552804948e11b1b",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:32259826": {
+  "checked": "2026-12-12",
+  "key": "166e953b587353f592de",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:32296313": {
+  "checked": "2026-12-12",
+  "key": "85979de7f7051dfc9945",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:32317131": {
+  "checked": "2026-12-12",
+  "key": "40d4f0fa99b783ec4098",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:32368066": {
+  "checked": "2026-12-12",
+  "key": "d93bc185e7602d765e62",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:32435662": {
+  "checked": "2026-12-12",
+  "key": "e0f9baa358a72660417e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:32586203": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:32596745": {
+  "checked": "2026-12-12",
+  "key": "a6f1bed085ba5bcef6c1",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:32676403": {
+  "checked": "2026-12-12",
+  "key": "3e605d25bf5aea71abd5",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:32683404": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:32790610": {
+  "checked": "2026-12-12",
+  "key": "1fd74282811a84efd76c",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:32951160": {
+  "checked": "2026-12-12",
+  "key": "240188482a0125bb90a3",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:33186128": {
+  "checked": "2026-12-12",
+  "key": "f6f699140cab98f8b8d0",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:33224471": {
+  "checked": "2026-12-12",
+  "key": "ed5773387df85a94ed6b",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:33467621": {
+  "checked": "2026-12-12",
+  "key": "f3012a5aafaed876b783",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:33489088": {
+  "checked": "2026-12-12",
+  "key": "eeb03c5e6642f9fac005",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:33579876": {
+  "checked": "2026-12-12",
+  "key": "0cd03a5e6683c5cf1fef",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:33722475": {
+  "checked": "2026-12-12",
+  "key": "b8bde829be37998a0d06",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:33796265": {
+  "checked": "2026-12-12",
+  "key": "6cb02e6411cef266f27f",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:33834409": {
+  "checked": "2026-12-12",
+  "key": "fd7c593bc640734ece72",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:33843553": {
+  "checked": "2026-12-12",
+  "key": "d2340eff8e96151465a5",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:33998993": {
+  "checked": "2026-12-12",
+  "key": "e3d1e60b7e62aad5732b",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:34060465": {
+  "checked": "2026-12-12",
+  "key": "8b8531abbf9b45677f3a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:34179544": {
+  "checked": "2026-12-12",
+  "key": "4080e5a822c60d682e6e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:34247957": {
+  "checked": "2026-12-12",
+  "key": "74940a9bf72f7c6dfc4c",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:34291720": {
+  "checked": "2026-12-12",
+  "key": "112dae21630806349f1c",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:34325207": {
+  "checked": "2026-12-12",
+  "key": "01d11caeb2a5fced75f8",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:34366299": {
+  "checked": "2026-12-12",
+  "key": "a527caff2f402367fb81",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:34471832": {
+  "checked": "2026-12-12",
+  "key": "4c1fe99bb2b63eda4639",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:34479019": {
+  "checked": "2026-12-12",
+  "key": "ae1665f96db4bcbb9fbc",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:34627736": {
+  "checked": "2026-12-12",
+  "key": "9d8b6583fdd741de84c6",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:34678050": {
+  "checked": "2026-12-12",
+  "key": "7c40b9b086fda7106ed8",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:34713622": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:34719438": {
+  "checked": "2026-12-12",
+  "key": "8bf0bbb1aaef944dcec3",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:34791958": {
+  "checked": "2026-12-12",
+  "key": "db464f0624d6e2a68b54",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:34861466": {
+  "checked": "2026-12-12",
+  "key": "811c1f7bb3ac4bc43cbe",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:34901189": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:34933409": {
+  "checked": "2026-12-12",
+  "key": "b408d9f91fc00c5f6406",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:34984080": {
+  "checked": "2026-12-12",
+  "key": "f6cce4e05ab17525f968",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:35190067": {
+  "checked": "2026-12-12",
+  "key": "0a54d238b539ab40cbcd",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:35255754": {
+  "checked": "2026-12-12",
+  "key": "c9c22113cce61e71ed81",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:35357339": {
+  "checked": "2026-12-12",
+  "key": "a18ab36d1907b9cce865",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:35396171": {
+  "checked": "2026-12-12",
+  "key": "366b3e6131c4dd4514f8",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:35440869": {
+  "checked": "2026-12-12",
+  "key": "f8f607460d8dbdaed535",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:35513712": {
+  "checked": "2026-12-12",
+  "key": "6f0c269f208407b89940",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:35939487": {
+  "checked": "2026-12-12",
+  "key": "3d666b99ea12b0b1bd94",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:3597813": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:35983808": {
+  "checked": "2026-12-12",
+  "key": "90be3864701a8fc51f65",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:36100687": {
+  "checked": "2026-12-12",
+  "key": "faeff259459c2260bd50",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:36135826": {
+  "checked": "2026-12-12",
+  "key": "74e10f7e9e5c58c3dbbe",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:36358917": {
+  "checked": "2026-12-12",
+  "key": "af9d2a88515cea463e74",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:36386264": {
+  "checked": "2026-12-12",
+  "key": "864b14ef4c4fd816ceb7",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:36405509": {
+  "checked": "2026-12-12",
+  "key": "b348ead998447f040757",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:36522124": {
+  "checked": "2026-12-12",
+  "key": "5ead57be1f7dc4ae3ce7",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:36898260": {
+  "checked": "2026-12-12",
+  "key": "61f3c9a4c3810014313f",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:37032761": {
+  "checked": "2026-12-12",
+  "key": "00edbf585f9f9253c5cb",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:37085865": {
+  "checked": "2026-12-12",
+  "key": "21a84a0d71baa044abf6",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:3711364": {
+  "checked": "2026-12-12",
+  "key": "9c42f5d5b5f9eb8ae178",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:37182121": {
+  "checked": "2026-12-12",
+  "key": "7332b8be5c1090bb2692",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:37184083": {
+  "checked": "2026-12-12",
+  "key": "238238c7c64546899253",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:37294623": {
+  "checked": "2026-12-12",
+  "key": "e0b23fd7b9a318d36fbb",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:37495413": {
+  "checked": "2026-12-12",
+  "key": "bba39a640fac0d94f3c2",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:37542152": {
+  "checked": "2026-12-12",
+  "key": "937f9aaa955157503300",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:37621185": {
+  "checked": "2026-12-12",
+  "key": "bf96e5c0cd615b6d666b",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:37670085": {
+  "checked": "2026-12-12",
+  "key": "df148139bc8b19448f49",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:37697052": {
+  "checked": "2026-12-12",
+  "key": "95ea57734d5890daf959",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:37763782": {
+  "checked": "2026-12-12",
+  "key": "475ad92b6cb41d9dec9c",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:37796764": {
+  "checked": "2026-12-12",
+  "key": "c48fc34504616a6241f2",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:37891766": {
+  "checked": "2026-12-12",
+  "key": "1836180292662c5a14fb",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:37941377": {
+  "checked": "2026-12-12",
+  "key": "6cc38b845af29b8b62fd",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:37993021": {
+  "checked": "2026-12-12",
+  "key": "d481da9ca3e4d31d0ea8",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:38256680": {
+  "checked": "2026-12-12",
+  "key": "697908635bae984361ef",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:38263040": {
+  "checked": "2026-12-12",
+  "key": "60b7f26f9c674434e094",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:38311476": {
+  "checked": "2026-12-12",
+  "key": "acffc0330c7a53e160c2",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:38493246": {
+  "checked": "2026-12-12",
+  "key": "f6e53d15c2e07d5138b5",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:38609544": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:38738086": {
+  "checked": "2026-12-12",
+  "key": "31dc7b0922475d38e3e6",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:38886596": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:39065677": {
+  "checked": "2026-12-12",
+  "key": "6dee43088c6764e5bcf7",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:39100123": {
+  "checked": "2026-12-12",
+  "key": "ade4b88ecc4192478723",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:39104433": {
+  "checked": "2026-12-12",
+  "key": "9c39f4f9f75dcbe4b1e7",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:39261434": {
+  "checked": "2026-12-12",
+  "key": "38569d668e958af652f3",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:39288640": {
+  "checked": "2026-12-12",
+  "key": "a2895f86e2eb2ac8b340",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:39289881": {
+  "checked": "2026-12-12",
+  "key": "d70da7322ca305659f61",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:39302425": {
+  "checked": "2026-12-12",
+  "key": "5a7e46f4f1c4fd7ee2b9",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:39431906": {
+  "checked": "2026-12-12",
+  "key": "c7cffa27e0fdc8760290",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:39495228": {
+  "checked": "2026-12-12",
+  "key": "69475601b1a6ca0ef797",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:39575839": {
+  "checked": "2026-12-12",
+  "key": "c7cb748f50abc439cf41",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:39934554": {
+  "checked": "2026-12-12",
+  "key": "1c40305c049266a74e57",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:39953145": {
+  "checked": "2026-12-12",
+  "key": "d751c53b92bc3e43996c",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:39985829": {
+  "checked": "2026-12-12",
+  "key": "b1b4b20bad1077559541",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:40014580": {
+  "checked": "2026-12-12",
+  "key": "1d9c20fd6e060e17e14d",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:40068766": {
+  "checked": "2026-12-12",
+  "key": "4132bd31f4a874d32b16",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:40082195": {
+  "checked": "2026-12-12",
+  "key": "648f08809e67f9f7f258",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:40175958": {
+  "checked": "2026-12-12",
+  "key": "d3d2e6a311e018fc5b16",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:40235557": {
+  "checked": "2026-12-12",
+  "key": "39fb9f7e6d3a576b380e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:40265261": {
+  "checked": "2026-12-12",
+  "key": "198d79896709b5f3ffae",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:40309368": {
+  "checked": "2026-12-12",
+  "key": "0acea60b03aa01249d4d",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:40348307": {
+  "checked": "2026-12-12",
+  "key": "f7725bacab24986927f6",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:40357765": {
+  "checked": "2026-12-12",
+  "key": "32187b5683aa3da6d2a5",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:40369941": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:40656082": {
+  "checked": "2026-12-12",
+  "key": "fe63c00d42562997717e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:40662444": {
+  "checked": "2026-12-12",
+  "key": "aa56a67d85091c251f68",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:40723915": {
+  "checked": "2026-12-12",
+  "key": "1fe6496bee909c9b2c04",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:40955264": {
+  "checked": "2026-12-12",
+  "key": "51e27b80f4f5d4848168",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:40978109": {
+  "checked": "2026-12-12",
+  "key": "157a8dc014ca90ec251a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:41045335": {
+  "checked": "2026-12-12",
+  "key": "d00710dd25063689e6df",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:41095519": {
+  "checked": "2026-12-12",
+  "key": "0254f60d3e098749660e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:41330881": {
+  "checked": "2026-12-12",
+  "key": "ee8c99c475c8d976dd6d",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:41445694": {
+  "checked": "2026-12-12",
+  "key": "7cbbeaf2aa7db2cec773",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:41507085": {
+  "checked": "2026-12-12",
+  "key": "a328d04990531d88abb8",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:41524216": {
+  "checked": "2026-12-12",
+  "key": "e2a9332fc6b7b499d1cb",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:41628352": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:41640943": {
+  "checked": "2026-12-12",
+  "key": "d31aa01c5998301d32f3",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:41718149": {
+  "checked": "2026-12-12",
+  "key": "292ec37d226519fbdb11",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:41761643": {
+  "checked": "2026-12-12",
+  "key": "480af9d309b98806054e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:41777478": {
+  "checked": "2026-12-12",
+  "key": "c903ed9a39caf019234e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:41806242": {
+  "checked": "2026-12-12",
+  "key": "219f6e322850b8b2221e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:41843659": {
+  "checked": "2026-12-12",
+  "key": "dcd7d78f31c4fbadf9a2",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:41865985": {
+  "checked": "2026-12-12",
+  "key": "235c7bea19c79be24155",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:41873723": {
+  "checked": "2026-12-12",
+  "key": "73c0a65d4c72d93785fd",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:41877765": {
+  "checked": "2026-12-12",
+  "key": "af64203995f1e2328534",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:41925612": {
+  "checked": "2026-12-12",
+  "key": "1c4b4b635499721aa91e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:42027367": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:42059569": {
+  "checked": "2026-12-12",
+  "key": "39981d1ba8429124b27c",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:42074750": {
+  "checked": "2026-12-12",
+  "key": "6bce4ef17b04f34325d2",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:42095477": {
+  "checked": "2026-12-12",
+  "key": "6bdb8891486c7b391c27",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:42123053": {
+  "checked": "2026-12-12",
+  "key": "75dcfdff9022b1d9452c",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:42333401": {
+  "checked": "2026-12-12",
+  "key": "c54f6d89992095e2cfef",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:42389276": {
+  "checked": "2026-12-12",
+  "key": "16f50467966647585805",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:42430418": {
+  "checked": "2026-12-12",
+  "key": "925e5ec2c6b425b322e9",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:42480246": {
+  "checked": "2026-12-12",
+  "key": "3eb70cac7324f5042745",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:42492846": {
+  "checked": "2026-12-12",
+  "key": "930b983a45820c77daea",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:42547120": {
+  "checked": "2026-12-12",
+  "key": "bed55dbaef8747ed9863",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:42595701": {
+  "checked": "2026-12-12",
+  "key": "c027e8198c52d95e37b3",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:42601961": {
+  "checked": "2026-12-12",
+  "key": "c20aa84d27d3f43b18cc",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:42605334": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:42628582": {
+  "checked": "2026-12-12",
+  "key": "5c701ff561de98fc296d",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:42684852": {
+  "checked": "2026-12-12",
+  "key": "5cb8cfd3fd643128d47a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:42757639": {
+  "checked": "2026-12-12",
+  "key": "3d21edba117783112948",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:42821255": {
+  "checked": "2026-12-12",
+  "key": "d68a92d8dffde4757982",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:42843655": {
+  "checked": "2026-12-12",
+  "key": "9cf4e7bdd2cc7e2381c1",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:42869998": {
+  "checked": "2026-12-12",
+  "key": "54f1dd27fed64f2a5a0d",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:6133619": {
+  "checked": "2026-12-12",
+  "key": "0d71d430e101146542de",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:6139366": {
+  "checked": "2026-12-12",
+  "key": "23c57a3f79767cbbe6c9",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:6139392": {
+  "checked": "2026-12-12",
+  "key": "ed7acb2bacefe2808dcc",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:6147888": {
+  "checked": "2026-12-12",
+  "key": "733c0cbc7c7ab6e14e5b",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:6516892": {
+  "checked": "2026-12-12",
+  "key": "32246c7bb04bc9cad3e7",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:6858776": {
+  "checked": "2026-12-12",
+  "key": "131d714832c85528941b",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:7481575": {
+  "checked": "2026-12-12",
+  "key": "a0949723d06e2a61bd49",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:7565144": {
+  "checked": "2026-12-12",
+  "key": "16e3b3f855dca6339f5e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:7573593": {
+  "checked": "2026-12-12",
+  "key": "60eec677d5a5509558c4",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:7591493": {
+  "checked": "2026-12-12",
+  "key": "af2386b005c05e8b028b",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:7626967": {
+  "checked": "2026-12-12",
+  "key": "fda21b8772dfeb9c9660",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:7862817": {
+  "checked": "2026-12-12",
+  "key": "70722710650bdaa0e4ba",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:7929021": {
+  "checked": "2026-12-12",
+  "key": "48a02237ae2e97990f7c",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:7951639": {
+  "checked": "2026-12-12",
+  "key": "dae1dfcf4f2ef2ee510a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:7969969": {
+  "checked": "2026-12-12",
+  "key": "46e8507d8b80888f9a10",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:8094600": {
+  "checked": "2026-12-12",
+  "key": "8b1ddd422e12e92b88af",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:8100184": {
+  "checked": "2026-12-12",
+  "key": "7c790a42eaf44c0a42ce",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:8105819": {
+  "checked": "2026-12-12",
+  "key": "b81c8f5b0e9378943b88",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:8195459": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:8450998": {
+  "checked": "2026-12-12",
+  "key": "ba0619275441b3d9e6a1",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:8721893": {
+  "checked": "2026-12-12",
+  "key": "72a7d8d14709695cf5f8",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:8749999": {
+  "checked": "2026-12-12",
+  "key": "d3f870a2aaa747f934f1",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:8831862": {
+  "checked": "2026-12-12",
+  "key": "88e2dff494fbcf276e13",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:9011126": {
+  "checked": "2026-12-12",
+  "key": "c6620a05e7951c050a3f",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:9018655": {
+  "checked": "2026-12-12",
+  "key": "24aff37fe97278ec6aa0",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:9046378": {
+  "checked": "2026-12-12",
+  "key": "85eaeefed4b852fcf9e6",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:9097897": {
+  "checked": "2026-12-12",
+  "key": "3130e2d45ba96569b74b",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:9292833": {
+  "checked": "2026-12-12",
+  "key": "b5f660bdac6e0e89ab84",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:9316700": {
+  "checked": "2026-12-12",
+  "key": "7b38e56adf81dfc46764",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:9384940": {
+  "checked": "2026-12-12",
+  "key": "4bcfb52f204531fc457e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:9400068": {
+  "checked": "2026-12-12",
+  "key": "985ce8efcf8be3e46760",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:9493488": {
+  "checked": "2026-12-12",
+  "key": "3e4d9e91c6edb460e1be",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:9511948": {
+  "checked": "2026-12-12",
+  "key": "79069c202fb8c4fcb88e",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:9554321": {
+  "checked": "2026-12-12",
+  "key": "fc1c72c0965ea78e0059",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:9611693": {
+  "checked": "2026-12-12",
+  "key": "4b3ec53e8f6f1c84cb6a",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:9690978": {
+  "checked": "2026-12-12",
+  "key": "a6f25a433e7cd6380acf",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:9817955": {
+  "checked": "2026-12-12",
+  "key": "549646be65903fd8b402",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:9825088": {
+  "checked": "2026-12-12",
+  "key": "3b8f4cd0bfbce781f51b",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:9827620": {
+  "checked": "2026-12-12",
+  "key": "3c7818f3bd21f15b59c6",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:9883021": {
+  "checked": "2026-12-12",
+  "key": "e3b0c44298fc1c149afb",
+  "registry": "PubMed",
+  "status": "title_only"
+ },
+ "PMID:9931578": {
+  "checked": "2026-12-12",
+  "key": "50594ef08259339c75a0",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PMID:9934946": {
+  "checked": "2026-12-12",
+  "key": "1f731a826984cb809ede",
+  "registry": "PubMed",
+  "status": "verified"
+ },
+ "PPR:PPR1070410": {
+  "checked": "2026-12-12",
+  "key": "10c97c957417b2727162",
+  "registry": "Europe PMC",
+  "status": "verified"
+ },
+ "PPR:PPR1110059": {
+  "checked": "2026-12-12",
+  "key": "b6223c76490dcbc1b395",
+  "registry": "Europe PMC",
+  "status": "verified"
+ },
+ "PPR:PPR1139213": {
+  "checked": "2026-12-12",
+  "key": "af8048dc4603bf7f3dfa",
+  "registry": "Europe PMC",
+  "status": "verified"
+ },
+ "PPR:PPR1287886": {
+  "checked": "2026-12-12",
+  "key": "44f3901973b1ab376fbf",
+  "registry": "Europe PMC",
+  "status": "verified"
+ }
+}

@@ -1,4 +1,4 @@
-name: Weekly PSSD Atlas Update
+name: Weekly PSSD Atlas and evidence graph update
 
 on:
   schedule:
@@ -27,11 +27,19 @@ jobs:
       - name: Refresh literature, preprints, trials, and community blogs
         run: python -m pssd_atlas update --skip faers targets reddit
 
+      - name: Audit new citations in the shared ledger and rebuild the evidence graph
+        run: python -m pssd.graph update
+
+      - name: Refuse to publish anything that fails the integrity checks
+        run: |
+          python -m pssd.graph check
+          python -m unittest
+
       - name: Commit updated snapshot and report if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ docs/index.html
+          git add data/ docs/index.html docs/evidence/index.html
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
