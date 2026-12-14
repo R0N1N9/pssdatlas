@@ -7,6 +7,8 @@ import tomllib
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from pssd import vocab as shared_vocab
+
 DEFAULT_CONFIG = Path(__file__).with_name("config.toml")
 SCOPES = ("core", "related", "adjacent")
 
@@ -79,6 +81,14 @@ def _clean(term: str) -> str:
 
 def load(path: Path | None = None) -> Config:
     raw = tomllib.loads((path or DEFAULT_CONFIG).read_text(encoding="utf-8"))
+    # Lists shared with GenesisLab and pssdsim come from pssd/vocab/vocab.toml unless
+    # this config file overrides them.
+    v = shared_vocab.default()
+    raw.setdefault("hypothesis", v.hypotheses)
+    raw.setdefault("intervention", v.interventions)
+    raw.setdefault("target", [{k: t[k] for k in ("symbol", "hypothesis", "rationale") if k in t}
+                              for t in v.targets if t.get("atlas", True)])
+    raw.setdefault("faers", {}).setdefault("drug", v.faers_drugs())
     queries = []
     for q in raw["query"]:
         if q["scope"] not in SCOPES:
