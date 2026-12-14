@@ -1,0 +1,1184 @@
+# PSSD research vocabulary: the one list of drugs, classes, hypotheses, targets,
+# molecules and outcomes that every module reads (Atlas tagging and FAERS grid,
+# GenesisLab sentence reader, pssdsim drug set). Add a drug here once and it flows
+# everywhere. Merged on 2026-12-14 from pssd_atlas/config.toml,
+# genesislab/vocab.toml and pssdsim/cohorts.py; see pssd/vocab/README.md.
+#
+# Field meanings
+#   class      pharmacological class id (a [[class]] below)
+#   group      label used for grouping in the Atlas FAERS tables (kept as before)
+#   faers      in the Atlas FAERS / ChEMBL drug grid
+#   control    FAERS comparator drug (not tagged in papers)
+#   aliases    brand or other names (plain words, used by the Atlas tagger)
+#   patterns   case-insensitive regexes for the GenesisLab sentence reader
+#   plain      one plain-English line for the Plain English view
+
+# --------------------------------------------------------------------------
+# Drug classes
+# --------------------------------------------------------------------------
+[[class]]
+id = 'antidepressant'
+label = 'Antidepressants (any)'
+plain = 'Antidepressant drugs as a group, when a paper does not name one.'
+patterns = ['antidepressants?(?: drugs?| medications?| treatment| therapy)?', 'serotonergic antidepressants?']
+
+[[class]]
+id = 'ssri'
+label = 'SSRIs'
+parent = 'antidepressant'
+plain = 'The most common family of antidepressants (sertraline, fluoxetine, paroxetine and others).'
+patterns = ['SSRIs?', 'selective serotonin[- ]reuptake inhibitors?', 'serotonin[- ]reuptake inhibitors?']
+
+[[class]]
+id = 'snri'
+label = 'SNRIs'
+parent = 'antidepressant'
+plain = 'Antidepressants that act on serotonin and noradrenaline (venlafaxine, duloxetine).'
+patterns = ['SNRIs?', 'serotonin[- ](?:and )?nor(?:adrenaline|epinephrine) reuptake inhibitors?']
+
+[[class]]
+id = 'tricyclic'
+label = 'Tricyclic antidepressants'
+parent = 'antidepressant'
+
+[[class]]
+id = 'other_antidepressant'
+label = 'Other antidepressants'
+parent = 'antidepressant'
+
+[[class]]
+id = 'antipsychotic'
+label = 'Antipsychotics'
+plain = 'Drugs used for psychosis and sometimes mood or sleep (risperidone, olanzapine and others).'
+patterns = ['antipsychotics?(?: drugs?| medications?)?', 'neuroleptics?']
+
+[[class]]
+id = '5ari'
+label = '5-alpha-reductase inhibitors'
+plain = 'Hair-loss and prostate drugs (finasteride, dutasteride) that block the making of some hormones.'
+patterns = ['5[- ]?(?:alpha|α|a)[- ]?reductase inhibitors?', '5[- ]?ARIs?']
+
+[[class]]
+id = 'retinoid'
+label = 'Retinoids'
+
+[[class]]
+id = 'pde5'
+label = 'PDE5 inhibitors'
+plain = 'Erection drugs such as sildenafil (Viagra) and tadalafil (Cialis).'
+patterns = ['PDE[- ]?5 inhibitors?', 'phosphodiesterase(?: type)?[- ]5 inhibitors?', 'PDE5[- ]?Is?']
+
+[[class]]
+id = 'comparator'
+label = 'Comparator drugs (FAERS controls)'
+
+# --------------------------------------------------------------------------
+# Drugs in the Atlas FAERS / ChEMBL grid (order is the Atlas table order)
+# --------------------------------------------------------------------------
+[[drug]]
+id = 'sertraline'
+label = 'Sertraline'
+class = 'ssri'
+group = 'SSRI'
+faers = true
+control = false
+aliases = ['zoloft', 'lustral']
+patterns = ['sertraline', 'zoloft']
+
+[[drug]]
+id = 'fluoxetine'
+label = 'Fluoxetine'
+class = 'ssri'
+group = 'SSRI'
+faers = true
+control = false
+aliases = ['prozac']
+patterns = ['fluoxetine', 'prozac']
+
+[[drug]]
+id = 'paroxetine'
+label = 'Paroxetine'
+class = 'ssri'
+group = 'SSRI'
+faers = true
+control = false
+aliases = ['paxil', 'seroxat']
+patterns = ['paroxetine', 'paxil']
+
+[[drug]]
+id = 'citalopram'
+label = 'Citalopram'
+class = 'ssri'
+group = 'SSRI'
+faers = true
+control = false
+aliases = ['celexa', 'cipramil']
+
+[[drug]]
+id = 'escitalopram'
+label = 'Escitalopram'
+class = 'ssri'
+group = 'SSRI'
+faers = true
+control = false
+aliases = ['lexapro', 'cipralex']
+patterns = ['escitalopram', 'lexapro']
+
+[[drug]]
+id = 'fluvoxamine'
+label = 'Fluvoxamine'
+class = 'ssri'
+group = 'SSRI'
+faers = true
+control = false
+aliases = ['luvox']
+
+[[drug]]
+id = 'venlafaxine'
+label = 'Venlafaxine'
+class = 'snri'
+group = 'SNRI'
+faers = true
+control = false
+aliases = ['effexor']
+
+[[drug]]
+id = 'duloxetine'
+label = 'Duloxetine'
+class = 'snri'
+group = 'SNRI'
+faers = true
+control = false
+aliases = ['cymbalta']
+
+[[drug]]
+id = 'desvenlafaxine'
+label = 'Desvenlafaxine'
+class = 'snri'
+group = 'SNRI'
+faers = true
+control = false
+aliases = ['pristiq']
+
+[[drug]]
+id = 'clomipramine'
+label = 'Clomipramine'
+class = 'tricyclic'
+group = 'Tricyclic'
+faers = true
+control = false
+aliases = ['anafranil']
+
+[[drug]]
+id = 'amitriptyline'
+label = 'Amitriptyline'
+class = 'tricyclic'
+group = 'Tricyclic'
+faers = true
+control = false
+aliases = ['elavil']
+
+[[drug]]
+id = 'mirtazapine'
+label = 'Mirtazapine'
+class = 'other_antidepressant'
+group = 'Other antidepressant'
+faers = true
+control = false
+aliases = ['remeron', 'mirtazipine', 'mirtazepine']
+
+[[drug]]
+id = 'trazodone'
+label = 'Trazodone'
+class = 'other_antidepressant'
+group = 'Other antidepressant'
+faers = true
+control = false
+aliases = ['desyrel']
+
+[[drug]]
+id = 'vortioxetine'
+label = 'Vortioxetine'
+class = 'other_antidepressant'
+group = 'Other antidepressant'
+faers = true
+control = false
+aliases = ['trintellix', 'brintellix']
+
+[[drug]]
+id = 'bupropion'
+label = 'Bupropion'
+class = 'other_antidepressant'
+group = 'Other antidepressant'
+faers = true
+control = false
+aliases = ['wellbutrin', 'zyban']
+patterns = ['bupropion(?: SR| XL)?', 'amfebutamone']
+
+[[drug]]
+id = 'olanzapine'
+label = 'Olanzapine'
+class = 'antipsychotic'
+group = 'Antipsychotic'
+faers = true
+control = false
+aliases = ['zyprexa']
+
+[[drug]]
+id = 'quetiapine'
+label = 'Quetiapine'
+class = 'antipsychotic'
+group = 'Antipsychotic'
+faers = true
+control = false
+aliases = ['seroquel']
+
+[[drug]]
+id = 'risperidone'
+label = 'Risperidone'
+class = 'antipsychotic'
+group = 'Antipsychotic'
+faers = true
+control = false
+aliases = ['risperdal']
+
+[[drug]]
+id = 'aripiprazole'
+label = 'Aripiprazole'
+class = 'antipsychotic'
+group = 'Antipsychotic'
+faers = true
+control = false
+aliases = ['abilify']
+
+[[drug]]
+id = 'haloperidol'
+label = 'Haloperidol'
+class = 'antipsychotic'
+group = 'Antipsychotic'
+faers = true
+control = false
+aliases = ['haldol']
+
+[[drug]]
+id = 'paliperidone'
+label = 'Paliperidone'
+class = 'antipsychotic'
+group = 'Antipsychotic'
+faers = true
+control = false
+aliases = ['invega']
+
+[[drug]]
+id = 'clozapine'
+label = 'Clozapine'
+class = 'antipsychotic'
+group = 'Antipsychotic'
+faers = true
+control = false
+aliases = ['clozaril']
+
+[[drug]]
+id = 'ziprasidone'
+label = 'Ziprasidone'
+class = 'antipsychotic'
+group = 'Antipsychotic'
+faers = true
+control = false
+aliases = ['geodon']
+
+[[drug]]
+id = 'lurasidone'
+label = 'Lurasidone'
+class = 'antipsychotic'
+group = 'Antipsychotic'
+faers = true
+control = false
+aliases = ['latuda']
+
+[[drug]]
+id = 'amisulpride'
+label = 'Amisulpride'
+class = 'antipsychotic'
+group = 'Antipsychotic'
+faers = true
+control = false
+aliases = ['solian']
+
+[[drug]]
+id = 'finasteride'
+label = 'Finasteride'
+class = '5ari'
+group = '5-ARI / retinoid'
+faers = true
+control = false
+aliases = ['propecia', 'proscar']
+
+[[drug]]
+id = 'dutasteride'
+label = 'Dutasteride'
+class = '5ari'
+group = '5-ARI / retinoid'
+faers = true
+control = false
+aliases = ['avodart']
+
+[[drug]]
+id = 'isotretinoin'
+label = 'Isotretinoin'
+class = 'retinoid'
+group = '5-ARI / retinoid'
+faers = true
+control = false
+aliases = ['accutane', 'roaccutane']
+
+[[drug]]
+id = 'metformin'
+label = 'Metformin'
+class = 'comparator'
+group = 'Comparator'
+faers = true
+control = true
+
+[[drug]]
+id = 'atorvastatin'
+label = 'Atorvastatin'
+class = 'comparator'
+group = 'Comparator'
+faers = true
+control = true
+
+[[drug]]
+id = 'omeprazole'
+label = 'Omeprazole'
+class = 'comparator'
+group = 'Comparator'
+faers = true
+control = true
+
+[[drug]]
+id = 'amoxicillin'
+label = 'Amoxicillin'
+class = 'comparator'
+group = 'Comparator'
+faers = true
+control = true
+
+# --------------------------------------------------------------------------
+# Other drugs and treatments (from the GenesisLab reader)
+# --------------------------------------------------------------------------
+[[drug]]
+id = 'sildenafil'
+label = 'Sildenafil'
+class = 'pde5'
+faers = false
+patterns = ['sildenafil', 'viagra']
+plain = 'An erection drug (Viagra).'
+
+[[drug]]
+id = 'tadalafil'
+label = 'Tadalafil'
+class = 'pde5'
+faers = false
+patterns = ['tadalafil', 'cialis']
+plain = 'An erection drug (Cialis).'
+
+[[drug]]
+id = 'vardenafil'
+label = 'Vardenafil'
+class = 'pde5'
+faers = false
+patterns = ['vardenafil']
+plain = 'An erection drug (Levitra).'
+
+[[drug]]
+id = 'buspirone'
+label = 'Buspirone'
+faers = false
+patterns = ['buspirone']
+plain = 'An anti-anxiety drug sometimes added to antidepressants.'
+
+[[drug]]
+id = 'cyproheptadine'
+label = 'Cyproheptadine'
+faers = false
+patterns = ['cyproheptadine']
+plain = 'An antihistamine that also blocks some serotonin receptors.'
+
+[[drug]]
+id = 'mianserin'
+label = 'Mianserin'
+faers = false
+patterns = ['mianserin']
+plain = 'An older antidepressant that blocks some serotonin receptors.'
+
+[[drug]]
+id = 'nefazodone'
+label = 'Nefazodone'
+faers = false
+patterns = ['nefazodone']
+plain = 'An antidepressant that blocks the 5-HT2 serotonin receptor.'
+
+[[drug]]
+id = 'agomelatine'
+label = 'Agomelatine'
+faers = false
+patterns = ['agomelatine']
+plain = 'An antidepressant that acts on melatonin receptors.'
+
+[[drug]]
+id = 'vilazodone'
+label = 'Vilazodone'
+faers = false
+patterns = ['vilazodone']
+plain = 'A newer antidepressant.'
+
+[[drug]]
+id = 'reboxetine'
+label = 'Reboxetine'
+faers = false
+patterns = ['reboxetine']
+plain = 'An antidepressant that acts on noradrenaline.'
+
+[[drug]]
+id = 'moclobemide'
+label = 'Moclobemide'
+faers = false
+patterns = ['moclobemide']
+plain = 'An antidepressant of the MAOI family.'
+
+[[drug]]
+id = 'amantadine'
+label = 'Amantadine'
+faers = false
+patterns = ['amantadine']
+plain = 'A drug that raises dopamine activity.'
+
+[[drug]]
+id = 'ropinirole'
+label = 'Ropinirole'
+faers = false
+patterns = ['ropinirole']
+plain = 'A dopamine-like drug.'
+
+[[drug]]
+id = 'pramipexole'
+label = 'Pramipexole'
+faers = false
+patterns = ['pramipexole']
+plain = 'A dopamine-like drug.'
+
+[[drug]]
+id = 'cabergoline'
+label = 'Cabergoline'
+faers = false
+patterns = ['cabergoline']
+plain = 'A dopamine-like drug that lowers prolactin.'
+
+[[drug]]
+id = 'methylphenidate'
+label = 'Methylphenidate'
+faers = false
+patterns = ['methylphenidate']
+plain = 'A stimulant (Ritalin).'
+
+[[drug]]
+id = 'yohimbine'
+label = 'Yohimbine'
+faers = false
+patterns = ['yohimbine']
+plain = 'A plant-derived stimulant once used for erection problems.'
+
+[[drug]]
+id = 'flibanserin'
+label = 'Flibanserin'
+faers = false
+patterns = ['flibanserin']
+plain = 'A drug licensed for low sexual desire in women.'
+
+[[drug]]
+id = 'bremelanotide'
+label = 'Bremelanotide'
+faers = false
+patterns = ['bremelanotide']
+plain = 'An injected drug licensed for low sexual desire in women.'
+
+[[drug]]
+id = 'naltrexone'
+label = 'Naltrexone'
+faers = false
+patterns = ['naltrexone']
+plain = 'An opioid-blocking drug, sometimes used at low dose.'
+
+[[drug]]
+id = 'ginkgo'
+label = 'Ginkgo biloba'
+faers = false
+patterns = ['ginkgo(?: biloba)?(?: extract)?']
+plain = 'A herbal extract.'
+
+[[drug]]
+id = 'maca'
+label = 'Maca'
+faers = false
+patterns = ['maca(?: root)?']
+plain = 'A root sold as a supplement.'
+
+[[drug]]
+id = 'saffron'
+label = 'Saffron'
+faers = false
+patterns = ['saffron', 'crocus sativus']
+plain = 'A spice tested as a supplement.'
+
+[[drug]]
+id = 'bethanechol'
+label = 'Bethanechol'
+faers = false
+patterns = ['bethanechol']
+plain = 'A drug that mimics acetylcholine.'
+
+[[drug]]
+id = 'allopregnanolone_tx'
+label = 'Brexanolone / zuranolone'
+faers = false
+patterns = ['brexanolone', 'zuranolone', 'ganaxolone']
+plain = 'Medicines based on the brain steroid allopregnanolone.'
+
+# --------------------------------------------------------------------------
+# Hypotheses (Atlas tagger patterns)
+# --------------------------------------------------------------------------
+[[hypothesis]]
+id = 'serotonin'
+kind = 'mechanism'
+label = 'Serotonin receptor changes'
+description = 'Lasting 5-HT1A / 5-HT2 receptor desensitisation, down-regulation or serotonergic neurotoxicity.'
+patterns = ['5-?HT\s?1A', '5-?HT\s?2[AC]?', 'serotonin(ergic)? (receptor|neurotoxic|system|transporter)', 'receptor (desensiti|down-?regulat)', '\bSERT\b', 'autoreceptor']
+
+[[hypothesis]]
+id = 'dopamine'
+kind = 'mechanism'
+label = 'Dopamine / reward circuitry'
+description = 'Reduced mesolimbic dopamine signalling and serotonin-dopamine interaction.'
+patterns = ['dopamin', 'mesolimbic', 'nucleus accumbens', 'reward (system|circuit|pathway)', '\bD2\b receptor']
+
+[[hypothesis]]
+id = 'neurosteroid'
+kind = 'mechanism'
+label = 'Neuroactive steroids'
+description = 'Altered allopregnanolone, pregnenolone and other neuroactive steroid levels or 5-alpha-reductase activity.'
+patterns = ['neuro(active )?steroid', 'allopregnanolone', 'pregnenolone', '5[- ]?(alpha|α)[- ]?reductase', 'dihydroprogesterone', 'isopregnanolone', 'GABA[- ]?A receptor']
+
+[[hypothesis]]
+id = 'hormonal'
+kind = 'mechanism'
+label = 'Sex hormones / HPG axis'
+description = 'Androgen receptor signalling, testosterone, oestrogen, prolactin and hypothalamic-pituitary-gonadal function.'
+patterns = ['testosterone', 'androgen', 'oestr(ogen|adiol)|estr(ogen|adiol)', 'prolactin', 'hypogonad', 'hypothalam\w+[- ]pituitary', '\bHPG\b', 'gonadotropin', '\bLH\b|\bFSH\b', 'dihydrotestosterone']
+
+[[hypothesis]]
+id = 'epigenetic'
+kind = 'mechanism'
+label = 'Epigenetic / gene expression'
+description = 'Persistent drug-induced changes in DNA methylation, histone modification or transcription.'
+patterns = ['epigenet', 'methylation', 'histone', 'gene expression', 'transcriptom', 'RNA[- ]?seq', 'chromatin']
+
+[[hypothesis]]
+id = 'neuropathy'
+kind = 'mechanism'
+label = 'Peripheral / sensory neuropathy'
+description = 'Small-fibre neuropathy, ion-channel effects and genital sensory nerve dysfunction.'
+patterns = ['small[- ]fib(er|re)', 'neuropath', 'ion channel', 'sodium channel', '\bTRP[VMA]?\d?\b', 'pudendal', 'quantitative sensory testing', 'sensory (nerve|threshold|neuro)', 'skin biopsy', 'nerve conduction', 'penile (sensitivity|sensation|thermal)', 'biothesiometr']
+
+[[hypothesis]]
+id = 'microbiome'
+kind = 'mechanism'
+label = 'Gut microbiome'
+description = 'Drug-induced changes in gut microbiota and the gut-brain axis.'
+patterns = ['microbio(me|ta)', 'gut[- ]brain', 'dysbiosis', 'f(a)?ecal (microb|transplant)']
+
+[[hypothesis]]
+id = 'inflammation'
+kind = 'mechanism'
+label = 'Neuroinflammation / immune'
+description = 'Inflammatory, autoimmune or glial mechanisms.'
+patterns = ['neuroinflam', 'inflammat', 'cytokine', 'microglia', 'autoimmun', 'autoantibod', 'interleukin', '\bIL-\d', '\bTNF']
+
+[[hypothesis]]
+id = 'mitochondria'
+kind = 'mechanism'
+label = 'Mitochondria / oxidative stress'
+description = 'Mitochondrial dysfunction and oxidative damage.'
+patterns = ['mitochondri', 'oxidative stress', 'reactive oxygen', 'antioxidant']
+
+[[hypothesis]]
+id = 'vascular'
+kind = 'mechanism'
+label = 'Nitric oxide / vascular / oxytocin'
+description = 'Nitric-oxide signalling, genital blood flow and oxytocinergic function.'
+patterns = ['nitric oxide', '\bNOS\b', 'oxytocin', 'penile (blood flow|doppler|haemodynamic|hemodynamic)', 'vascular', 'endothelial', 'corpus cavernos']
+
+[[hypothesis]]
+id = 'genetic'
+kind = 'mechanism'
+label = 'Genetic susceptibility'
+description = 'Pharmacogenomic or genetic predisposition to persistent effects.'
+patterns = ['polymorphism', 'pharmacogen', 'CYP2D6|CYP2C19', 'genotyp', 'genome[- ]wide', '\bGWAS\b', 'genetic (predispos|suscept|variant|risk)', 'CAG repeat']
+
+[[hypothesis]]
+id = 'diagnosis'
+kind = 'theme'
+label = 'Diagnostic criteria / case definition'
+description = 'Work on defining and diagnosing the condition.'
+patterns = ['diagnostic criteria', 'case definition', 'diagnos(is|tic) of (pssd|post)', 'differential diagnos', 'consensus']
+
+[[hypothesis]]
+id = 'epidemiology'
+kind = 'theme'
+label = 'Prevalence / epidemiology'
+description = 'How common the condition is and who is at risk.'
+patterns = ['prevalence', 'incidence', 'epidemiolog', 'risk factor', 'cohort', 'population[- ]based', 'registry']
+
+[[hypothesis]]
+id = 'pharmacovigilance'
+kind = 'theme'
+label = 'Pharmacovigilance / regulatory'
+description = 'Spontaneous-report analyses and regulatory actions.'
+patterns = ['pharmacovigilan', 'adverse event report', 'FAERS', 'EudraVigilance', 'VigiBase', 'spontaneous report', 'disproportionality', 'European Medicines Agency|\bEMA\b', '\bFDA\b', 'product label|labell?ing', 'yellow card']
+
+[[hypothesis]]
+id = 'experience'
+kind = 'theme'
+label = 'Patient experience / quality of life'
+description = 'Qualitative work, surveys of lived experience, psychological and relational impact.'
+patterns = ['qualitative', 'lived experience', 'quality of life', 'patient[- ]reported', 'online (survey|communit|forum)', 'suicid', 'emotional (blunting|numb)', 'anhedonia', 'relationship']
+
+# --------------------------------------------------------------------------
+# Candidate treatments tracked in the Atlas (tagger patterns)
+# --------------------------------------------------------------------------
+[[intervention]]
+id = 'bupropion'
+label = 'Bupropion'
+patterns = ['bupropion', 'wellbutrin']
+
+[[intervention]]
+id = 'buspirone'
+label = 'Buspirone'
+patterns = ['buspirone', 'buspar']
+
+[[intervention]]
+id = 'pde5'
+label = 'PDE5 inhibitors'
+patterns = ['sildenafil', 'tadalafil', 'vardenafil', 'viagra', 'cialis', 'PDE-?5', 'phosphodiesterase[- ](type[- ])?5']
+
+[[intervention]]
+id = 'dopamine_agonist'
+label = 'Dopamine agonists'
+patterns = ['cabergoline', 'dostinex', 'pramipexole', 'mirapex', 'ropinirole', 'bromocriptine', 'apomorphine', 'dopamine agonist']
+
+[[intervention]]
+id = 'stimulant'
+label = 'Stimulants / amantadine'
+patterns = ['methylphenidate', 'ritalin', 'adderall', 'vyvanse', 'amphetamine', 'modafinil', 'amantadine']
+
+[[intervention]]
+id = 'vortioxetine'
+label = 'Vortioxetine'
+patterns = ['vortioxetine', 'trintellix', 'brintellix']
+
+[[intervention]]
+id = 'serotonin_antagonist'
+label = 'Serotonin antagonists'
+patterns = ['cyproheptadine', 'mianserin', 'nefazodone', 'trazodone', 'granisetron', 'ondansetron']
+
+[[intervention]]
+id = 'testosterone'
+label = 'Testosterone / hormonal therapy'
+patterns = ['testosterone (therapy|replacement|treatment|gel|supplement)', 'clomiphene', '\bhCG\b', 'DHEA']
+
+[[intervention]]
+id = 'neurosteroid_tx'
+label = 'Neurosteroid therapy'
+patterns = ['brexanolone', 'zuranolone', 'ganaxolone', 'allopregnanolone (treatment|therapy|administration)']
+
+[[intervention]]
+id = 'laser'
+label = 'Low-power laser / photobiomodulation'
+patterns = ['low[- ]power laser', 'laser irradiation', 'photobiomodulation', 'low[- ]level laser']
+
+[[intervention]]
+id = 'herbal'
+label = 'Herbal / nutraceutical'
+patterns = ['saffron', 'ginkgo', '\bmaca\b', 'yohimbine', 'ginseng', 'L-arginine', 'inositol', 'rosa damascena']
+
+[[intervention]]
+id = 'microbiome_tx'
+label = 'Microbiome therapy'
+patterns = ['f(a)?ecal microbiota transplant', 'probiotic']
+
+[[intervention]]
+id = 'psychedelic'
+label = 'Psychedelics'
+patterns = ['psilocybin', 'shrooms', 'magic mushrooms', '\bLSD\b', 'lysergic', 'psychedelic']
+
+[[intervention]]
+id = 'naltrexone'
+label = 'Naltrexone'
+patterns = ['naltrexone', '\\bLDN\\b']
+
+[[intervention]]
+id = 'flibanserin'
+label = 'Flibanserin / bremelanotide'
+patterns = ['flibanserin', 'bremelanotide']
+
+[[intervention]]
+id = 'psychological'
+label = 'Psychological / sex therapy'
+patterns = ['cognitive[- ]behaviou?ral', 'psychotherap', 'sex therapy', 'mindfulness']
+
+[[intervention]]
+id = 'physio'
+label = 'Pelvic-floor physiotherapy / neuromodulation'
+patterns = ['pelvic floor', 'physiotherap', 'neuromodulation', 'transcranial', 'vibrat(ory|ion) stimulation']
+
+[[intervention]]
+id = 'switch'
+label = 'Dose reduction / switching / drug holiday'
+patterns = ['dose reduction', 'drug holiday', 'switch(ing|ed)? (to|from|antidepress)']
+
+# --------------------------------------------------------------------------
+# Drug targets (Atlas dossiers and binding grid; GenesisLab reader aliases)
+# --------------------------------------------------------------------------
+[[target]]
+symbol = 'SCN9A'
+hypothesis = 'neuropathy'
+rationale = 'Nav1.7, the main pain and touch sodium channel in sensory neurons; several SSRIs block sodium channels.'
+plain = 'Sodium channel Nav1.7 (nerve signalling)'
+
+[[target]]
+symbol = 'SCN10A'
+hypothesis = 'neuropathy'
+rationale = 'Nav1.8, sensory-neuron sodium channel.'
+plain = 'Sodium channel Nav1.8 (nerve signalling)'
+
+[[target]]
+symbol = 'SCN11A'
+hypothesis = 'neuropathy'
+rationale = 'Nav1.9, sets sensory-neuron excitability.'
+plain = 'Sodium channel Nav1.9 (nerve signalling)'
+
+[[target]]
+symbol = 'PIEZO2'
+hypothesis = 'neuropathy'
+rationale = 'Principal light-touch mechanosensor.'
+plain = 'Piezo2 touch sensor'
+
+[[target]]
+symbol = 'TRPV1'
+hypothesis = 'neuropathy'
+rationale = 'Heat and chemical sensor on small sensory fibres.'
+patterns = ['TRPV1']
+plain = 'TRPV1 heat sensor'
+
+[[target]]
+symbol = 'TRPM8'
+hypothesis = 'neuropathy'
+rationale = 'Cold sensor on small sensory fibres.'
+plain = 'TRPM8 cold sensor'
+
+[[target]]
+symbol = 'TRPA1'
+hypothesis = 'neuropathy'
+rationale = 'Irritant sensor on small sensory fibres.'
+plain = 'TRPA1 irritant sensor'
+
+[[target]]
+symbol = 'ASIC3'
+hypothesis = 'neuropathy'
+rationale = 'Acid-sensing channel in sensory neurons.'
+plain = 'ASIC3 acid sensor'
+
+[[target]]
+symbol = 'SLC6A4'
+hypothesis = 'serotonin'
+rationale = 'Serotonin transporter, the primary SSRI target.'
+patterns = ['SERT', '5-HTT', 'serotonin transporter']
+plain = 'Serotonin transporter (what SSRIs block)'
+
+[[target]]
+symbol = 'HTR1A'
+hypothesis = 'serotonin'
+rationale = 'Autoreceptor whose desensitisation is a leading PSSD hypothesis.'
+patterns = ['5-HT1A(?: receptors?| autoreceptors?)?', '5-HT\(1A\)(?: receptors?)?']
+plain = 'Serotonin 1A receptor'
+
+[[target]]
+symbol = 'HTR1B'
+hypothesis = 'serotonin'
+rationale = 'Present on sensory afferents.'
+patterns = ['5-HT1B(?: receptors?)?']
+plain = 'Serotonin 1B receptor'
+
+[[target]]
+symbol = 'HTR2A'
+hypothesis = 'serotonin'
+rationale = 'Blocked by antipsychotics and mirtazapine; modulates sexual function.'
+patterns = ['5-HT2A(?: receptors?)?', '5-HT\(2A\)(?: receptors?)?']
+plain = 'Serotonin 2A receptor'
+
+[[target]]
+symbol = 'HTR2C'
+hypothesis = 'serotonin'
+rationale = 'Blocked by antipsychotics and mirtazapine; modulates sexual function.'
+patterns = ['5-HT2C(?: receptors?)?', '5-HT\(2C\)(?: receptors?)?']
+plain = 'Serotonin 2C receptor'
+
+[[target]]
+symbol = 'HTR3A'
+hypothesis = 'serotonin'
+rationale = 'Ion-channel serotonin receptor on sensory nerves; blocked by mirtazapine.'
+patterns = ['5-HT3(?: receptors?)?']
+plain = 'Serotonin 3 receptor'
+
+[[target]]
+symbol = 'HTR7'
+hypothesis = 'serotonin'
+rationale = 'Expressed in sensory ganglia and spinal cord.'
+patterns = ['5-HT7(?: receptors?)?']
+plain = 'Serotonin 7 receptor'
+
+[[target]]
+symbol = 'DRD2'
+hypothesis = 'dopamine'
+rationale = 'Blocked by antipsychotics; controls prolactin and reward.'
+patterns = ['D2 receptors?', 'dopamine D2(?: receptors?)?']
+plain = 'Dopamine D2 receptor'
+
+[[target]]
+symbol = 'DRD3'
+hypothesis = 'dopamine'
+rationale = 'Limbic dopamine receptor.'
+patterns = ['D3 receptors?', 'dopamine D3(?: receptors?)?']
+plain = 'Dopamine D3 receptor'
+
+[[target]]
+symbol = 'SRD5A1'
+hypothesis = 'neurosteroid'
+rationale = 'Makes neuroactive steroids in brain and nerve.'
+patterns = ['5(?:α|alpha)[- ]reductase type 1']
+plain = '5-alpha-reductase enzyme, type 1'
+
+[[target]]
+symbol = 'SRD5A2'
+hypothesis = 'neurosteroid'
+rationale = 'Finasteride target.'
+patterns = ['5(?:α|alpha)[- ]reductase type 2', '5(?:α|alpha)[- ]reductase(?! inhibitors?)(?: activity| expression)?']
+plain = '5-alpha-reductase enzyme, type 2'
+
+[[target]]
+symbol = 'AKR1C2'
+hypothesis = 'neurosteroid'
+rationale = 'Final step in allopregnanolone synthesis.'
+plain = 'Enzyme that makes allopregnanolone'
+
+[[target]]
+symbol = 'TSPO'
+hypothesis = 'neurosteroid'
+rationale = 'Rate-limiting cholesterol transport for neurosteroid synthesis.'
+patterns = ['translocator protein']
+plain = 'Translocator protein (starts brain-steroid production)'
+
+[[target]]
+symbol = 'GABRD'
+hypothesis = 'neurosteroid'
+rationale = 'GABA-A subunit that confers neurosteroid sensitivity.'
+patterns = ['GABA[- ]?A receptors?', 'GABA\(A\) receptors?']
+plain = "GABA-A receptor (the brain's main brake)"
+
+[[target]]
+symbol = 'GABRA4'
+hypothesis = 'neurosteroid'
+rationale = 'GABA-A subunit that confers neurosteroid sensitivity.'
+plain = 'GABA-A receptor, alpha-4 part'
+
+[[target]]
+symbol = 'AR'
+hypothesis = 'hormonal'
+rationale = 'Androgen receptor; expression changes reported in post-finasteride patients.'
+patterns = ['androgen receptors?(?: expression| levels?)?']
+plain = 'Androgen (testosterone) receptor'
+
+[[target]]
+symbol = 'ESR1'
+hypothesis = 'hormonal'
+rationale = 'Oestrogen receptor alpha.'
+patterns = ['o?estrogen receptors?(?: alpha)?']
+plain = 'Oestrogen receptor'
+
+[[target]]
+symbol = 'PRLR'
+hypothesis = 'hormonal'
+rationale = 'Prolactin receptor; prolactin rises with antipsychotics.'
+patterns = ['prolactin receptors?']
+plain = 'Prolactin receptor'
+
+[[target]]
+symbol = 'NOS1'
+hypothesis = 'vascular'
+rationale = 'Neuronal nitric-oxide synthase, required for genital arousal.'
+patterns = ['nNOS', 'neuronal nitric oxide synthase']
+plain = 'Nitric oxide maker in nerves'
+
+[[target]]
+symbol = 'PDE5A'
+hypothesis = 'vascular'
+rationale = 'Target of sildenafil and tadalafil.'
+patterns = ['PDE5(?! inhibitors?)(?!-?Is?\b)', 'phosphodiesterase(?: type)?[- ]5(?! inhibitors?)']
+plain = 'PDE5 enzyme (what Viagra blocks)'
+
+[[target]]
+symbol = 'OXTR'
+hypothesis = 'vascular'
+rationale = 'Oxytocin receptor.'
+patterns = ['oxytocin receptors?']
+plain = 'Oxytocin receptor'
+
+[[target]]
+symbol = 'MC4R'
+hypothesis = 'dopamine'
+rationale = 'Target of bremelanotide, approved for low desire.'
+patterns = ['melanocortin[- ]4 receptors?']
+plain = 'Melanocortin 4 receptor'
+
+[[target]]
+symbol = 'HRH1'
+hypothesis = 'serotonin'
+rationale = 'Strongly blocked by mirtazapine, olanzapine and quetiapine.'
+patterns = ['histamine H1 receptors?', 'H1 receptors?']
+plain = 'Histamine H1 receptor'
+
+[[target]]
+symbol = 'ADRA2A'
+hypothesis = 'serotonin'
+rationale = 'Blocked by mirtazapine.'
+patterns = ['(?:α|alpha)[- ]?2[- ]?adren(?:ergic receptors?|oceptors?)']
+plain = 'Alpha-2A adrenaline receptor'
+
+[[target]]
+symbol = 'SIGMAR1'
+hypothesis = 'serotonin'
+rationale = 'Bound by several SSRIs; modulates ion channels.'
+patterns = ['sigma[- ]1 receptors?']
+plain = 'Sigma-1 receptor'
+
+[[target]]
+symbol = 'OPRM1'
+hypothesis = 'experience'
+rationale = "Mu opioid receptor: pleasure ('liking') and spinal sensory gating."
+patterns = ['(?:μ|mu)[- ]opioid receptors?']
+plain = 'Mu opioid receptor'
+
+[[target]]
+symbol = 'CNR1'
+hypothesis = 'experience'
+rationale = 'CB1 cannabinoid receptor: pleasure and sensory modulation.'
+patterns = ['CB1(?: receptors?)?', 'cannabinoid receptor 1']
+plain = 'Cannabinoid CB1 receptor'
+
+[[target]]
+symbol = 'NTRK1'
+hypothesis = 'neuropathy'
+rationale = 'TrkA, the nerve growth factor receptor that maintains small sensory fibres.'
+plain = 'Nerve growth factor receptor'
+
+[[target]]
+symbol = 'TACR1'
+hypothesis = 'neuropathy'
+rationale = 'NK1 receptor for substance P at the spinal sensory relay.'
+plain = 'Substance P receptor'
+
+[[target]]
+symbol = 'HCRTR2'
+hypothesis = 'experience'
+rationale = 'Orexin receptor: wakefulness and the feeling of sleepiness.'
+plain = 'Orexin 2 receptor'
+
+[[target]]
+symbol = 'CHRM1'
+hypothesis = 'experience'
+rationale = 'Muscarinic receptor strongly blocked by olanzapine and clozapine; cognition.'
+plain = 'Muscarinic M1 receptor'
+
+[[target]]
+symbol = 'CHRM3'
+hypothesis = 'vascular'
+rationale = 'Muscarinic receptor in smooth muscle and glands.'
+plain = 'Muscarinic M3 receptor'
+
+[[target]]
+symbol = 'TGFB1'
+hypothesis = 'vascular'
+rationale = 'Main pro-scarring signal in erectile tissue deprived of oxygen.'
+plain = 'TGF-beta 1 (scarring signal)'
+
+# --------------------------------------------------------------------------
+# Molecules (hormones, brain steroids, transmitters)
+# --------------------------------------------------------------------------
+[[molecule]]
+id = 'allopregnanolone'
+label = 'Allopregnanolone'
+plain = 'A calming steroid the brain makes from progesterone.'
+patterns = ['allopregnanolone', 'ALLO', '3(?:α|alpha),?5(?:α|alpha)[- ]THP']
+hypothesis = 'neurosteroid'
+
+[[molecule]]
+id = 'neurosteroids'
+label = 'Neuroactive steroids'
+plain = 'Steroids made in or acting on the brain.'
+patterns = ['neuro(?:active )?steroids?(?: levels?)?']
+hypothesis = 'neurosteroid'
+
+[[molecule]]
+id = 'pregnenolone'
+label = 'Pregnenolone'
+plain = 'The steroid that other brain steroids are made from.'
+patterns = ['pregnenolone']
+hypothesis = 'neurosteroid'
+
+[[molecule]]
+id = 'progesterone'
+label = 'Progesterone'
+plain = 'A sex hormone and the source of allopregnanolone.'
+patterns = ['progesterone']
+hypothesis = 'neurosteroid'
+
+[[molecule]]
+id = 'dht'
+label = 'Dihydrotestosterone (DHT)'
+plain = 'The strongest natural androgen, made from testosterone.'
+patterns = ['dihydrotestosterone', 'DHT']
+hypothesis = 'hormonal'
+
+[[molecule]]
+id = 'testosterone'
+label = 'Testosterone'
+plain = 'The main male sex hormone, also present in women.'
+patterns = ['(?:serum |plasma |total |free )?testosterone(?: levels?)?']
+hypothesis = 'hormonal'
+
+[[molecule]]
+id = 'estradiol'
+label = 'Estradiol'
+plain = 'The main oestrogen.'
+patterns = ['(?:17(?:β|beta)[- ])?o?estradiol']
+hypothesis = 'hormonal'
+
+[[molecule]]
+id = 'prolactin'
+label = 'Prolactin'
+plain = 'A pituitary hormone; high levels lower sexual desire.'
+patterns = ['(?:serum |plasma )?prolactin(?: levels?)?']
+hypothesis = 'hormonal'
+
+[[molecule]]
+id = 'lh'
+label = 'Luteinising hormone (LH)'
+plain = 'A pituitary hormone that tells the testes or ovaries to make sex hormones.'
+patterns = ['luteini[sz]ing hormone', 'LH']
+hypothesis = 'hormonal'
+
+[[molecule]]
+id = 'oxytocin'
+label = 'Oxytocin'
+plain = 'A hormone involved in bonding and orgasm.'
+patterns = ['oxytocin']
+hypothesis = 'vascular'
+
+[[molecule]]
+id = 'dopamine'
+label = 'Dopamine'
+plain = 'A brain messenger for drive and reward.'
+patterns = ['dopamine(?: release| levels?| transmission| neurotransmission| activity)?(?! (?:receptor|antagonis|agonis|D[0-9]|uptake|reuptake|transporter))', 'dopaminergic (?:activity|tone|transmission|neurotransmission)']
+hypothesis = 'dopamine'
+
+[[molecule]]
+id = 'serotonin'
+label = 'Serotonin'
+plain = 'The brain messenger that SSRIs raise.'
+patterns = ['serotonin(?: release| levels?| transmission| neurotransmission| signaling)?(?! (?:type|receptor|transporter|reuptake|uptake|syndrome|selective|and nor|[0-9]))', '5-HT(?: levels?| release)?(?![0-9(])(?! receptor)', 'serotonergic (?:activity|tone|transmission|neurotransmission)']
+hypothesis = 'serotonin'
+
+[[molecule]]
+id = 'no'
+label = 'Nitric oxide'
+plain = 'The gas signal that relaxes blood vessels for erection and arousal.'
+patterns = ['nitric oxide(?: synthase)?(?: levels?| production| activity)?']
+hypothesis = 'vascular'
+
+[[molecule]]
+id = 'bdnf'
+label = 'BDNF'
+plain = 'A growth factor that keeps nerve cells healthy.'
+patterns = ['BDNF', 'brain[- ]derived neurotrophic factor']
+hypothesis = 'epigenetic'
+
+# --------------------------------------------------------------------------
+# Outcomes. `good` patterns name healthy function, `bad` patterns name a problem.
+# --------------------------------------------------------------------------
+[[outcome]]
+id = 'sexual_function'
+label = 'Sexual function (overall)'
+plain = 'Sexual function as a whole, when a paper does not single out one part.'
+good = ['(?:overall |global )?sexual function(?:ing)?', 'sexual satisfaction', 'sexual performance']
+bad = ['sexual dysfunctions?', 'sexual side[- ]effects?', 'sexual adverse (?:events?|effects?)', 'sexual impairment', 'sexual problems', 'sexual difficulties', 'TESD', 'PSSD']
+
+[[outcome]]
+id = 'desire'
+label = 'Desire (libido)'
+plain = 'Interest in sex.'
+good = ['libido', 'sexual desire', 'sex drive', 'sexual interest']
+bad = ['(?:loss of|decreased|reduced|low|diminished|lack of) (?:libido|sexual desire|sex drive|sexual interest)', 'hypoactive sexual desire(?: disorder)?', 'HSDD']
+
+[[outcome]]
+id = 'erection'
+label = 'Erection'
+plain = 'Getting and keeping an erection.'
+good = ['erectile function', 'erections?', 'nocturnal penile tumescence']
+bad = ['erectile dysfunction', 'erectile difficulties', 'impotence']
+
+[[outcome]]
+id = 'orgasm'
+label = 'Orgasm and ejaculation'
+plain = 'Reaching orgasm, and how it feels.'
+good = ['orgasmic function', 'orgasms?']
+bad = ['anorgasmia', 'delayed orgasm', 'orgasm(?:ic)? (?:dysfunction|disorder|delay)', 'delayed ejaculation', 'ejaculat(?:ory|ion) (?:dysfunction|disorders?|delay|failure)', 'anejaculation', 'pleasureless orgasm', 'ejaculatory anhedonia']
+
+[[outcome]]
+id = 'sensation'
+label = 'Genital sensation'
+plain = 'Feeling in the genitals; numbness is a hallmark symptom of PSSD.'
+good = ['genital (?:sensation|sensitivity)', 'penile (?:sensation|sensitivity)']
+bad = ['genital an(?:a)?esthesia', 'genital numbness', 'genital hypo(?:a)?esthesia', '(?:reduced|decreased|loss of) genital (?:sensation|sensitivity)', 'penile an(?:a)?esthesia']
+
+[[outcome]]
+id = 'arousal'
+label = 'Arousal'
+plain = 'Physical arousal, including lubrication.'
+good = ['sexual arousal', '(?:vaginal )?lubrication']
+bad = ['arousal (?:disorder|dysfunction|difficulties)', '(?:decreased|reduced|impaired) (?:sexual )?arousal']
+
+[[outcome]]
+id = 'emotion'
+label = 'Emotional blunting'
+plain = 'Feeling emotionally flat or numb.'
+bad = ['emotional blunting', 'emotional numb(?:ing|ness)', 'anhedonia']
+
+[relation]
+improves = 'improves'
+worsens = 'worsens'
+no_effect = 'no clear effect on'
+persists_after = 'problem persists after stopping'
+increases = 'raises'
+decreases = 'lowers'
+binds = 'binds to'
+reports = 'FDA report signal'
