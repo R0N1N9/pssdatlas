@@ -1,10 +1,31 @@
 # Weekly research report, 2026-W51
 
-**Baseline: the loop starts tracking from this snapshot.**
+**2 new papers.**
 
-Tracking 522 papers, 13 trials, 32 drugs in the FAERS grid, 79 quoted sentences (465 of 522 abstracts matched to PubMed). Atlas data of 2026-12-10.
+Tracking 524 papers, 13 trials, 32 drugs in the FAERS grid, 79 quoted sentences (467 of 524 abstracts matched to PubMed). Atlas data of 2026-12-15.
 
-This is the first run, so there is nothing to compare against yet. Next week's report lists what changed.
+## What changed
+
+### Literature
+2 new: by scope adjacent 1, core 1; by design rct 1, review 1; by hypothesis none.
+
+- [Adjunctive Cinnamomum Tamala for Reduced Libido and Sexual Dysfunction in Women Taking SSRIs: A Single-Centre, Double-Blind, Randomized Placebo-Controlled Trial.](https://pubmed.ncbi.nlm.nih.gov/43169913/) (adjacent, rct, 2026)
+- [Application of Transcranial magnetic stimulation in the treatment of sexual dysfunction associated with selective serotonin reuptake inhibitor therapy - a narrative review.](https://pubmed.ncbi.nlm.nih.gov/43178383/) (core, review, 2026)
+
+### Trials
+No trial changes.
+
+### Drug-safety signals (FAERS)
+No signal changes. (FAERS data refreshes quarterly.)
+
+### Quoted evidence
+No new quoted sentences.
+
+### Simulator
+No change in the simulator's headline results.
+
+### Analyses re-run
+trial_candidates
 
 ## Where things stand
 
@@ -14,7 +35,7 @@ This is the first run, so there is nothing to compare against yet. Next week's r
 
 ## Agenda
 
-- [medium] Simulator fails its FAERS check (rank correlation -0.03 over 6 drugs) **(new)**  
+- [medium] Simulator fails its FAERS check (rank correlation -0.03 over 6 drugs)  
   Calibrate the model or revise the hypothesis; more drugs with binding data would also sharpen the test.  
   `sim-faers-check`
 

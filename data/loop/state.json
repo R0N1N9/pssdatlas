@@ -72,7 +72,7 @@
   },
   "trial_candidates": {
    "cadence": "auto",
-   "ran": "2026-12-14T17:54:43+00:00",
+   "ran": "2026-12-15T01:00:51+00:00",
    "stale": []
   },
   "verify_proposal": {
@@ -792,20 +792,20 @@
  ],
  "ledger": {
   "failed": [],
-  "papers": 522,
+  "papers": 524,
   "title_only": 57,
-  "verified": 465
+  "verified": 467
  },
  "meta": {
-  "atlas_generated": "2026-12-10",
+  "atlas_generated": "2026-12-15",
   "sources": {
-   "blogs": "2026-12-10",
+   "blogs": "2026-12-15",
    "faers": "2026-11-18",
-   "preprints": "2026-12-10",
-   "pubmed": "2026-12-10",
+   "preprints": "2026-12-15",
+   "pubmed": "2026-12-15",
    "reddit": "2026-11-17",
    "targets": "2026-11-18",
-   "trials": "2026-12-10"
+   "trials": "2026-12-15"
   }
  },
  "papers": {
@@ -7631,6 +7631,28 @@
    "scope": "adjacent",
    "title": "Exploring sexuality, sexual well-being and intimacy in schizophrenia spectrum disorders: systematic review and meta-synthesis of qualitative studies.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42869998/",
+   "year": 2026
+  },
+  "PMID:43169913": {
+   "design": "rct",
+   "drugs": [],
+   "hypotheses": [],
+   "interventions": [],
+   "scope": "adjacent",
+   "title": "Adjunctive Cinnamomum Tamala for Reduced Libido and Sexual Dysfunction in Women Taking SSRIs: A Single-Centre, Double-Blind, Randomized Placebo-Controlled Trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43169913/",
+   "year": 2026
+  },
+  "PMID:43178383": {
+   "design": "review",
+   "drugs": [],
+   "hypotheses": [],
+   "interventions": [
+    "physio"
+   ],
+   "scope": "core",
+   "title": "Application of Transcranial magnetic stimulation in the treatment of sexual dysfunction associated with selective serotonin reuptake inhibitor therapy - a narrative review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43178383/",
    "year": 2026
   },
   "PMID:6133619": {
