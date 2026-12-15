@@ -179,6 +179,33 @@ publication date (newest or oldest first).
 Each update prints the papers and trials that are new since the previous
 snapshot, so running it weekly works as an alerting service.
 
+### Self-extending analyses
+
+The weekly workflow also adds analyses on its own, with no AI and no Claude
+account needed (`pssd/discover`). After the literature refresh it asks openFDA
+which drugs and reaction terms are reported together with core PSSD reactions
+but are not covered by any analysis yet, and declares up to three new screens a
+week from fixed templates (`research/templates/`) in
+`pssd/analyses/generated.toml`. They run the same week, re-run every new FAERS
+quarter, write to `research/auto/`, and appear in the weekly report under
+"Self-generated analyses". A Bayesian signal in one opens a high-priority review
+item on the agenda. All of them are labelled auto-generated and unreviewed.
+
+Optionally, an AI model can propose one more screen a week. Add a repository
+secret `ANTHROPIC_API_KEY` (or `LLM_API_KEY` plus the variables `LLM_BASE_URL`
+and `LLM_MODEL` for any OpenAI-compatible provider). It may only pick a template
+and a value, must cite papers already in `data/papers.json`, and is skipped when
+no key is set.
+
+```bash
+python -m pssd.discover run      # find leads, declare new screens
+python -m pssd.discover llm      # optional AI proposal
+python -m pssd.discover list     # what was generated and why
+```
+
+To retire a screen, delete its entry from `generated.toml` and its files in
+`research/auto/`.
+
 ## Adapting it
 
 Everything domain-specific lives in [`pssd_atlas/config.toml`](pssd_atlas/config.toml):

@@ -15,11 +15,11 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
-packages = ["pssd", "pssd.analyses", "pssd.core", "pssd.graph", "pssd.loop", "pssd.sim", "pssd.vocab", "pssd_atlas"]
+packages = ["pssd", "pssd.analyses", "pssd.core", "pssd.discover", "pssd.graph", "pssd.loop", "pssd.sim", "pssd.vocab", "pssd_atlas"]
 
 [tool.setuptools.package-data]
 "pssd.vocab" = ["vocab.toml"]
-"pssd.analyses" = ["registry.toml"]
+"pssd.analyses" = ["registry.toml", "generated.toml"]
 "pssd.graph" = ["template.html", "app.js"]
 "pssd.sim" = ["web/*"]
 pssd_atlas = ["config.toml", "template.html", "app.js", "guide.toml"]

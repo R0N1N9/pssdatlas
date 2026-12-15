@@ -44,7 +44,17 @@ def collect(root: Path = REPO_ROOT, offline: bool = True) -> dict:
     manifest = analyses.load_manifest()
     stale = analyses.status(reg, manifest, analyses.source_versions(reg, offline=offline), root)
 
+    auto = {}
+    for a in reg.analyses:
+        if not a.template:
+            continue
+        res = next((_json(root, o) for o in a.outputs if o.endswith(".json")), None) or {}
+        auto[a.id] = {"title": a.title, "origin": a.origin, "added": a.added, "why": a.why,
+                      "ran": res.get("date", ""), "signals": res.get("signals", []),
+                      "report": next((o for o in a.outputs if o.endswith(".md")), "")}
+
     return {
+        "auto": auto,
         "meta": {"atlas_generated": meta.get("generated", ""),
                  "sources": {k: v.get("updated", "") for k, v in meta.get("sources", {}).items()}},
         "papers": {

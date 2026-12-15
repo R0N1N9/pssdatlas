@@ -71,6 +71,11 @@ def diff(old: dict, new: dict) -> dict:
         sim.append("new drugs in the simulator: " + ", ".join(added))
     d["sim"] = sim
 
+    oau, nau = old.get("auto", {}), new.get("auto", {})
+    d["auto_added"] = _added(oau, nau)
+    d["auto_signals"] = [(k, s) for k in sorted(nau) for s in nau[k]["signals"]
+                         if s not in oau.get(k, {}).get("signals", [])]
+
     oa, na = old.get("analyses", {}), new.get("analyses", {})
     d["analyses_ran"] = sorted(k for k in na if na[k]["ran"] and na[k]["ran"] != oa.get(k, {}).get("ran"))
     return d
