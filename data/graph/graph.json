@@ -2752,20 +2752,20 @@
    ]
   }
  ],
- "generated": "2026-12-10",
+ "generated": "2026-12-15",
  "ledger": {
   "fda_reports": 18811292,
   "gold_checked": 82,
   "gold_correct": 79,
-  "last_checked": "2026-12-12",
-  "papers": 522,
+  "last_checked": "2026-12-15",
+  "papers": 524,
   "papers_quoted": 63,
   "rejected": 0,
   "statements": 79,
   "statements_read": 82,
   "title_only": 57,
   "trials": 13,
-  "verified": 465
+  "verified": 467
  },
  "nodes": [
   {

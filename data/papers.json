@@ -1,5 +1,43 @@
 [
  {
+  "abstract": "Post-SSRI Sexual Dysfunction (PSSD) is a persistent and often debilitating condition that follows the discontinuation of selective serotonin reuptake inhibitors (SSRIs). It is characterized by long-term sexual dysfunction symptoms. Although there are currently no established, evidence-based treatments for this condition, its impact on patients can be substantial and warrants clinical attention. It is therefore important to explore potentially effective therapeutic approaches, including modalities such as transcranial magnetic stimulation (TMS), which may be of interest due to its targeted influence on neural circuit functioning, its capacity to induce neuroplastic processes, and its modulatory effects on neurotransmission. TMS may address the core neurobiological deficits identified in persistent post-SSRI dysfunction, leading to better sexual functions. In this publication, we aim to examine the possible effects of such interventions and propose a non-invasive neuromodulatory approach as a potential avenue for therapeutic exploration, as well as explore pathophysiology and neural correlates of PSSD.",
+  "authors": [
+   "Paczyńska M",
+   "Dębowska M",
+   "Więdłocha M",
+   "Szulc A",
+   "Dębowska W"
+  ],
+  "date": "2026-11-27",
+  "doi": "10.3389/fpsyt.2026.1925693",
+  "drugs": [],
+  "first_seen": "2026-12-15",
+  "hypotheses": [],
+  "id": "PMID:43178383",
+  "interventions": [
+   "physio"
+  ],
+  "journal": "Front Psychiatry",
+  "mesh": [],
+  "partitions": [
+   "all",
+   "ssri_snri"
+  ],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "queries": [
+   "pssd"
+  ],
+  "scope": "core",
+  "source": "pubmed",
+  "study_type": "review",
+  "symptoms": [],
+  "title": "Application of Transcranial magnetic stimulation in the treatment of sexual dysfunction associated with selective serotonin reuptake inhibitor therapy - a narrative review.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43178383/",
+  "year": 2026
+ },
+ {
   "abstract": "Obesity and metabolic syndrome are major contributors to male infertility. These conditions disrupt the hypothalamic-pituitary-gonadal (HPG) axis and compromise testicular steroidogenesis and spermatogenesis through mechanisms that include altered aromatase activity, insulin resistance, chronic inflammation, and oxidative stress. Irisin, an exercise-induced myokine, has emerged as a metabolic signal with potential effects on male reproductive function. This review summarizes irisin biology, proposed mechanisms of action, and putative functions of irisin in male reproduction, with emphasis on obesity-associated fertility impairment. Studies in high-fat diet-induced obese rodent models indicate that exogenous irisin can improve metabolic homeostasis, restore testosterone production, increase expression of key steroidogenic enzymes, and mitigate obesity-associated reductions in spermatogenesis and sperm quality. These effects are commonly attributed to anti-inflammatory, antioxidant, and cytoprotective actions, as well as modulation of cellular energy metabolism through AMP-activated protein kinase and mitogen-activated protein kinase signaling. Irisin has also been reported to influence central neuroendocrine pathways involved in gonadotropin regulation and to improve sexual behavior in rodent models of metabolic- and antidepressant-induced sexual dysfunction. However, the physiological relevance of irisin in men's reproductive physiology remains incompletely defined. Clinical evidence is largely associative, and data on irisin receptor expression and downstream signaling in the male reproductive tract are limited. Key gaps also include the regulation of irisin secretion and potential tissue-specific actions across stages of male reproductive development. Translational studies are needed to clarify irisin's actions within the HPG axis and gonads, and to evaluate its potential to mitigate obesity-related male reproductive dysfunction.",
   "authors": [
    "Batool I",
@@ -151,6 +189,44 @@
   ],
   "title": "Role of inflammatory genes in antidepressant-induced sexual dysfunction.",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42843655/",
+  "year": 2026
+ },
+ {
+  "abstract": "BACKGROUND: Sexual dysfunction is a Prevalent and distressing adverse effect of selective serotonin reuptake inhibitors (SSRIs) and frequently leads to poor treatment adherence and medication discontinuation. Cinnamomum Tamala has traditionally been used in Persian medicine as an aphrodisiac. This study aimed to assess the efficacy and safety of C. Tamala as a complementary treatment for SSRI-induced sexual dysfunction in women. METHODS: This was an 8-weeks parallel-group, double-blind, randomized, placebo-controlled trial conducted at outpatient psychiatry clinics affiliated with Iran University of Medical Sciences between September 2024 and February 2025. Fifty-eight married women aged 18-45 years receiving stable SSRI therapy and reporting decreased libido were randomly assigned in a 1:1 allocation ratio to receive either C. Tamala capsules (1000 mg/day) or placebo. The primary endpoint was the change in the total Arizona Sexual Experience Scale (ASEX) score from baseline to week 8. Between-group analyses were performed using ANCOVA adjusted for baseline ASEX scores. RESULTS: Forty-eight participants completed this study (23 in the C. Tamala group and 25 in the placebo group). Baseline ASEX total scores were comparable between groups (26.70 ± 4.52 vs. 28.20 ± 3.19; *P* = 0.134). After 8 weeks, the C. Tamala group demonstrated Significantly better improvement in total ASEX score compared with placebo (mean change: -8.26 ± 6.13 vs. -1.28 ± 2.59; adjusted mean difference: -7.11; 95% CI: -9.88 to -4.34; P < 0.001). The effect size was large (Cohen's d = 1.53, 95% CI: 0.94 to 2.12). Sensitivity intention-to-treat analysis using multiple imputations yielded consistent Findings (adjusted mean difference -6.70; 95% CI -8.39 to -5.01; P < 0.001). No serious adverse events occurred. CONCLUSION: Adjunctive treatment with Cinnamomum Tamala (1000 mg/day for 8 weeks) significantly improved SSRI-induced sexual dysfunction in women with acceptable tolerability.",
+  "authors": [
+   "Bayat M",
+   "Mohammadi-Kenari H",
+   "Ghobadi A",
+   "Gorgani Nejad-Mashizi M",
+   "Jamshidi A"
+  ],
+  "date": "2026-09-16",
+  "doi": "10.47176/mjiri.40.101",
+  "drugs": [],
+  "first_seen": "2026-12-15",
+  "hypotheses": [],
+  "id": "PMID:43169913",
+  "interventions": [],
+  "journal": "Med J Islam Repub Iran",
+  "mesh": [],
+  "partitions": [
+   "all",
+   "ssri_snri"
+  ],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "queries": [
+   "ontreatment"
+  ],
+  "scope": "adjacent",
+  "source": "pubmed",
+  "study_type": "rct",
+  "symptoms": [
+   "libido"
+  ],
+  "title": "Adjunctive Cinnamomum Tamala for Reduced Libido and Sexual Dysfunction in Women Taking SSRIs: A Single-Centre, Double-Blind, Randomized Placebo-Controlled Trial.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43169913/",
   "year": 2026
  },
  {

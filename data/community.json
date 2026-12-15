@@ -1,5 +1,21 @@
 [
  {
+  "community": "PSSD Network: media",
+  "date": "2026-11-30",
+  "drugs": [],
+  "id": "blog:www.pssdnetwork.org:media/healthline-2026-pssd",
+  "partitions": [
+   "all"
+  ],
+  "recovery": false,
+  "replies": 0,
+  "source": "blog",
+  "symptoms": [],
+  "title": "HealthLine: The Long-Term Effects of Antidepressants, What to Expect",
+  "treatments": [],
+  "url": "https://www.pssdnetwork.org/media/healthline-2026-pssd"
+ },
+ {
   "community": "RxISK",
   "date": "2026-11-16",
   "drugs": [],
@@ -1409,27 +1425,6 @@
   "title": "Medshadow: Blunted Before They Can Bloom — How Antidepressants Might Disrupt Sexual Development in Youth",
   "treatments": [],
   "url": "https://www.pssdnetwork.org/media/medshadow-pssd"
- },
- {
-  "community": "PSSD Network: media",
-  "date": "2025-06-29",
-  "drugs": [],
-  "id": "blog:www.pssdnetwork.org:media/cover-up-for-profit-pssd",
-  "partitions": [
-   "all",
-   "ssri_snri"
-  ],
-  "recovery": false,
-  "replies": 0,
-  "source": "blog",
-  "symptoms": [
-   "genital_numbness",
-   "libido",
-   "blunting"
-  ],
-  "title": "Cover-Up for Profit: How Psychiatry Suppressed the Truth About Irreversible PSSD—For Decades",
-  "treatments": [],
-  "url": "https://www.pssdnetwork.org/media/cover-up-for-profit-pssd"
  },
  {
   "community": "Mad in America",
