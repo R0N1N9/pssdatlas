@@ -1,7 +1,7 @@
 {
   "scoreboard": {
-    "verified_at_utc": "2026-12-12T00:50:55.262878+00:00",
-    "pipeline_latency_seconds": 24.13,
+    "verified_at_utc": "2026-12-15T01:01:22.285628+00:00",
+    "pipeline_latency_seconds": 24.51,
     "rdkit_version": "2026.09.3",
     "total_molecules": 12,
     "smiles_validity_passed": 12,
