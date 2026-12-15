@@ -9,17 +9,19 @@ dependencies = []
 pssd-atlas = "pssd_atlas.cli:main"
 genesislab = "pssd.graph.cli:main"
 pssdsim = "pssd.sim.cli:main"
+pssd-assist = "pssd.assist.__main__:main"
 
 [build-system]
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
-packages = ["pssd", "pssd.analyses", "pssd.core", "pssd.discover", "pssd.graph", "pssd.loop", "pssd.sim", "pssd.vocab", "pssd_atlas"]
+packages = ["pssd", "pssd.analyses", "pssd.assist", "pssd.core", "pssd.discover", "pssd.graph", "pssd.loop", "pssd.sim", "pssd.vocab", "pssd_atlas"]
 
 [tool.setuptools.package-data]
 "pssd.vocab" = ["vocab.toml"]
 "pssd.analyses" = ["registry.toml", "generated.toml"]
+"pssd.assist" = ["catalogue.json"]
 "pssd.graph" = ["template.html", "app.js"]
 "pssd.sim" = ["web/*"]
 pssd_atlas = ["config.toml", "template.html", "app.js", "guide.toml"]

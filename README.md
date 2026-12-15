@@ -6,6 +6,7 @@
 > - **Just want to browse the studies?** Open the [report page](docs/index.html) and use the *Plain English* switch at the top.
 > - **Live site:** https://r0n1n9.github.io/pssdatlas/ with tabs for the Atlas, the evidence graph, the simulator and the weekly reports.
 > - **What changed this week?** Read the [latest research report](https://r0n1n9.github.io/pssdatlas/reports/) ([Markdown](reports/latest.md)). A new one is written every Monday, with a ranked agenda of what to look at next.
+> - **Want a free local AI model to review the reports and suggest next steps, or a prompt to hand the work to Claude?** Run `python -m pssd.assist` and see **[LOCAL_AI.md](LOCAL_AI.md)**.
 > - **What do the papers actually say?** The [evidence graph](docs/evidence/index.html) quotes only sentences checked against PubMed. The [simulator](docs/sim/index.html) explores one hypothesis.
 >
 > Not medical advice.
@@ -242,6 +243,7 @@ pssd/               shared foundation for every module (being merged in; see bel
   loop/             weekly research loop: diff against last week, agenda, report (python -m pssd.loop run)
   graph/            GenesisLab evidence graph (formerly R0N1N9/genesislab): python -m pssd.graph
   sim/              hypothesis simulator (formerly R0N1N9/pssdsim): python -m pssd.sim
+  assist/           local AI helper for your own computer (Ollama / LM Studio / Claude): python -m pssd.assist
 pssd_atlas/
   cli.py            update, report, new, serve, import
   pubmed.py, europepmc.py, trials.py, faers.py, targets.py
