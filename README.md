@@ -4,7 +4,8 @@
 > - **New to this, or a patient or family member?** Read **[GUIDE.md](GUIDE.md)**: what PSSD is, what this project has found, and what the findings do and do not mean, in plain English.
 > - **Researcher or clinician?** Read **[RESEARCHERS.md](RESEARCHERS.md)**: every analysis with its methods, numbers, limitations and how to reproduce it.
 > - **Just want to browse the studies?** Open the [report page](docs/index.html) and use the *Plain English* switch at the top.
-> - **What changed this week?** Read the [latest research report](reports/latest.md). A new one is written every Monday, with a ranked agenda of what to look at next.
+> - **Live site:** https://r0n1n9.github.io/pssdatlas/ with tabs for the Atlas, the evidence graph, the simulator and the weekly reports.
+> - **What changed this week?** Read the [latest research report](https://r0n1n9.github.io/pssdatlas/reports/) ([Markdown](reports/latest.md)). A new one is written every Monday, with a ranked agenda of what to look at next.
 > - **What do the papers actually say?** The [evidence graph](docs/evidence/index.html) quotes only sentences checked against PubMed. The [simulator](docs/sim/index.html) explores one hypothesis.
 >
 > Not medical advice.

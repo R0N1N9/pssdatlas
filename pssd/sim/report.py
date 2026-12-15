@@ -8,6 +8,8 @@ import re
 from pathlib import Path
 from typing import Dict, List
 
+from pssd.site import with_tabs
+
 from .analysis import DRUG_SCALE_RANGE, INCIDENCE_TARGET, PERTURB_SIGMA
 from .atlas_sync import load_atlas_snapshot
 from .cohorts import ARCHETYPES, PUSH_TERMS, sample_vulnerabilities
@@ -74,7 +76,8 @@ def render_html_dashboard(results: Dict[str, object]) -> str:
     template = (WEB_DIR / "template.html").read_text(encoding="utf-8")
     model_js = (WEB_DIR / "model.js").read_text(encoding="utf-8")
     data = json.dumps(page_data(results), separators=(",", ":")).replace("</", "<\\/")
-    return template.replace("/*__MODEL_JS__*/", model_js).replace("__DATA_JSON__", data)
+    page = template.replace("/*__MODEL_JS__*/", model_js).replace("__DATA_JSON__", data)
+    return with_tabs(page, "sim", "../")
 
 
 # Ideas shown on the evidence page, in order. Papers and compounds are grouped by axis.
@@ -134,7 +137,7 @@ def workbench_data(bundle: Dict[str, object]) -> Dict[str, object]:
 def render_workbench_page(bundle: Dict[str, object]) -> str:
     template = (WEB_DIR / "workbench.html").read_text(encoding="utf-8")
     data = json.dumps(workbench_data(bundle), separators=(",", ":")).replace("</", "<\\/")
-    return template.replace("__DATA_JSON__", data)
+    return with_tabs(template.replace("__DATA_JSON__", data), "sim", "../")
 
 
 def _pct(x: float, digits: int = 0) -> str:

@@ -19,9 +19,9 @@ FAMILY = [
     {"id": "rxisk", "name": "RoninRxISK", "role": "Start here: what PSSD is and how to report it",
      "url": "https://r0n1n9.github.io/roninrxisk/"},
     {"id": "atlas", "name": "PSSD Atlas", "role": "Every paper, trial and FDA signal",
-     "url": "https://r0n1n9.github.io/roninrxisk/atlas/"},
+     "url": "https://r0n1n9.github.io/pssdatlas/"},
     {"id": "genesislab", "name": "GenesisLab", "role": "What the papers actually say, sentence by sentence",
-     "url": "https://r0n1n9.github.io/roninrxisk/genesislab/"},
+     "url": "https://r0n1n9.github.io/pssdatlas/evidence/"},
     {"id": "sim", "name": "pssdsim", "role": "A what-if simulator of the hypotheses",
-     "url": "https://r0n1n9.github.io/pssdsim/"},
+     "url": "https://r0n1n9.github.io/pssdatlas/sim/"},
 ]

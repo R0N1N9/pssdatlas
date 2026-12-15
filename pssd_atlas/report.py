@@ -6,6 +6,8 @@ import json
 import tomllib
 from pathlib import Path
 
+from pssd.site import with_tabs
+
 from . import classify
 from .config import Config
 
@@ -46,5 +48,6 @@ def build(cfg: Config, data: Path, out: Path) -> None:
     app = TEMPLATE.with_name("app.js").read_text(encoding="utf-8")
     # Replace the script first so text inside the data can never be mistaken for the placeholder.
     html = TEMPLATE.read_text(encoding="utf-8").replace("/*__APP__*/", app).replace("/*__DATA__*/null", blob)
+    html = with_tabs(html, "atlas", "")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(html, encoding="utf-8")
