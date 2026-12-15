@@ -2,8 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("pssd-sim-theme")||"dark"}catch(e){document.documentElement.dataset.theme="dark"}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>pssdsim: why might symptoms stay after the drug is gone?</title>
+<title>PSSD sim: why might symptoms stay after the drug is gone?</title>
 <meta name="description" content="An interactive model of one hypothesis about persistent post-drug syndromes. Not medical advice.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,7 +37,7 @@ a { color: var(--iris); text-underline-offset: 3px; }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
 
 /* top bar */
-.top { position: sticky; top: 0; z-index: 10; background: rgba(236,238,246,.86); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.top { position: sticky; top: 0; z-index: 10; background: var(--top-bg); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
 .top .wrap { display: flex; align-items: center; gap: 28px; height: 56px; }
 .mark { font: 700 20px/1 var(--display); letter-spacing: -0.02em; color: var(--ink); text-decoration: none; }
 .top nav { display: flex; gap: 22px; margin-left: auto; overflow-x: auto; white-space: nowrap; }
@@ -73,7 +74,6 @@ select {
   border: 1px solid rgba(255,255,255,.28);
   background: rgba(255,255,255,.08) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23B9BDF0' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center;
 }
-select option { color: #171A36; }
 .seg { display: flex; border: 1px solid rgba(255,255,255,.28); border-radius: 10px; overflow: hidden; }
 .seg button { flex: 1; font: 500 15px/1 var(--body); color: #EDEEFB; background: transparent; border: 0; padding: 11px 4px; cursor: pointer; }
 .seg button + button { border-left: 1px solid rgba(255,255,255,.28); }
@@ -108,7 +108,7 @@ h2 { font: 700 clamp(30px, 3.6vw, 44px)/1.05 var(--display); letter-spacing: -0.
 .fig svg text { font-family: var(--body); fill: var(--ink-2); font-size: 13px; }
 
 .sentence { font: 500 20px/1.8 var(--display); letter-spacing: -0.012em; margin: 0 0 18px; }
-.sentence select { width: auto; display: inline-block; font: inherit; color: var(--ink); padding: 2px 30px 2px 10px; border: 0; border-radius: 8px; background-color: #DDE0F3; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2352577A' stroke-width='2'/%3E%3C/svg%3E"); }
+.sentence select { width: auto; display: inline-block; font: inherit; color: var(--ink); padding: 2px 30px 2px 10px; border: 0; border-radius: 8px; background-color: var(--soft); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2352577A' stroke-width='2'/%3E%3C/svg%3E"); }
 .sentence strong { color: var(--stuck-ink); font-weight: 700; }
 .busy { opacity: .45; transition: opacity .15s; }
 
@@ -118,16 +118,16 @@ h2 { font: 700 clamp(30px, 3.6vw, 44px)/1.05 var(--display); letter-spacing: -0.
 /* treatment chips */
 .chips { display: grid; gap: 8px; margin: 20px 0 14px; }
 .chip { display: flex; gap: 12px; align-items: center; text-align: left; width: 100%; font: 500 16px/1.25 var(--body); color: var(--ink); background: var(--paper); border: 1.5px solid var(--line); border-radius: 12px; padding: 11px 14px; cursor: pointer; }
-.chip .box { flex: none; width: 20px; height: 20px; border-radius: 6px; border: 1.5px solid #9CA2C4; display: grid; place-items: center; }
+.chip .box { flex: none; width: 20px; height: 20px; border-radius: 6px; border: 1.5px solid var(--box-line); display: grid; place-items: center; }
 .chip small { display: block; color: var(--ink-2); font-weight: 400; font-size: 13.5px; }
-.chip[aria-pressed=true] { border-color: var(--iris); background: #E9E8FD; }
+.chip[aria-pressed=true] { border-color: var(--iris); background: var(--chip-on); }
 .chip[aria-pressed=true] .box { background: var(--iris); border-color: var(--iris); }
 .chip[aria-pressed=true] .box::after { content: ""; width: 9px; height: 5px; border: solid #fff; border-width: 0 0 2px 2px; transform: rotate(-45deg) translate(1px, -1px); }
 .quick { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 15px; color: var(--ink-2); }
-.quick button { font: 500 15px/1 var(--body); color: var(--iris); background: transparent; border: 1.5px solid #B9B6F5; border-radius: 999px; padding: 8px 14px; cursor: pointer; }
-.quick button:hover { background: #E9E8FD; }
+.quick button { font: 500 15px/1 var(--body); color: var(--iris); background: transparent; border: 1.5px solid var(--pill-line); border-radius: 999px; padding: 8px 14px; cursor: pointer; }
+.quick button:hover { background: var(--chip-on); }
 
-.outcome-bar { display: flex; height: 44px; border-radius: 10px; overflow: hidden; background: #E3E6F2; }
+.outcome-bar { display: flex; height: 44px; border-radius: 10px; overflow: hidden; background: var(--track); }
 .outcome-bar div { transition: width .35s ease; min-width: 0; }
 .outcome-nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 14px; }
 .outcome-nums b { display: block; font: 700 28px/1 var(--display); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
@@ -158,12 +158,28 @@ footer p { max-width: 80ch; margin: 0 0 8px; }
   .stage { border-radius: 18px; }
   .verdict { font-size: 18px; }
   .top nav { display: none; }
+  .theme-toggle { margin-left: auto; }
   .outcome-nums b { font-size: 22px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .outcome-bar div { transition: none; }
 }
+
+:root { color-scheme: light; --top-bg: rgba(236,238,246,.86); --soft: #DDE0F3; --chip-on: #E9E8FD; --pill-line: #B9B6F5; --box-line: #9CA2C4; --track: #E3E6F2; --band: #E3E5F6; --dot: #C9CDE4; --muted-bar: #9AA0C6; --range: #BFC3E6; --weak-bg: #FCE7C4; --weak-ink: #6B3F00; --dash: #A9AFCF; }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --mist: #0B0D22; --paper: #161935; --ink: #E8EAF8; --ink-2: #A3A8CC; --line: #2A2E58;
+  --night: #14173A; --night-2: #262B6B;
+  --well-ink: #3ED6B5; --stuck-ink: #FFB04A; --iris: #9A94FF;
+  --top-bg: rgba(11,13,34,.86); --soft: #262A52; --chip-on: #25235A; --pill-line: #4C47A8; --box-line: #5A5F8A;
+  --track: #22264A; --band: #1E2245; --dot: #353B6A; --muted-bar: #4E547F; --range: #3A3F70;
+  --weak-bg: #4A3412; --weak-ink: #FFCF8A; --dash: #4A5080;
+}
+:root[data-theme="dark"] .stage { box-shadow: 0 0 0 1px var(--line); }
+.theme-toggle { flex: none; font: 500 14px/1 var(--body); color: var(--ink-2); background: transparent; border: 1.5px solid var(--line); border-radius: 999px; padding: 7px 12px; cursor: pointer; }
+.theme-toggle:hover { color: var(--ink); border-color: var(--ink-2); }
+select option { color: var(--ink); background: var(--paper); }
 </style>
 </head>
 <body>
@@ -171,7 +187,7 @@ footer p { max-width: 80ch; margin: 0 0 8px; }
 
 <header class="top">
   <div class="wrap">
-    <a class="mark" href="#top">pssdsim</a>
+    <a class="mark" href="#top">PSSD sim</a>
     <nav aria-label="Sections">
       <a href="#how-common">How common</a>
       <a href="#reality">Reality check</a>
@@ -179,6 +195,7 @@ footer p { max-width: 80ch; margin: 0 0 8px; }
       <a href="#limits">Limits</a>
       <a href="workbench.html">The evidence</a>
     </nav>
+    <button class="theme-toggle" id="themeToggle" type="button"></button>
   </div>
 </header>
 
@@ -331,7 +348,7 @@ footer p { max-width: 80ch; margin: 0 0 8px; }
 <footer>
   <div class="wrap">
     <p id="sources"></p>
-    <p><a href="workbench.html">The published evidence behind each idea</a>. <a href="report.md">Full numbers as a text report</a>. <a href="https://github.com/R0N1N9/pssdsim">Source code and method</a>.</p>
+    <p><a href="workbench.html">The published evidence behind each idea</a>. <a href="report.md">Full numbers as a text report</a>. <a href="https://github.com/R0N1N9/pssdatlas/tree/main/pssd/sim">Source code and method</a>.</p>
   </div>
 </footer>
 
@@ -738,7 +755,7 @@ function drawMultiples() {
     let d = "";
     for (let i = 0; i < n; i += 3) { const v = a.good_high ? tr[i][1][k] : 1 - tr[i][1][k]; d += (i ? "L" : "M") + x(i).toFixed(1) + " " + (4 + (1 - v) * (H - 8)).toFixed(1); }
     return `<div class="multi"><h4>${esc(a.plain)}</h4><small>${esc(a.name)}</small>
-      <svg viewBox="0 0 ${W} ${H}"><rect x="${x(LEAD)}" y="0" width="${x(LEAD + state.days) - x(LEAD)}" height="${H}" fill="#E3E5F6"/>
+      <svg viewBox="0 0 ${W} ${H}"><rect x="${x(LEAD)}" y="0" width="${x(LEAD + state.days) - x(LEAD)}" height="${H}" fill="${css("--band")}"/>
       <path d="${d}" fill="none" stroke="${C.ink}" stroke-width="2"/><line x1="${x(frame)}" x2="${x(frame)}" y1="0" y2="${H}" stroke="${C.iris}" stroke-width="1.5"/></svg></div>`;
   }).join("");
 }
@@ -765,7 +782,7 @@ function drawCommon() {
   let dots = "";
   for (let i = 0; i < 1000; i++) {
     const cx = (cell / 2 + (i % 50) * cell).toFixed(1), cy = (cell / 2 + Math.floor(i / 50) * cell).toFixed(1);
-    dots += lit.has(i) ? `<circle cx="${cx}" cy="${cy}" r="${(cell * 0.42).toFixed(1)}" fill="${C.stuck}" stroke="${css("--stuck-ink")}" stroke-width="1.5"/>` : `<circle cx="${cx}" cy="${cy}" r="${(cell * 0.27).toFixed(1)}" fill="#C9CDE4"/>`;
+    dots += lit.has(i) ? `<circle cx="${cx}" cy="${cy}" r="${(cell * 0.42).toFixed(1)}" fill="${C.stuck}" stroke="${css("--stuck-ink")}" stroke-width="1.5"/>` : `<circle cx="${cx}" cy="${cy}" r="${(cell * 0.27).toFixed(1)}" fill="${css("--dot")}"/>`;
   }
   box($("dots"), W, Math.ceil(cell * 20));
   $("dots").innerHTML = dots;
@@ -806,7 +823,7 @@ function drawDrugBars() {
     const y = i * rowH, w = Math.max(2, (d.risk / max) * barMax), cur = d.id === state.drug;
     const label = d.risk < 0.0001 ? "under 0.01%" : pct(d.risk, 2);
     return `<text x="${nameW - 10}" y="${y + 19}" text-anchor="end"${cur ? ' style="fill:var(--ink);font-weight:700"' : ' style="fill:var(--ink)"'}>${cap(d.id)}</text>
-      <rect x="${nameW}" y="${y + 6}" width="${w.toFixed(1)}" height="17" rx="3" fill="${cur ? C.iris : "#9AA0C6"}"/>
+      <rect x="${nameW}" y="${y + 6}" width="${w.toFixed(1)}" height="17" rx="3" fill="${cur ? C.iris : css("--muted-bar")}"/>
       <text x="${(nameW + 8 + w).toFixed(1)}" y="${y + 19}">${label}</text>`;
   }).join("");
   const unc = D.drugs.filter((d) => !d.covered).map((d) => cap(d.id));
@@ -843,7 +860,7 @@ function drawReality() {
       const right = r.predicted_risk == null ? `<text x="${mid + half}" y="${y + 17}" style="font-style:italic">${W < 480 ? "no data" : "no data, model is silent"}</text>`
         : `<rect x="${mid + half}" y="${y + 3}" width="${wr(r.predicted_risk).toFixed(1)}" height="18" rx="3" fill="${C.iris}"/><text x="${(mid + half + 8 + wr(r.predicted_risk)).toFixed(1)}" y="${y + 17}">${r.predicted_risk < 0.0001 ? "under 0.01%" : pct(r.predicted_risk, 2)}</text>`;
       return `<text x="${mid}" y="${y + 17}" text-anchor="middle" style="fill:var(--ink);font-weight:${r.signal ? 700 : 400}">${cap(r.drug)}</text>
-        <rect x="${(mid - half - a).toFixed(1)}" y="${y + 3}" width="${a.toFixed(1)}" height="18" rx="3" fill="${r.signal ? C.ink : "#9AA0C6"}"/>
+        <rect x="${(mid - half - a).toFixed(1)}" y="${y + 3}" width="${a.toFixed(1)}" height="18" rx="3" fill="${r.signal ? C.ink : css("--muted-bar")}"/>
         <text x="${(mid - half - 8 - a).toFixed(1)}" y="${y + 17}" text-anchor="end">${r.ror.toFixed(1)}×</text>${right}`;
     }).join("");
 }
@@ -857,7 +874,7 @@ $("quickBtns").innerHTML = D.robustness.by_size.slice(0, 4).map((r) => `<button 
 $("quickBtns").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; state.targets = new Set(D.robustness.by_size[+b.dataset.n - 1].best_targets); drawUnstuck(); });
 
 const defaultCases = D.robustness.cases.filter((c) => c.variant === 0);
-const archColors = ["#171A36", "#5048E5", "#0B7D66", "#A45F00"];
+const archColors = [css("--ink"), css("--iris"), css("--well-ink"), css("--stuck-ink")];
 
 function drawUnstuck() {
   const ids = D.targets.map((t) => t.id).filter((id) => state.targets.has(id));
@@ -889,7 +906,7 @@ function drawUnstuck() {
     const a = D.archetypes.find((x) => x.id === c.archetype);
     legend += `<span><i style="background:${archColors[i % 4]}"></i>${esc(a ? a.label : c.archetype)}</span>`;
   });
-  el.innerHTML = `<rect x="${X(0)}" y="30" width="${X(120) - X(0)}" height="170" fill="#E3E5F6"/>
+  el.innerHTML = `<rect x="${X(0)}" y="30" width="${X(120) - X(0)}" height="170" fill="${css("--band")}"/>
     <text x="${X(60)}" y="20" text-anchor="middle">${W < 480 ? "4 months treated" : "4 months of treatment"}</text><text x="${X(165)}" y="20" text-anchor="middle">${W < 480 ? "then nothing" : "3 months with nothing"}</text>
     <line x1="${L}" x2="${W - Rm}" y1="${Y(M.RECOVERED)}" y2="${Y(M.RECOVERED)}" stroke="${css("--well-ink")}" stroke-dasharray="4 4" stroke-width="1.5"/><text x="${W - Rm + 6}" y="${Y(M.RECOVERED) + 4}" style="fill:var(--well-ink)">well</text>
     <line x1="${L}" x2="${W - Rm}" y1="200" y2="200" stroke="${C.line}"/><text x="${L - 8}" y="204" text-anchor="end">0</text><text x="${L - 8}" y="34" text-anchor="end">100%</text>
@@ -905,7 +922,7 @@ function drawRobustnessCharts() {
   box(el, W, 262);
   const X = (i) => L + 26 + i * ((W - L - Rm - 52) / (bs.length - 1)), Y = (v) => 206 - v * 170;
   el.innerHTML = [0, 0.5, 1].map((v) => `<line x1="${L}" x2="${W - Rm}" y1="${Y(v)}" y2="${Y(v)}" stroke="${C.line}"/><text x="${L - 8}" y="${Y(v) + 4}" text-anchor="end">${pct(v)}</text>`).join("") +
-    bs.map((r, i) => `<rect x="${X(i) - 9}" y="${Y(r.best) - 9}" width="18" height="${Y(r.worst) - Y(r.best) + 18}" rx="9" fill="#BFC3E6"/>
+    bs.map((r, i) => `<rect x="${X(i) - 9}" y="${Y(r.best) - 9}" width="18" height="${Y(r.worst) - Y(r.best) + 18}" rx="9" fill="${css("--range")}"/>
       <circle cx="${X(i)}" cy="${Y(r.median)}" r="6" fill="${C.ink}"/>
       <text x="${X(i)}" y="232" text-anchor="middle" style="fill:var(--ink)">${r.size}</text>`).join("") + `<text x="${(L + W - Rm) / 2}" y="256" text-anchor="middle">systems treated at once</text>`;
 
@@ -944,6 +961,14 @@ drawStatic();
 changed(true);
 let rz = 0, lastW = innerWidth;
 addEventListener("resize", () => { if (innerWidth === lastW) return; lastW = innerWidth; clearTimeout(rz); rz = setTimeout(() => { drawStatic(); drawCommon(); drawDrugBars(); drawLandscape(); }, 150); });
+})();
+</script>
+<script>
+(function () {
+  const b = document.getElementById("themeToggle"), dark = document.documentElement.dataset.theme !== "light";
+  b.textContent = dark ? "Light mode" : "Dark mode";
+  b.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+  b.addEventListener("click", () => { try { localStorage.setItem("pssd-sim-theme", dark ? "light" : "dark"); } catch (e) {} location.reload(); });
 })();
 </script>
 </body>

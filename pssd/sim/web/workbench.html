@@ -2,8 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("pssd-sim-theme")||"dark"}catch(e){document.documentElement.dataset.theme="dark"}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>pssdsim: what the published evidence says</title>
+<title>PSSD sim: what the published evidence says</title>
 <meta name="description" content="Papers and compounds researchers have linked to each idea about persistent post-drug syndromes, with every citation checked. Not medical advice.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -37,7 +38,7 @@ a { color: var(--iris); text-underline-offset: 3px; }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
 
 /* top bar */
-.top { position: sticky; top: 0; z-index: 10; background: rgba(236,238,246,.86); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.top { position: sticky; top: 0; z-index: 10; background: var(--top-bg); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
 .top .wrap { display: flex; align-items: center; gap: 28px; height: 56px; }
 .mark { font: 700 20px/1 var(--display); letter-spacing: -0.02em; color: var(--ink); text-decoration: none; }
 .top nav { display: flex; gap: 22px; margin-left: auto; overflow-x: auto; white-space: nowrap; }
@@ -71,8 +72,8 @@ h2 { font: 700 clamp(30px, 3.6vw, 44px)/1.05 var(--display); letter-spacing: -0.
 .idea { padding: 56px 0; border-top: 1px solid var(--line); }
 .idea h2 { max-width: 24ch; margin-bottom: 8px; }
 .idea .subtitle { color: var(--ink-2); margin: 0 0 6px; max-width: 70ch; }
-.tier { display: inline-block; font-size: 14px; color: var(--ink); background: #DDE0F3; border-radius: 6px; padding: 3px 9px; }
-.tier.weak { background: #FCE7C4; color: #6B3F00; }
+.tier { display: inline-block; font-size: 14px; color: var(--ink); background: var(--soft); border-radius: 6px; padding: 3px 9px; }
+.tier.weak { background: var(--weak-bg); color: var(--weak-ink); }
 .cols { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 40px; margin-top: 28px; align-items: start; }
 .cols h3 { font: 700 20px/1.2 var(--display); letter-spacing: -0.015em; margin: 0 0 14px; }
 .paper { background: var(--paper); border-radius: 16px; padding: 20px 22px; }
@@ -80,7 +81,7 @@ h2 { font: 700 clamp(30px, 3.6vw, 44px)/1.05 var(--display); letter-spacing: -0.
 .paper .take { margin: 8px 0 10px; }
 .paper blockquote { margin: 0 0 10px; padding-left: 14px; border-left: 3px solid var(--line); color: var(--ink-2); font-size: 15px; line-height: 1.5; }
 .paper cite { font-style: normal; font-size: 14px; color: var(--ink-2); display: block; }
-.missing { margin-top: 16px; padding: 16px 20px; border-radius: 16px; border: 1.5px dashed #A9AFCF; }
+.missing { margin-top: 16px; padding: 16px 20px; border-radius: 16px; border: 1.5px dashed var(--dash); }
 .missing b { display: block; margin-bottom: 4px; }
 .missing p { margin: 0; color: var(--ink-2); font-size: 15.5px; }
 .mol { background: var(--night); color: #EDEEFB; border-radius: 16px; overflow: hidden; }
@@ -104,8 +105,8 @@ h2 { font: 700 clamp(30px, 3.6vw, 44px)/1.05 var(--display); letter-spacing: -0.
 .gate b { font: 700 28px/1 var(--display); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; display: block; }
 .gate span { display: block; font-size: 14.5px; color: var(--ink-2); margin-top: 6px; line-height: 1.35; }
 .dl { display: flex; flex-wrap: wrap; gap: 10px; }
-.dl button { font: 500 15px/1 var(--body); color: var(--iris); background: transparent; border: 1.5px solid #B9B6F5; border-radius: 999px; padding: 10px 16px; cursor: pointer; }
-.dl button:hover { background: #E9E8FD; }
+.dl button { font: 500 15px/1 var(--body); color: var(--iris); background: transparent; border: 1.5px solid var(--pill-line); border-radius: 999px; padding: 10px 16px; cursor: pointer; }
+.dl button:hover { background: var(--chip-on); }
 footer { border-top: 1px solid var(--line); padding: 32px 0 56px; color: var(--ink-2); font-size: 15px; }
 footer p { max-width: 80ch; margin: 0 0 8px; }
 
@@ -121,16 +122,32 @@ footer p { max-width: 80ch; margin: 0 0 8px; }
   .mol dl { grid-template-columns: repeat(2, auto); }
   .top nav a:not([aria-current]) { display: none; }
 }
+
+:root { color-scheme: light; --top-bg: rgba(236,238,246,.86); --soft: #DDE0F3; --chip-on: #E9E8FD; --pill-line: #B9B6F5; --box-line: #9CA2C4; --track: #E3E6F2; --band: #E3E5F6; --dot: #C9CDE4; --muted-bar: #9AA0C6; --range: #BFC3E6; --weak-bg: #FCE7C4; --weak-ink: #6B3F00; --dash: #A9AFCF; }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --mist: #0B0D22; --paper: #161935; --ink: #E8EAF8; --ink-2: #A3A8CC; --line: #2A2E58;
+  --night: #14173A; --night-2: #262B6B;
+  --well-ink: #3ED6B5; --stuck-ink: #FFB04A; --iris: #9A94FF;
+  --top-bg: rgba(11,13,34,.86); --soft: #262A52; --chip-on: #25235A; --pill-line: #4C47A8; --box-line: #5A5F8A;
+  --track: #22264A; --band: #1E2245; --dot: #353B6A; --muted-bar: #4E547F; --range: #3A3F70;
+  --weak-bg: #4A3412; --weak-ink: #FFCF8A; --dash: #4A5080;
+}
+:root[data-theme="dark"] .stage { box-shadow: 0 0 0 1px var(--line); }
+.theme-toggle { flex: none; font: 500 14px/1 var(--body); color: var(--ink-2); background: transparent; border: 1.5px solid var(--line); border-radius: 999px; padding: 7px 12px; cursor: pointer; }
+.theme-toggle:hover { color: var(--ink); border-color: var(--ink-2); }
+select option { color: var(--ink); background: var(--paper); }
 </style>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="mark" href="index.html">pssdsim</a>
+    <a class="mark" href="index.html">PSSD sim</a>
     <nav aria-label="Pages">
       <a href="index.html">The model</a>
       <a href="workbench.html" aria-current="page">The evidence</a>
     </nav>
+    <button class="theme-toggle" id="themeToggle" type="button"></button>
   </div>
 </header>
 <main>
@@ -160,7 +177,7 @@ footer p { max-width: 80ch; margin: 0 0 8px; }
 <footer>
   <div class="wrap">
     <p id="sources"></p>
-    <p><a href="index.html">Back to the model</a>. <a href="https://github.com/R0N1N9/pssdsim">Source code and method</a>.</p>
+    <p><a href="index.html">Back to the model</a>. <a href="https://github.com/R0N1N9/pssdatlas/tree/main/pssd/sim">Source code and method</a>.</p>
   </div>
 </footer>
 <script id="data" type="application/json">__DATA_JSON__</script>
@@ -218,16 +235,24 @@ function save(name, text, type) {
 }
 document.querySelector(".dl").addEventListener("click", (e) => {
   const b = e.target.closest("button"); if (!b) return;
-  if (b.dataset.dl === "bib") save("pssdsim-citations.bib", W.bibtex, "text/plain");
-  if (b.dataset.dl === "sdf") save("pssdsim-structures.sdf", W.sdf, "chemical/x-mdl-sdfile");
+  if (b.dataset.dl === "bib") save("pssd-sim-citations.bib", W.bibtex, "text/plain");
+  if (b.dataset.dl === "sdf") save("pssd-sim-structures.sdf", W.sdf, "chemical/x-mdl-sdfile");
   if (b.dataset.dl === "csv") {
     const cols = ["name", "axis", "clinical_status", "evidence_tier", "pubchem_cid", "canonical_smiles", "inchikey", "formula", "mw", "clogp", "tpsa", "hbd", "hba", "cns_mpo", "cns_bbb_class"];
     const q = (v) => '"' + String(v == null ? "" : v).replace(/"/g, '""') + '"';
     const rows = groups.flatMap((g) => g.molecules).map((m) => cols.map((c) => q(m[c])).join(","));
-    save("pssdsim-compounds.csv", cols.join(",") + "\n" + rows.join("\n"), "text/csv");
+    save("pssd-sim-compounds.csv", cols.join(",") + "\n" + rows.join("\n"), "text/csv");
   }
 });
 $("sources").textContent = "Structures from PubChem, computed with RDKit " + (sb.rdkit_version || "") + ". Papers from Europe PMC and PubMed. Page built " + W.generated + ".";
+})();
+</script>
+<script>
+(function () {
+  const b = document.getElementById("themeToggle"), dark = document.documentElement.dataset.theme !== "light";
+  b.textContent = dark ? "Light mode" : "Dark mode";
+  b.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+  b.addEventListener("click", () => { try { localStorage.setItem("pssd-sim-theme", dark ? "light" : "dark"); } catch (e) {} location.reload(); });
 })();
 </script>
 </body>
