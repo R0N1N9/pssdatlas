@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly research report, 2026-W51</title>
+<style>
+:root { --bg:#f6f5f2; --surface:#fcfcfb; --text:#1d1d1b; --muted:#6b6a64; --border:#dedcd5; --link:#2f6f5e; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#111110; --surface:#1a1a19; --text:#e9e7e1; --muted:#a19f97; --border:#34332f; --link:#8fc6b4; }
+}
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; }
+main { max-width:860px; margin:0 auto; padding:28px 20px 60px; }
+a { color:var(--link); }
+h1 { font-size:28px; line-height:1.25; margin:8px 0 12px; }
+h2 { font-size:21px; margin:34px 0 10px; padding-top:14px; border-top:1px solid var(--border); }
+h3 { font-size:17px; margin:22px 0 6px; }
+ul { padding-left:22px; } li { margin:6px 0; }
+code { font:13px ui-monospace,SFMono-Regular,Menlo,monospace; color:var(--muted); }
+.note { color:var(--muted); font-size:14px; }
+.archive { background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:14px 18px; margin:0 0 24px; }
+.archive a { margin-right:14px; white-space:nowrap; }
+</style>
+</head>
+<body>
+<!--pssd-tabs--><style>.pssd-tabs{all:initial;display:block;background:#1c1e1d;border-bottom:1px solid #2f3331;font:500 14px/1 system-ui,-apple-system,'Segoe UI',sans-serif;position:relative;z-index:30}.pssd-tabs nav{display:flex;align-items:stretch;gap:2px;max-width:1200px;margin:0 auto;padding:0 12px;overflow-x:auto;white-space:nowrap}.pssd-tabs .home{color:#e9e7e1;font-weight:700;letter-spacing:.01em;padding:13px 14px 13px 4px;text-decoration:none}.pssd-tabs a.tab{color:#b9b6ad;text-decoration:none;padding:13px 14px 11px;border-bottom:2px solid transparent}.pssd-tabs a.tab:hover{color:#fff;background:#262928}.pssd-tabs a.tab[aria-current=page]{color:#fff;border-bottom-color:#7fb3a3}.pssd-tabs a:focus-visible{outline:2px solid #7fb3a3;outline-offset:-2px}@media (max-width:560px){.pssd-tabs .home{display:none}.pssd-tabs a.tab{padding:13px 10px 11px}}</style><div class="pssd-tabs"><nav aria-label="PSSD research sites"><span class="home">PSSD research</span><a class="tab" href="../">Atlas</a><a class="tab" href="../evidence/">Evidence graph</a><a class="tab" href="../sim/">Simulator</a><a class="tab" href="../reports/" aria-current=page>Weekly reports</a></nav></div><!--/pssd-tabs-->
+<main>
+<div class="archive"><strong>All weekly reports:</strong> <a href="2026-W51.html">2026-W51</a><br><span class="note">A new report is written every Monday. Each one lists what changed in the literature, trials, drug-safety signals, quoted evidence and simulator, and a ranked agenda.</span></div>
+<h1>Weekly research report, 2026-W51</h1>
+<p><strong>2 new papers.</strong></p>
+<p>Tracking 524 papers, 13 trials, 32 drugs in the FAERS grid, 79 quoted sentences (467 of 524 abstracts matched to PubMed). Atlas data of 2026-12-15.</p>
+<h2>What changed</h2>
+<h3>Literature</h3>
+<p>2 new: by scope adjacent 1, core 1; by design rct 1, review 1; by hypothesis none.</p>
+<ul>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/43169913/">Adjunctive Cinnamomum Tamala for Reduced Libido and Sexual Dysfunction in Women Taking SSRIs: A Single-Centre, Double-Blind, Randomized Placebo-Controlled Trial.</a> (adjacent, rct, 2026)</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/43178383/">Application of Transcranial magnetic stimulation in the treatment of sexual dysfunction associated with selective serotonin reuptake inhibitor therapy - a narrative review.</a> (core, review, 2026)</li>
+</ul>
+<h3>Trials</h3>
+<p>No trial changes.</p>
+<h3>Drug-safety signals (FAERS)</h3>
+<p>No signal changes. (FAERS data refreshes quarterly.)</p>
+<h3>Quoted evidence</h3>
+<p>No new quoted sentences.</p>
+<h3>Simulator</h3>
+<p>No change in the simulator's headline results.</p>
+<h3>Analyses re-run</h3>
+<p>trial_candidates</p>
+<h2>Where things stand</h2>
+<ul>
+<li>Simulator vs FAERS: rank correlation -0.03 over 6 drugs (it fails the check). Best 2-target combination: lasting recovery in 67% of model cases.</li>
+<li>Bayesian genital-numbness signals (IC025 &gt; 0): aripiprazole, bupropion, mirtazapine, olanzapine, quetiapine.</li>
+<li>Analyses out of date: none.</li>
+</ul>
+<h2>Agenda</h2>
+<ul>
+<li>[medium] Simulator fails its FAERS check (rank correlation -0.03 over 6 drugs)<br>Calibrate the model or revise the hypothesis; more drugs with binding data would also sharpen the test.<br><code>sim-faers-check</code></li>
+</ul>
+<p><em>Not medical advice. This report describes what changed in a research data set. A signal or a model result is a reason to look closer, not evidence that a drug causes or treats anything.</em></p>
+<p class="note">Written by the weekly research loop from data in
+<a href="https://github.com/R0N1N9/pssdatlas">R0N1N9/pssdatlas</a>.
+Source: <a href="https://github.com/R0N1N9/pssdatlas/blob/main/reports/2026-W51.md">reports/2026-W51.md</a>.</p>
+</main>
+</body>
+</html>

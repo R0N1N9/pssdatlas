@@ -105,7 +105,7 @@ jobs:
         run: |
           git pull --rebase --quiet || true
           python -m pssd.loop run
-          git add reports/ data/loop/
+          git add reports/ data/loop/ docs/reports/
           if ! git diff --cached --quiet; then
             git commit -m "chore: weekly research report ($(date -u +%Y-%m-%d))"
             git push
