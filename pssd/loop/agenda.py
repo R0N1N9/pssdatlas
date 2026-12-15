@@ -65,6 +65,14 @@ def raise_items(state: dict, d: dict, today: str) -> list[dict]:
         add(f"ror:{key}:{after}", f"{key.capitalize()} {'gained' if after else 'lost'} its FAERS ROR signal",
             "Composite sexual-dysfunction endpoint, weekly Atlas grid.", "medium")
 
+    auto = state.get("auto", {})
+    for aid, sig in d.get("auto_signals", []):
+        drug, endpoint = sig.split("|", 1)
+        a = auto[aid]
+        add(f"review:{aid}:{sig}", f"Review auto-screen signal: {drug} / {endpoint.lower()}",
+            f"Bayesian IC025 > 0 in an auto-generated, unreviewed screen ({a['origin']}). Read {a['report']}, "
+            f"check the case reports, and either promote it to a hand-written analysis or close it.", "high")
+
     # Conditions: open while true, close themselves when false.
     for pid in state.get("ledger", {}).get("failed", []):
         add(f"citation:{pid}", f"Fix citation {pid}: it failed its check against the registry",

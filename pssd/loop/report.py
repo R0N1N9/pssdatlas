@@ -104,6 +104,13 @@ def render(week: str, d: dict, state: dict, agenda: dict, agenda_change: dict) -
         a("### Simulator")
         w.extend([f"- {s}" for s in d["sim"]] or ["No change in the simulator's headline results."])
         a("")
+        a("### Self-generated analyses")
+        auto = state.get("auto", {})
+        lines = [f"- New ({auto[k]['origin']}): {auto[k]['title']}. Why: {auto[k]['why']}." for k in d.get("auto_added", [])]
+        lines += [f"- Signal in {k}: {s.split('|')[0]} / {s.split('|')[1].lower()} (unreviewed; see `{auto[k]['report']}`)"
+                  for k, s in d.get("auto_signals", [])]
+        w.extend(lines or ["None added this week."])
+        a("")
         if d["analyses_ran"]:
             a("### Analyses re-run")
             a(", ".join(d["analyses_ran"]))
@@ -118,6 +125,11 @@ def render(week: str, d: dict, state: dict, agenda: dict, agenda_change: dict) -
     signals = sorted({k.split('|')[0] for k, v in state.get("faers_ic", {}).items() if v["signal"] and "NUMBNESS" in k})
     if signals:
         a(f"- Bayesian genital-numbness signals (IC025 > 0): {', '.join(signals)}.")
+    auto = state.get("auto", {})
+    if auto:
+        flagged = sorted({s.split("|")[0] for v in auto.values() for s in v["signals"]})
+        a(f"- Self-generated screens: {len(auto)} (auto-generated, unreviewed); drugs with a signal in one: "
+          f"{', '.join(flagged) or 'none'}.")
     stale = [k for k, v in state.get("analyses", {}).items() if v["stale"]]
     a(f"- Analyses out of date: {', '.join(stale) if stale else 'none'}.")
     a("")

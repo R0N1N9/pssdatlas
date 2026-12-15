@@ -48,7 +48,26 @@ jobs:
             git push
           fi
 
-      # Registered analyses (pssd/analyses/registry.toml). Re-runs only what is out of
+      # Self-extension (pssd/discover). Rules look for drugs and reaction terms that
+      # FAERS links to PSSD but no analysis covers yet, and declare up to three new
+      # template screens in pssd/analyses/generated.toml, so they run in the next step.
+      - name: Declare new analyses from this week's leads
+        continue-on-error: true
+        run: python -m pssd.discover run
+
+      # Optional: an AI model proposes one more screen. Skipped (exit 0) when neither
+      # ANTHROPIC_API_KEY nor LLM_API_KEY/LLM_BASE_URL/LLM_MODEL is set as a secret.
+      - name: Optional AI proposal (needs an API key secret)
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PSSD_LLM_MODEL: ${{ vars.PSSD_LLM_MODEL }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+        run: python -m pssd.discover llm
+
+      # Registered analyses (pssd/analyses/registry.toml + generated.toml). Re-runs only what is out of
       # date: inputs changed, openFDA published a new quarter, a weekly/monthly source
       # is due, or something upstream re-ran. Includes the simulator's data snapshot.
       # One failing analysis does not stop the others or the rest of this job.
@@ -61,7 +80,7 @@ jobs:
 
       - name: Commit refreshed analyses if changed
         run: |
-          git add research/ analysis/ data/analyses/ data/sim/atlas_snapshot.json
+          git add research/ analysis/ data/analyses/ data/discover/ pssd/analyses/generated.toml data/sim/atlas_snapshot.json
           if git diff --cached --quiet; then
             echo "No analysis changes to commit."
           else

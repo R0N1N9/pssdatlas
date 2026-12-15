@@ -14,6 +14,7 @@ import datetime as dt
 import glob
 import hashlib
 import json
+import shlex
 import subprocess
 import sys
 import tomllib
@@ -22,6 +23,7 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 REGISTRY_PATH = Path(__file__).with_name("registry.toml")
+GENERATED_PATH = Path(__file__).with_name("generated.toml")
 MANIFEST_PATH = REPO_ROOT / "data" / "analyses" / "manifest.json"
 OPENFDA_META = "https://api.fda.gov/drug/event.json?limit=1"
 
@@ -37,6 +39,12 @@ class Analysis:
     outputs: list[str] = field(default_factory=list)
     after: list[str] = field(default_factory=list)
     needs: list[str] = field(default_factory=list)
+    # Set on analyses declared by pssd.discover (generated.toml), empty otherwise.
+    template: str = ""
+    param: str = ""
+    origin: str = ""
+    added: str = ""
+    why: str = ""
 
 
 @dataclass
@@ -82,7 +90,8 @@ class Registry:
             problems += [f"{a.id}: unknown upstream {u}" for u in a.after if u not in ids]
             problems += [f"{a.id}: unknown source {s}" for s in a.sources if s not in self.sources]
             problems += [f"{a.id}: input {p} does not exist" for p in a.inputs if not (root / p).exists()]
-            script = a.run.split()[1] if a.run.startswith("python ") and not a.run.split()[1].startswith("-") else None
+            parts = shlex.split(a.run)
+            script = parts[1] if parts[0] == "python" and len(parts) > 1 and not parts[1].startswith("-") else None
             if script and not (root / script).exists():
                 problems.append(f"{a.id}: script {script} does not exist")
             if a.cadence == "manual" and not a.needs:
@@ -94,9 +103,13 @@ class Registry:
         return problems
 
 
-def load(path: Path = REGISTRY_PATH) -> Registry:
+def load(path: Path = REGISTRY_PATH, generated: Path | None = GENERATED_PATH) -> Registry:
+    """The hand-written registry plus the analyses pssd.discover declared from templates."""
     raw = tomllib.loads(path.read_text(encoding="utf-8"))
-    return Registry([Analysis(**a) for a in raw.get("analysis", [])], raw.get("source", {}))
+    entries = list(raw.get("analysis", []))
+    if generated is not None and generated.exists():
+        entries += tomllib.loads(generated.read_text(encoding="utf-8")).get("analysis", [])
+    return Registry([Analysis(**a) for a in entries], raw.get("source", {}))
 
 
 # ---------------------------------------------------------------- fingerprints
@@ -206,7 +219,7 @@ def record(manifest: dict, a: Analysis, versions: dict[str, str | None], ran: st
 
 
 def run(a: Analysis, root: Path = REPO_ROOT) -> subprocess.CompletedProcess:
-    cmd = a.run.split()
+    cmd = shlex.split(a.run)
     if cmd[0] == "python":
         cmd[0] = sys.executable
     return subprocess.run(cmd, cwd=root, capture_output=True, text=True)
