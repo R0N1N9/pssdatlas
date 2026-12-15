@@ -1,6 +1,6 @@
 # Target tractability & clinical-trial candidate matrix
 
-Generated on **2026-12-10** from committed `data/targets.json`, `pssd_atlas/config.toml`, and `data/papers.json`.
+Generated on **2026-12-15** from committed `data/targets.json`, `pssd/vocab/vocab.toml`, and `data/papers.json`.
 
 > **Research use only:** This matrix maps molecular targets, neural expression (GTEx), cross-class drug binding (`pKi >= 6.0` in ChEMBL), and existing marketed drugs (Open Targets) to help clinicians and researchers prioritize **controlled trials and biomarker studies**. It is not medical advice or a self-treatment list.
 
