@@ -9,6 +9,39 @@
   "ran": "2026-12-14T17:54:43+00:00",
   "sources": {}
  },
+ "auto_drug_levonorgestrel": {
+  "inputs": {},
+  "outputs": {
+   "research/auto/faers_drug_levonorgestrel.json": "530291798aae1043",
+   "research/auto/faers_drug_levonorgestrel.md": "4e5c9d4d6ef76cf8"
+  },
+  "ran": "2026-12-21T14:37:18+00:00",
+  "sources": {
+   "openfda": "2026-10-28"
+  }
+ },
+ "auto_drug_oxycodone": {
+  "inputs": {},
+  "outputs": {
+   "research/auto/faers_drug_oxycodone.json": "af2034b33459ba10",
+   "research/auto/faers_drug_oxycodone.md": "90479be5fa62de91"
+  },
+  "ran": "2026-12-21T14:37:18+00:00",
+  "sources": {
+   "openfda": "2026-10-28"
+  }
+ },
+ "auto_term_erectile_dysfunction": {
+  "inputs": {},
+  "outputs": {
+   "research/auto/faers_term_erectile_dysfunction.json": "29cb24b81807f33d",
+   "research/auto/faers_term_erectile_dysfunction.md": "a81b0d8a5a508ab6"
+  },
+  "ran": "2026-12-21T14:37:18+00:00",
+  "sources": {
+   "openfda": "2026-10-28"
+  }
+ },
  "cellgemma": {
   "inputs": {},
   "note": "baseline: outputs committed before the registry existed",
@@ -148,14 +181,13 @@
  },
  "open_trials": {
   "inputs": {},
-  "note": "baseline: outputs committed before the registry existed",
   "outputs": {
-   "research/open_trials.csv": "d20fc58d8b9b2001",
-   "research/open_trials.md": "9e47bc8149139273"
+   "research/open_trials.csv": "136f0d52558be5e5",
+   "research/open_trials.md": "ecafe89a1e7327a3"
   },
-  "ran": "2026-12-14T17:54:43+00:00",
+  "ran": "2026-12-21T14:37:18+00:00",
   "sources": {
-   "ctgov": "2026-W51"
+   "ctgov": "2026-W52"
   }
  },
  "sim_bundle": {
@@ -189,16 +221,16 @@
  },
  "trial_candidates": {
   "inputs": {
-   "data/papers.json": "67f4b4f4e1d34bad",
+   "data/papers.json": "0507c4f0bbb80cde",
    "data/targets.json": "be16e27415c67285",
    "data/trials.json": "d253b63e233149f1",
    "pssd/vocab/vocab.toml": "c137da9af7314754"
   },
   "outputs": {
    "research/trial_candidates.csv": "b9c863c1c710af48",
-   "research/trial_candidates.md": "7cc1810a72d12113"
+   "research/trial_candidates.md": "8251ec51f2b5c6f6"
   },
-  "ran": "2026-12-15T01:00:51+00:00",
+  "ran": "2026-12-21T14:37:18+00:00",
   "sources": {}
  },
  "verify_proposal": {

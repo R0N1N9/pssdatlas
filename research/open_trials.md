@@ -1,6 +1,6 @@
 # Open clinical trials across target areas
 
-Queried ClinicalTrials.gov v2 API (`https://clinicaltrials.gov/api/v2/studies`) on **2026-12-10**.
+Queried ClinicalTrials.gov v2 API (`https://clinicaltrials.gov/api/v2/studies`) on **2026-12-21**.
 Open statuses included: `RECRUITING,NOT_YET_RECRUITING,ENROLLING_BY_INVITATION` (plus explicit lookup for `NCT03463239`).
 
 ## Query hit counts
@@ -10,8 +10,8 @@ Open statuses included: `RECRUITING,NOT_YET_RECRUITING,ENROLLING_BY_INVITATION` 
 | `post_drug_sd` | 0 |
 | `peyronie` | 16 |
 | `penile_tissue` | 24 |
-| `small_fiber_neuropathy` | 29 |
-| **Unique trials total (incl. explicit lookup)** | **68** |
+| `small_fiber_neuropathy` | 28 |
+| **Unique trials total (incl. explicit lookup)** | **67** |
 
 ## Explicit lookup: NCT03463239
 
@@ -127,9 +127,8 @@ Exclusion Criteria:
 | [NCT06287736](https://clinicaltrials.gov/study/NCT06287736) | small_fiber_neuropathy | RECRUITING | Spinal Cord Stimulation and Small Fiber Peripheral Neuropathy | Ohio State University | 2024-04-17 -> 2028-07-03 | DEVICE: Spinal Cord Stimulator Implantation (SCS) | United States |
 | [NCT06465810](https://clinicaltrials.gov/study/NCT06465810) | small_fiber_neuropathy | RECRUITING | Non-interventional Study of Patients With Transthyretin (ATTR) Amyloidosis | AstraZeneca | 2024-06-25 -> 2031-12-31 | DRUG: Treatment of transthyretin (ATTR) amyloidosis in observational study setting | Canada, China, Germany, Spain, United Kingdom, United States |
 | [NCT06527183](https://clinicaltrials.gov/study/NCT06527183) | small_fiber_neuropathy | RECRUITING | Fibromyalgia and Small Fiber Neuropathy | Hospital Ambroise Paré Paris | 2022-01-04 -> 2026-05 | DIAGNOSTIC_TEST: Skin punch biopsy to demonstrate small fiber neuropathy | France |
-| [NCT07223203](https://clinicaltrials.gov/study/NCT07223203) | small_fiber_neuropathy | RECRUITING | TRITON-PN: A Study to Evaluate the Efficacy and Safety of Nucresiran in Patients With Hereditary Transthyretin Amyloidosis With Polyneuropathy | Alnylam Pharmaceuticals | 2026-02-03 -> 2031-06-12 | DRUG: Nucresiran; DRUG: Vutrisiran | Argentina, Australia, Brazil, Canada, Cyprus, France, Germany, Greece, Ireland, Italy, Japan, Malaysia, Mexico, Portugal, South Korea, Spain, Sweden, Switzerland, Taiwan, Turkey (Türkiye), United Kingdom, United States |
 | [NCT07325851](https://clinicaltrials.gov/study/NCT07325851) | small_fiber_neuropathy | RECRUITING | Patients Referred to the Chronic Pain Unit for Palliative Treatment With Ozone Therapy Between 2026 and 2029. | Bernardino Clavo, MD, PhD | 2026-01-14 -> 2030-06-30 | PROCEDURE: Ozone Therapy | Spain |
 | [NCT07358078](https://clinicaltrials.gov/study/NCT07358078) | small_fiber_neuropathy | RECRUITING | DemonsTTRate: A Global, Observational, Multicenter, Long-term Study of Patients With ATTR-CM in a Real-World Setting | Alnylam Pharmaceuticals | 2026-01-09 -> 2030-10-23 |  | Germany, Japan, United States |
-| [NCT07805057](https://clinicaltrials.gov/study/NCT07805057) | small_fiber_neuropathy | RECRUITING | Magnetic Brain Stimulation in Small Fiber Neuropathy | Maastricht University Medical Center | 2026-09 -> 2028-09 | DEVICE: Transcranial Magnetic Stimulation; DEVICE: Transcranial Magnetic Stimulation Sham | Netherlands |
+| [NCT07805057](https://clinicaltrials.gov/study/NCT07805057) | small_fiber_neuropathy | RECRUITING | Magnetic Brain Stimulation in Small Fiber Neuropathy | Maastricht University Medical Center | 2026-11-23 -> 2028-09 | DEVICE: Transcranial Magnetic Stimulation; DEVICE: Transcranial Magnetic Stimulation Sham | Netherlands |
 | [NCT07911007](https://clinicaltrials.gov/study/NCT07911007) | small_fiber_neuropathy | RECRUITING | Differentiating Heart Disease Between Adult-onset Autoimmune and Type 2 Diabetes | University of Roma La Sapienza | 2024-06-20 -> 2029-03 | DIAGNOSTIC_TEST: Cardiac Magnetic Resonance | Italy |
 | [NCT07917442](https://clinicaltrials.gov/study/NCT07917442) | small_fiber_neuropathy | RECRUITING | Evaluation of the Prevalence, and Immunological Characteristics of Small Fiber Neuropathy in Patients With Primary Sjögren's Syndrome | Centre Hospitalier Universitaire, Amiens | 2026-03-31 -> 2027-09 | DIAGNOSTIC_TEST: Sudoscan testing | France |

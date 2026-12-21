@@ -1,0 +1,618 @@
+{
+ "date": "2026-12-21",
+ "added": [
+  "auto_drug_levonorgestrel",
+  "auto_term_erectile_dysfunction",
+  "auto_drug_oxycodone"
+ ],
+ "candidates": [
+  {
+   "template": "faers_drug_screen",
+   "value": "levonorgestrel",
+   "reports": 1533,
+   "papers": 0,
+   "score": 1533,
+   "why": "1533 FAERS reports name levonorgestrel with a core PSSD reaction"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "oxycodone",
+   "reports": 565,
+   "papers": 1,
+   "score": 1130,
+   "why": "565 FAERS reports name oxycodone with a core PSSD reaction; named in 1 ingested paper"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "paliperidone palmitate",
+   "reports": 551,
+   "papers": 1,
+   "score": 1102,
+   "why": "551 FAERS reports name paliperidone palmitate with a core PSSD reaction; named in 1 ingested paper"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "gabapentin",
+   "reports": 520,
+   "papers": 1,
+   "score": 1040,
+   "why": "520 FAERS reports name gabapentin with a core PSSD reaction; named in 1 ingested paper"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "pregabalin",
+   "reports": 485,
+   "papers": 2,
+   "score": 970,
+   "why": "485 FAERS reports name pregabalin with a core PSSD reaction; named in 2 ingested papers"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "clonazepam",
+   "reports": 423,
+   "papers": 1,
+   "score": 846,
+   "why": "423 FAERS reports name clonazepam with a core PSSD reaction; named in 1 ingested paper"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "aripiprazole oral",
+   "reports": 812,
+   "papers": 0,
+   "score": 812,
+   "why": "812 FAERS reports name aripiprazole oral with a core PSSD reaction"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "aripiprazole orally disintegrating",
+   "reports": 812,
+   "papers": 0,
+   "score": 812,
+   "why": "812 FAERS reports name aripiprazole orally disintegrating with a core PSSD reaction"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "alprazolam",
+   "reports": 380,
+   "papers": 1,
+   "score": 760,
+   "why": "380 FAERS reports name alprazolam with a core PSSD reaction; named in 1 ingested paper"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "olanzapine pamoate",
+   "reports": 740,
+   "papers": 0,
+   "score": 740,
+   "why": "740 FAERS reports name olanzapine pamoate with a core PSSD reaction"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "lorazepam",
+   "reports": 362,
+   "papers": 3,
+   "score": 724,
+   "why": "362 FAERS reports name lorazepam with a core PSSD reaction; named in 3 ingested papers"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "sildenafil",
+   "reports": 358,
+   "papers": 41,
+   "score": 716,
+   "why": "358 FAERS reports name sildenafil with a core PSSD reaction; named in 41 ingested papers; in the vocabulary but not yet in the FAERS grid"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "metoprolol",
+   "reports": 350,
+   "papers": 1,
+   "score": 700,
+   "why": "350 FAERS reports name metoprolol with a core PSSD reaction; named in 1 ingested paper"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "lamotrigine",
+   "reports": 316,
+   "papers": 1,
+   "score": 632,
+   "why": "316 FAERS reports name lamotrigine with a core PSSD reaction; named in 1 ingested paper"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "escitslopram",
+   "reports": 568,
+   "papers": 0,
+   "score": 568,
+   "why": "568 FAERS reports name escitslopram with a core PSSD reaction"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "tadalafil",
+   "reports": 257,
+   "papers": 5,
+   "score": 514,
+   "why": "257 FAERS reports name tadalafil with a core PSSD reaction; named in 5 ingested papers; in the vocabulary but not yet in the FAERS grid"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "testosterone",
+   "reports": 257,
+   "papers": 31,
+   "score": 514,
+   "why": "257 FAERS reports name testosterone with a core PSSD reaction; named in 31 ingested papers"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "ERECTILE DYSFUNCTION",
+   "reports": 507,
+   "papers": 0,
+   "score": 507,
+   "why": "Reported together with genital hypoaesthesia in 507 FAERS reports"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "asenapine",
+   "reports": 503,
+   "papers": 0,
+   "score": 503,
+   "why": "503 FAERS reports name asenapine with a core PSSD reaction"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "zolpidem",
+   "reports": 249,
+   "papers": 1,
+   "score": 498,
+   "why": "249 FAERS reports name zolpidem with a core PSSD reaction; named in 1 ingested paper"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "acetaminophen",
+   "reports": 202,
+   "papers": 1,
+   "score": 404,
+   "why": "202 FAERS reports name acetaminophen with a core PSSD reaction; named in 1 ingested paper"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "amlodipine",
+   "reports": 202,
+   "papers": 1,
+   "score": 404,
+   "why": "202 FAERS reports name amlodipine with a core PSSD reaction; named in 1 ingested paper"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "minoxidil",
+   "reports": 198,
+   "papers": 3,
+   "score": 396,
+   "why": "198 FAERS reports name minoxidil with a core PSSD reaction; named in 3 ingested papers"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "aspirin",
+   "reports": 364,
+   "papers": 0,
+   "score": 364,
+   "why": "364 FAERS reports name aspirin with a core PSSD reaction"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "ergocalciferol",
+   "reports": 363,
+   "papers": 0,
+   "score": 363,
+   "why": "363 FAERS reports name ergocalciferol with a core PSSD reaction"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "atenolol",
+   "reports": 174,
+   "papers": 1,
+   "score": 348,
+   "why": "174 FAERS reports name atenolol with a core PSSD reaction; named in 1 ingested paper"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "LOSS OF LIBIDO",
+   "reports": 327,
+   "papers": 0,
+   "score": 327,
+   "why": "Reported together with genital hypoaesthesia in 327 FAERS reports"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "propranolol",
+   "reports": 158,
+   "papers": 4,
+   "score": 316,
+   "why": "158 FAERS reports name propranolol with a core PSSD reaction; named in 4 ingested papers"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "topiramate",
+   "reports": 155,
+   "papers": 1,
+   "score": 310,
+   "why": "155 FAERS reports name topiramate with a core PSSD reaction; named in 1 ingested paper"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "ibuprofen",
+   "reports": 308,
+   "papers": 0,
+   "score": 308,
+   "why": "308 FAERS reports name ibuprofen with a core PSSD reaction"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "paroxetine hemihydrate",
+   "reports": 302,
+   "papers": 0,
+   "score": 302,
+   "why": "302 FAERS reports name paroxetine hemihydrate with a core PSSD reaction"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "copper",
+   "reports": 298,
+   "papers": 0,
+   "score": 298,
+   "why": "298 FAERS reports name copper with a core PSSD reaction"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "levetiracetam",
+   "reports": 148,
+   "papers": 1,
+   "score": 296,
+   "why": "148 FAERS reports name levetiracetam with a core PSSD reaction; named in 1 ingested paper"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "methylphenidate",
+   "reports": 146,
+   "papers": 3,
+   "score": 292,
+   "why": "146 FAERS reports name methylphenidate with a core PSSD reaction; named in 3 ingested papers; in the vocabulary but not yet in the FAERS grid"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "simvastatin",
+   "reports": 285,
+   "papers": 0,
+   "score": 285,
+   "why": "285 FAERS reports name simvastatin with a core PSSD reaction"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "lisinopril",
+   "reports": 282,
+   "papers": 0,
+   "score": 282,
+   "why": "282 FAERS reports name lisinopril with a core PSSD reaction"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "diazepam",
+   "reports": 275,
+   "papers": 0,
+   "score": 275,
+   "why": "275 FAERS reports name diazepam with a core PSSD reaction"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "ibupfrofen",
+   "reports": 245,
+   "papers": 0,
+   "score": 245,
+   "why": "245 FAERS reports name ibupfrofen with a core PSSD reaction"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "ibuprofen capsule",
+   "reports": 245,
+   "papers": 0,
+   "score": 245,
+   "why": "245 FAERS reports name ibuprofen capsule with a core PSSD reaction"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "ibuprofen oral",
+   "reports": 245,
+   "papers": 0,
+   "score": 245,
+   "why": "245 FAERS reports name ibuprofen oral with a core PSSD reaction"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "levothyroxine",
+   "reports": 222,
+   "papers": 0,
+   "score": 222,
+   "why": "222 FAERS reports name levothyroxine with a core PSSD reaction"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "leuprolide",
+   "reports": 217,
+   "papers": 0,
+   "score": 217,
+   "why": "217 FAERS reports name leuprolide with a core PSSD reaction"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "diazepam oral",
+   "reports": 197,
+   "papers": 0,
+   "score": 197,
+   "why": "197 FAERS reports name diazepam oral with a core PSSD reaction"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "LIBIDO DECREASED",
+   "reports": 196,
+   "papers": 0,
+   "score": 196,
+   "why": "Reported together with genital hypoaesthesia in 196 FAERS reports"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "rosuvastatin",
+   "reports": 185,
+   "papers": 0,
+   "score": 185,
+   "why": "185 FAERS reports name rosuvastatin with a core PSSD reaction"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "morphine",
+   "reports": 180,
+   "papers": 0,
+   "score": 180,
+   "why": "180 FAERS reports name morphine with a core PSSD reaction"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "relugolix",
+   "reports": 177,
+   "papers": 0,
+   "score": 177,
+   "why": "177 FAERS reports name relugolix with a core PSSD reaction"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "atomoxetine",
+   "reports": 169,
+   "papers": 0,
+   "score": 169,
+   "why": "169 FAERS reports name atomoxetine with a core PSSD reaction"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "ANORGASMIA",
+   "reports": 146,
+   "papers": 0,
+   "score": 146,
+   "why": "Reported together with genital hypoaesthesia in 146 FAERS reports"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "hydromorphone",
+   "reports": 143,
+   "papers": 0,
+   "score": 143,
+   "why": "143 FAERS reports name hydromorphone with a core PSSD reaction"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "HYPOAESTHESIA",
+   "reports": 143,
+   "papers": 0,
+   "score": 143,
+   "why": "Reported together with genital hypoaesthesia in 143 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "ANHEDONIA",
+   "reports": 142,
+   "papers": 0,
+   "score": 142,
+   "why": "Reported together with genital hypoaesthesia in 142 FAERS reports"
+  },
+  {
+   "template": "faers_drug_screen",
+   "value": "metoprolol injection",
+   "reports": 139,
+   "papers": 0,
+   "score": 139,
+   "why": "139 FAERS reports name metoprolol injection with a core PSSD reaction"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "TESTICULAR PAIN",
+   "reports": 88,
+   "papers": 0,
+   "score": 88,
+   "why": "Reported together with genital hypoaesthesia in 88 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "EJACULATION DISORDER",
+   "reports": 82,
+   "papers": 0,
+   "score": 82,
+   "why": "Reported together with genital hypoaesthesia in 82 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "EJACULATION FAILURE",
+   "reports": 77,
+   "papers": 0,
+   "score": 77,
+   "why": "Reported together with genital hypoaesthesia in 77 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "EMOTIONAL DISORDER",
+   "reports": 70,
+   "papers": 0,
+   "score": 70,
+   "why": "Reported together with genital hypoaesthesia in 70 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "ORGASMIC SENSATION DECREASED",
+   "reports": 70,
+   "papers": 0,
+   "score": 70,
+   "why": "Reported together with genital hypoaesthesia in 70 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "PENILE SIZE REDUCED",
+   "reports": 67,
+   "papers": 0,
+   "score": 67,
+   "why": "Reported together with genital hypoaesthesia in 67 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "APATHY",
+   "reports": 64,
+   "papers": 0,
+   "score": 64,
+   "why": "Reported together with genital hypoaesthesia in 64 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "PARAESTHESIA",
+   "reports": 58,
+   "papers": 0,
+   "score": 58,
+   "why": "Reported together with genital hypoaesthesia in 58 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "MALE ORGASMIC DISORDER",
+   "reports": 57,
+   "papers": 0,
+   "score": 57,
+   "why": "Reported together with genital hypoaesthesia in 57 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "ORGANIC ERECTILE DYSFUNCTION",
+   "reports": 54,
+   "papers": 0,
+   "score": 54,
+   "why": "Reported together with genital hypoaesthesia in 54 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "PENIS DISORDER",
+   "reports": 46,
+   "papers": 0,
+   "score": 46,
+   "why": "Reported together with genital hypoaesthesia in 46 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "PREMATURE EJACULATION",
+   "reports": 46,
+   "papers": 0,
+   "score": 46,
+   "why": "Reported together with genital hypoaesthesia in 46 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "SEMEN VOLUME DECREASED",
+   "reports": 46,
+   "papers": 0,
+   "score": 46,
+   "why": "Reported together with genital hypoaesthesia in 46 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "DISTURBANCE IN SEXUAL AROUSAL",
+   "reports": 39,
+   "papers": 0,
+   "score": 39,
+   "why": "Reported together with genital hypoaesthesia in 39 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "PENILE PAIN",
+   "reports": 37,
+   "papers": 0,
+   "score": 37,
+   "why": "Reported together with genital hypoaesthesia in 37 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "TESTICULAR ATROPHY",
+   "reports": 34,
+   "papers": 0,
+   "score": 34,
+   "why": "Reported together with genital hypoaesthesia in 34 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "ORGASM ABNORMAL",
+   "reports": 27,
+   "papers": 0,
+   "score": 27,
+   "why": "Reported together with genital hypoaesthesia in 27 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "MALE SEXUAL DYSFUNCTION",
+   "reports": 25,
+   "papers": 0,
+   "score": 25,
+   "why": "Reported together with genital hypoaesthesia in 25 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "TESTICULAR DISORDER",
+   "reports": 23,
+   "papers": 0,
+   "score": 23,
+   "why": "Reported together with genital hypoaesthesia in 23 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "ANAL HYPOAESTHESIA",
+   "reports": 20,
+   "papers": 0,
+   "score": 20,
+   "why": "Reported together with genital hypoaesthesia in 20 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "GENITAL PARAESTHESIA",
+   "reports": 20,
+   "papers": 0,
+   "score": 20,
+   "why": "Reported together with genital hypoaesthesia in 20 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "MALE GENITAL ATROPHY",
+   "reports": 20,
+   "papers": 0,
+   "score": 20,
+   "why": "Reported together with genital hypoaesthesia in 20 FAERS reports"
+  },
+  {
+   "template": "faers_term_screen",
+   "value": "GENITAL PAIN",
+   "reports": 19,
+   "papers": 0,
+   "score": 19,
+   "why": "Reported together with genital hypoaesthesia in 19 FAERS reports"
+  }
+ ]
+}

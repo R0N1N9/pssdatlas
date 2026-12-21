@@ -1,0 +1,42 @@
+# Analyses declared by `python -m pssd.discover` from templates. Do not edit by hand;
+# remove an entry (and its research/auto/ outputs) to retire it.
+# Each one is auto-generated and unreviewed until someone reads its results.
+
+[[analysis]]
+id = "auto_drug_levonorgestrel"
+title = "Auto-screen: levonorgestrel in FAERS against the PSSD endpoints (ROR and Bayesian IC)"
+run = "python research/templates/faers_drug_screen.py --drug levonorgestrel"
+cadence = "auto"
+sources = ["openfda"]
+outputs = ["research/auto/faers_drug_levonorgestrel.json", "research/auto/faers_drug_levonorgestrel.md"]
+template = "faers_drug_screen"
+param = "levonorgestrel"
+origin = "rule"
+added = "2026-12-21"
+why = "1533 FAERS reports name levonorgestrel with a core PSSD reaction"
+
+[[analysis]]
+id = "auto_term_erectile_dysfunction"
+title = "Auto-screen: 'ERECTILE DYSFUNCTION' reports across the focus drugs (ROR and Bayesian IC)"
+run = "python research/templates/faers_term_screen.py --term 'ERECTILE DYSFUNCTION'"
+cadence = "auto"
+sources = ["openfda"]
+outputs = ["research/auto/faers_term_erectile_dysfunction.json", "research/auto/faers_term_erectile_dysfunction.md"]
+template = "faers_term_screen"
+param = "ERECTILE DYSFUNCTION"
+origin = "rule"
+added = "2026-12-21"
+why = "Reported together with genital hypoaesthesia in 507 FAERS reports"
+
+[[analysis]]
+id = "auto_drug_oxycodone"
+title = "Auto-screen: oxycodone in FAERS against the PSSD endpoints (ROR and Bayesian IC)"
+run = "python research/templates/faers_drug_screen.py --drug oxycodone"
+cadence = "auto"
+sources = ["openfda"]
+outputs = ["research/auto/faers_drug_oxycodone.json", "research/auto/faers_drug_oxycodone.md"]
+template = "faers_drug_screen"
+param = "oxycodone"
+origin = "rule"
+added = "2026-12-21"
+why = "565 FAERS reports name oxycodone with a core PSSD reaction; named in 1 ingested paper"
