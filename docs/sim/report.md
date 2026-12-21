@@ -2,7 +2,7 @@
 
 > A model of one hypothesis about why symptoms can persist after a drug is stopped. It is not evidence about people and nothing here is treatment advice. No constant in the model is measured; results are reported across many perturbed versions of it.
 
-Data: [R0N1N9/pssdatlas](https://github.com/R0N1N9/pssdatlas) @ `39038f41ab`. Generated 2026-12-15.
+Data: [R0N1N9/pssdatlas](https://github.com/R0N1N9/pssdatlas) @ `39038f41ab`. Generated 2026-12-21.
 
 ## 1. How common would getting stuck be?
 
