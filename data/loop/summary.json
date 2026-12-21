@@ -1,8 +1,22 @@
 {
- "week": "2026-W51",
+ "week": "2026-W52",
  "changed": true,
- "headline": "2 new papers.",
- "report": "reports/2026-W51.md",
- "opened": [],
+ "headline": "13 new agenda items.",
+ "report": "reports/2026-W52.md",
+ "opened": [
+  "review:auto_drug_oxycodone:oxycodone|EMOTIONAL POVERTY",
+  "review:auto_drug_oxycodone:oxycodone|SEXUAL DYSFUNCTION",
+  "review:auto_term_erectile_dysfunction:mirtazapine|ERECTILE DYSFUNCTION",
+  "review:auto_term_erectile_dysfunction:aripiprazole|ERECTILE DYSFUNCTION",
+  "review:auto_term_erectile_dysfunction:olanzapine|ERECTILE DYSFUNCTION",
+  "review:auto_term_erectile_dysfunction:quetiapine|ERECTILE DYSFUNCTION",
+  "review:auto_term_erectile_dysfunction:risperidone|ERECTILE DYSFUNCTION",
+  "review:auto_term_erectile_dysfunction:bupropion|ERECTILE DYSFUNCTION",
+  "review:auto_term_erectile_dysfunction:lamotrigine|ERECTILE DYSFUNCTION",
+  "review:auto_term_erectile_dysfunction:lithium|ERECTILE DYSFUNCTION",
+  "review:auto_term_erectile_dysfunction:metformin|ERECTILE DYSFUNCTION",
+  "review:auto_term_erectile_dysfunction:atorvastatin|ERECTILE DYSFUNCTION",
+  "review:auto_term_erectile_dysfunction:omeprazole|ERECTILE DYSFUNCTION"
+ ],
  "closed": []
 }

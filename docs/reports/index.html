@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Weekly research report, 2026-W51</title>
+<title>Weekly research report, 2026-W52</title>
 <style>
 :root { --bg:#f6f5f2; --surface:#fcfcfb; --text:#1d1d1b; --muted:#6b6a64; --border:#dedcd5; --link:#2f6f5e; }
 @media (prefers-color-scheme: dark) {
@@ -25,17 +25,13 @@ code { font:13px ui-monospace,SFMono-Regular,Menlo,monospace; color:var(--muted)
 <body>
 <!--pssd-tabs--><style>.pssd-tabs{all:initial;display:block;background:#1c1e1d;border-bottom:1px solid #2f3331;font:500 14px/1 system-ui,-apple-system,'Segoe UI',sans-serif;position:relative;z-index:30}.pssd-tabs nav{display:flex;align-items:stretch;gap:2px;max-width:1200px;margin:0 auto;padding:0 12px;overflow-x:auto;white-space:nowrap}.pssd-tabs .home{color:#e9e7e1;font-weight:700;letter-spacing:.01em;padding:13px 14px 13px 4px;text-decoration:none}.pssd-tabs a.tab{color:#b9b6ad;text-decoration:none;padding:13px 14px 11px;border-bottom:2px solid transparent}.pssd-tabs a.tab:hover{color:#fff;background:#262928}.pssd-tabs a.tab[aria-current=page]{color:#fff;border-bottom-color:#7fb3a3}.pssd-tabs a:focus-visible{outline:2px solid #7fb3a3;outline-offset:-2px}@media (max-width:560px){.pssd-tabs .home{display:none}.pssd-tabs a.tab{padding:13px 10px 11px}}</style><div class="pssd-tabs"><nav aria-label="PSSD research sites"><span class="home">PSSD research</span><a class="tab" href="../">Atlas</a><a class="tab" href="../evidence/">Evidence graph</a><a class="tab" href="../sim/">Simulator</a><a class="tab" href="../reports/" aria-current=page>Weekly reports</a></nav></div><!--/pssd-tabs-->
 <main>
-<div class="archive"><strong>All weekly reports:</strong> <a href="2026-W51.html">2026-W51</a><br><span class="note">A new report is written every Monday. Each one lists what changed in the literature, trials, drug-safety signals, quoted evidence and simulator, and a ranked agenda.</span></div>
-<h1>Weekly research report, 2026-W51</h1>
-<p><strong>2 new papers.</strong></p>
-<p>Tracking 524 papers, 13 trials, 32 drugs in the FAERS grid, 79 quoted sentences (467 of 524 abstracts matched to PubMed). Atlas data of 2026-12-15.</p>
+<div class="archive"><strong>All weekly reports:</strong> <a href="2026-W52.html">2026-W52</a> <a href="2026-W51.html">2026-W51</a><br><span class="note">A new report is written every Monday. Each one lists what changed in the literature, trials, drug-safety signals, quoted evidence and simulator, and a ranked agenda.</span></div>
+<h1>Weekly research report, 2026-W52</h1>
+<p><strong>13 new agenda items.</strong></p>
+<p>Tracking 524 papers, 13 trials, 32 drugs in the FAERS grid, 79 quoted sentences (467 of 524 abstracts matched to PubMed). Atlas data of 2026-12-21.</p>
 <h2>What changed</h2>
 <h3>Literature</h3>
-<p>2 new: by scope adjacent 1, core 1; by design rct 1, review 1; by hypothesis none.</p>
-<ul>
-<li><a href="https://pubmed.ncbi.nlm.nih.gov/43169913/">Adjunctive Cinnamomum Tamala for Reduced Libido and Sexual Dysfunction in Women Taking SSRIs: A Single-Centre, Double-Blind, Randomized Placebo-Controlled Trial.</a> (adjacent, rct, 2026)</li>
-<li><a href="https://pubmed.ncbi.nlm.nih.gov/43178383/">Application of Transcranial magnetic stimulation in the treatment of sexual dysfunction associated with selective serotonin reuptake inhibitor therapy - a narrative review.</a> (core, review, 2026)</li>
-</ul>
+<p>No new papers or preprints.</p>
 <h3>Trials</h3>
 <p>No trial changes.</p>
 <h3>Drug-safety signals (FAERS)</h3>
@@ -44,22 +40,54 @@ code { font:13px ui-monospace,SFMono-Regular,Menlo,monospace; color:var(--muted)
 <p>No new quoted sentences.</p>
 <h3>Simulator</h3>
 <p>No change in the simulator's headline results.</p>
+<h3>Self-generated analyses</h3>
+<ul>
+<li>New (rule): Auto-screen: levonorgestrel in FAERS against the PSSD endpoints (ROR and Bayesian IC). Why: 1533 FAERS reports name levonorgestrel with a core PSSD reaction.</li>
+<li>New (rule): Auto-screen: oxycodone in FAERS against the PSSD endpoints (ROR and Bayesian IC). Why: 565 FAERS reports name oxycodone with a core PSSD reaction; named in 1 ingested paper.</li>
+<li>New (rule): Auto-screen: 'ERECTILE DYSFUNCTION' reports across the focus drugs (ROR and Bayesian IC). Why: Reported together with genital hypoaesthesia in 507 FAERS reports.</li>
+<li>Signal in auto_drug_oxycodone: oxycodone / emotional poverty (unreviewed; see <code>research/auto/faers_drug_oxycodone.md</code>)</li>
+<li>Signal in auto_drug_oxycodone: oxycodone / sexual dysfunction (unreviewed; see <code>research/auto/faers_drug_oxycodone.md</code>)</li>
+<li>Signal in auto_term_erectile_dysfunction: mirtazapine / erectile dysfunction (unreviewed; see <code>research/auto/faers_term_erectile_dysfunction.md</code>)</li>
+<li>Signal in auto_term_erectile_dysfunction: aripiprazole / erectile dysfunction (unreviewed; see <code>research/auto/faers_term_erectile_dysfunction.md</code>)</li>
+<li>Signal in auto_term_erectile_dysfunction: olanzapine / erectile dysfunction (unreviewed; see <code>research/auto/faers_term_erectile_dysfunction.md</code>)</li>
+<li>Signal in auto_term_erectile_dysfunction: quetiapine / erectile dysfunction (unreviewed; see <code>research/auto/faers_term_erectile_dysfunction.md</code>)</li>
+<li>Signal in auto_term_erectile_dysfunction: risperidone / erectile dysfunction (unreviewed; see <code>research/auto/faers_term_erectile_dysfunction.md</code>)</li>
+<li>Signal in auto_term_erectile_dysfunction: bupropion / erectile dysfunction (unreviewed; see <code>research/auto/faers_term_erectile_dysfunction.md</code>)</li>
+<li>Signal in auto_term_erectile_dysfunction: lamotrigine / erectile dysfunction (unreviewed; see <code>research/auto/faers_term_erectile_dysfunction.md</code>)</li>
+<li>Signal in auto_term_erectile_dysfunction: lithium / erectile dysfunction (unreviewed; see <code>research/auto/faers_term_erectile_dysfunction.md</code>)</li>
+<li>Signal in auto_term_erectile_dysfunction: metformin / erectile dysfunction (unreviewed; see <code>research/auto/faers_term_erectile_dysfunction.md</code>)</li>
+<li>Signal in auto_term_erectile_dysfunction: atorvastatin / erectile dysfunction (unreviewed; see <code>research/auto/faers_term_erectile_dysfunction.md</code>)</li>
+<li>Signal in auto_term_erectile_dysfunction: omeprazole / erectile dysfunction (unreviewed; see <code>research/auto/faers_term_erectile_dysfunction.md</code>)</li>
+</ul>
 <h3>Analyses re-run</h3>
-<p>trial_candidates</p>
+<p>auto_drug_levonorgestrel, auto_drug_oxycodone, auto_term_erectile_dysfunction, open_trials, trial_candidates</p>
 <h2>Where things stand</h2>
 <ul>
 <li>Simulator vs FAERS: rank correlation -0.03 over 6 drugs (it fails the check). Best 2-target combination: lasting recovery in 67% of model cases.</li>
 <li>Bayesian genital-numbness signals (IC025 &gt; 0): aripiprazole, bupropion, mirtazapine, olanzapine, quetiapine.</li>
+<li>Self-generated screens: 3 (auto-generated, unreviewed); drugs with a signal in one: aripiprazole, atorvastatin, bupropion, lamotrigine, lithium, metformin, mirtazapine, olanzapine, omeprazole, oxycodone, quetiapine, risperidone.</li>
 <li>Analyses out of date: none.</li>
 </ul>
 <h2>Agenda</h2>
 <ul>
-<li>[medium] Simulator fails its FAERS check (rank correlation -0.03 over 6 drugs)<br>Calibrate the model or revise the hypothesis; more drugs with binding data would also sharpen the test.<br><code>sim-faers-check</code></li>
+<li>[high] Review auto-screen signal: oxycodone / emotional poverty <strong>(new)</strong><br>Bayesian IC025 &gt; 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_drug_oxycodone.md, check the case reports, and either promote it to a hand-written analysis or close it.<br><code>review:auto_drug_oxycodone:oxycodone|EMOTIONAL POVERTY</code></li>
+<li>[high] Review auto-screen signal: oxycodone / sexual dysfunction <strong>(new)</strong><br>Bayesian IC025 &gt; 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_drug_oxycodone.md, check the case reports, and either promote it to a hand-written analysis or close it.<br><code>review:auto_drug_oxycodone:oxycodone|SEXUAL DYSFUNCTION</code></li>
+<li>[high] Review auto-screen signal: aripiprazole / erectile dysfunction <strong>(new)</strong><br>Bayesian IC025 &gt; 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_erectile_dysfunction.md, check the case reports, and either promote it to a hand-written analysis or close it.<br><code>review:auto_term_erectile_dysfunction:aripiprazole|ERECTILE DYSFUNCTION</code></li>
+<li>[high] Review auto-screen signal: atorvastatin / erectile dysfunction <strong>(new)</strong><br>Bayesian IC025 &gt; 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_erectile_dysfunction.md, check the case reports, and either promote it to a hand-written analysis or close it.<br><code>review:auto_term_erectile_dysfunction:atorvastatin|ERECTILE DYSFUNCTION</code></li>
+<li>[high] Review auto-screen signal: bupropion / erectile dysfunction <strong>(new)</strong><br>Bayesian IC025 &gt; 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_erectile_dysfunction.md, check the case reports, and either promote it to a hand-written analysis or close it.<br><code>review:auto_term_erectile_dysfunction:bupropion|ERECTILE DYSFUNCTION</code></li>
+<li>[high] Review auto-screen signal: lamotrigine / erectile dysfunction <strong>(new)</strong><br>Bayesian IC025 &gt; 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_erectile_dysfunction.md, check the case reports, and either promote it to a hand-written analysis or close it.<br><code>review:auto_term_erectile_dysfunction:lamotrigine|ERECTILE DYSFUNCTION</code></li>
+<li>[high] Review auto-screen signal: lithium / erectile dysfunction <strong>(new)</strong><br>Bayesian IC025 &gt; 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_erectile_dysfunction.md, check the case reports, and either promote it to a hand-written analysis or close it.<br><code>review:auto_term_erectile_dysfunction:lithium|ERECTILE DYSFUNCTION</code></li>
+<li>[high] Review auto-screen signal: metformin / erectile dysfunction <strong>(new)</strong><br>Bayesian IC025 &gt; 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_erectile_dysfunction.md, check the case reports, and either promote it to a hand-written analysis or close it.<br><code>review:auto_term_erectile_dysfunction:metformin|ERECTILE DYSFUNCTION</code></li>
+<li>[high] Review auto-screen signal: mirtazapine / erectile dysfunction <strong>(new)</strong><br>Bayesian IC025 &gt; 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_erectile_dysfunction.md, check the case reports, and either promote it to a hand-written analysis or close it.<br><code>review:auto_term_erectile_dysfunction:mirtazapine|ERECTILE DYSFUNCTION</code></li>
+<li>[high] Review auto-screen signal: olanzapine / erectile dysfunction <strong>(new)</strong><br>Bayesian IC025 &gt; 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_erectile_dysfunction.md, check the case reports, and either promote it to a hand-written analysis or close it.<br><code>review:auto_term_erectile_dysfunction:olanzapine|ERECTILE DYSFUNCTION</code></li>
+<li>[high] Review auto-screen signal: omeprazole / erectile dysfunction <strong>(new)</strong><br>Bayesian IC025 &gt; 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_erectile_dysfunction.md, check the case reports, and either promote it to a hand-written analysis or close it.<br><code>review:auto_term_erectile_dysfunction:omeprazole|ERECTILE DYSFUNCTION</code></li>
+<li>[high] Review auto-screen signal: quetiapine / erectile dysfunction <strong>(new)</strong><br>Bayesian IC025 &gt; 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_erectile_dysfunction.md, check the case reports, and either promote it to a hand-written analysis or close it.<br><code>review:auto_term_erectile_dysfunction:quetiapine|ERECTILE DYSFUNCTION</code></li>
+<li>and 2 more in <code>data/loop/agenda.json</code></li>
 </ul>
 <p><em>Not medical advice. This report describes what changed in a research data set. A signal or a model result is a reason to look closer, not evidence that a drug causes or treats anything.</em></p>
 <p class="note">Written by the weekly research loop from data in
 <a href="https://github.com/R0N1N9/pssdatlas">R0N1N9/pssdatlas</a>.
-Source: <a href="https://github.com/R0N1N9/pssdatlas/blob/main/reports/2026-W51.md">reports/2026-W51.md</a>.</p>
+Source: <a href="https://github.com/R0N1N9/pssdatlas/blob/main/reports/2026-W52.md">reports/2026-W52.md</a>.</p>
 </main>
 </body>
 </html>
