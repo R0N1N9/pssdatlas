@@ -64,6 +64,14 @@ sources = ["openfda"]
 outputs = ["research/cross_class_summary.md"]
 cadence = "auto"
 
+[[analysis]]
+id = "faers_ed_calibration"
+title = "Erectile dysfunction auto-screen signals against comparison drugs"
+run = "python research/faers_ed_calibration.py"
+inputs = ["research/auto/faers_term_erectile_dysfunction.json"]
+outputs = ["research/faers_ed_calibration.json", "research/faers_ed_calibration.md"]
+cadence = "auto"
+
 # ---------------------------------------------------------------- Targets and trials
 [[analysis]]
 id = "trial_candidates"

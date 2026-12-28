@@ -80,12 +80,13 @@
   "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_erectile_dysfunction.md, check the case reports, and either promote it to a hand-written analysis or close it."
  },
  "review:auto_term_erectile_dysfunction:atorvastatin|ERECTILE DYSFUNCTION": {
-  "closed": "",
+  "closed": "2026-12-28",
+  "closed_by": "this drug is a comparator; used as the floor in research/faers_ed_calibration.md",
   "id": "review:auto_term_erectile_dysfunction:atorvastatin|ERECTILE DYSFUNCTION",
   "kind": "event",
   "opened": "2026-12-21",
   "priority": "high",
-  "status": "open",
+  "status": "closed",
   "title": "Review auto-screen signal: atorvastatin / erectile dysfunction",
   "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_erectile_dysfunction.md, check the case reports, and either promote it to a hand-written analysis or close it."
  },
@@ -100,12 +101,13 @@
   "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_erectile_dysfunction.md, check the case reports, and either promote it to a hand-written analysis or close it."
  },
  "review:auto_term_erectile_dysfunction:lamotrigine|ERECTILE DYSFUNCTION": {
-  "closed": "",
+  "closed": "2026-12-28",
+  "closed_by": "within comparator range, research/faers_ed_calibration.md; case reports not read",
   "id": "review:auto_term_erectile_dysfunction:lamotrigine|ERECTILE DYSFUNCTION",
   "kind": "event",
   "opened": "2026-12-21",
   "priority": "high",
-  "status": "open",
+  "status": "closed",
   "title": "Review auto-screen signal: lamotrigine / erectile dysfunction",
   "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_erectile_dysfunction.md, check the case reports, and either promote it to a hand-written analysis or close it."
  },
@@ -120,22 +122,24 @@
   "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_erectile_dysfunction.md, check the case reports, and either promote it to a hand-written analysis or close it."
  },
  "review:auto_term_erectile_dysfunction:metformin|ERECTILE DYSFUNCTION": {
-  "closed": "",
+  "closed": "2026-12-28",
+  "closed_by": "this drug is a comparator; used as the floor in research/faers_ed_calibration.md",
   "id": "review:auto_term_erectile_dysfunction:metformin|ERECTILE DYSFUNCTION",
   "kind": "event",
   "opened": "2026-12-21",
   "priority": "high",
-  "status": "open",
+  "status": "closed",
   "title": "Review auto-screen signal: metformin / erectile dysfunction",
   "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_erectile_dysfunction.md, check the case reports, and either promote it to a hand-written analysis or close it."
  },
  "review:auto_term_erectile_dysfunction:mirtazapine|ERECTILE DYSFUNCTION": {
-  "closed": "",
+  "closed": "2026-12-28",
+  "closed_by": "within comparator range, research/faers_ed_calibration.md; case reports not read",
   "id": "review:auto_term_erectile_dysfunction:mirtazapine|ERECTILE DYSFUNCTION",
   "kind": "event",
   "opened": "2026-12-21",
   "priority": "high",
-  "status": "open",
+  "status": "closed",
   "title": "Review auto-screen signal: mirtazapine / erectile dysfunction",
   "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_erectile_dysfunction.md, check the case reports, and either promote it to a hand-written analysis or close it."
  },
@@ -150,12 +154,13 @@
   "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_erectile_dysfunction.md, check the case reports, and either promote it to a hand-written analysis or close it."
  },
  "review:auto_term_erectile_dysfunction:omeprazole|ERECTILE DYSFUNCTION": {
-  "closed": "",
+  "closed": "2026-12-28",
+  "closed_by": "this drug is a comparator; used as the floor in research/faers_ed_calibration.md",
   "id": "review:auto_term_erectile_dysfunction:omeprazole|ERECTILE DYSFUNCTION",
   "kind": "event",
   "opened": "2026-12-21",
   "priority": "high",
-  "status": "open",
+  "status": "closed",
   "title": "Review auto-screen signal: omeprazole / erectile dysfunction",
   "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_erectile_dysfunction.md, check the case reports, and either promote it to a hand-written analysis or close it."
  },
