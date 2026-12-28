@@ -1,34 +1,18 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-28",
  "added": [
-  "auto_drug_levonorgestrel",
-  "auto_term_erectile_dysfunction",
-  "auto_drug_oxycodone"
+  "auto_drug_paliperidone_palmitate",
+  "auto_term_loss_of_libido",
+  "auto_drug_gabapentin"
  ],
  "candidates": [
   {
    "template": "faers_drug_screen",
-   "value": "levonorgestrel",
-   "reports": 1533,
-   "papers": 0,
-   "score": 1533,
-   "why": "1533 FAERS reports name levonorgestrel with a core PSSD reaction"
-  },
-  {
-   "template": "faers_drug_screen",
-   "value": "oxycodone",
-   "reports": 565,
-   "papers": 1,
-   "score": 1130,
-   "why": "565 FAERS reports name oxycodone with a core PSSD reaction; named in 1 ingested paper"
-  },
-  {
-   "template": "faers_drug_screen",
    "value": "paliperidone palmitate",
-   "reports": 551,
+   "reports": 552,
    "papers": 1,
-   "score": 1102,
-   "why": "551 FAERS reports name paliperidone palmitate with a core PSSD reaction; named in 1 ingested paper"
+   "score": 1104,
+   "why": "552 FAERS reports name paliperidone palmitate with a core PSSD reaction; named in 1 ingested paper"
   },
   {
    "template": "faers_drug_screen",
@@ -89,18 +73,18 @@
   {
    "template": "faers_drug_screen",
    "value": "lorazepam",
-   "reports": 362,
+   "reports": 363,
    "papers": 3,
-   "score": 724,
-   "why": "362 FAERS reports name lorazepam with a core PSSD reaction; named in 3 ingested papers"
+   "score": 726,
+   "why": "363 FAERS reports name lorazepam with a core PSSD reaction; named in 3 ingested papers"
   },
   {
    "template": "faers_drug_screen",
    "value": "sildenafil",
-   "reports": 358,
+   "reports": 359,
    "papers": 41,
-   "score": 716,
-   "why": "358 FAERS reports name sildenafil with a core PSSD reaction; named in 41 ingested papers; in the vocabulary but not yet in the FAERS grid"
+   "score": 718,
+   "why": "359 FAERS reports name sildenafil with a core PSSD reaction; named in 41 ingested papers; in the vocabulary but not yet in the FAERS grid"
   },
   {
    "template": "faers_drug_screen",
@@ -129,10 +113,10 @@
   {
    "template": "faers_drug_screen",
    "value": "tadalafil",
-   "reports": 257,
+   "reports": 259,
    "papers": 5,
-   "score": 514,
-   "why": "257 FAERS reports name tadalafil with a core PSSD reaction; named in 5 ingested papers; in the vocabulary but not yet in the FAERS grid"
+   "score": 518,
+   "why": "259 FAERS reports name tadalafil with a core PSSD reaction; named in 5 ingested papers; in the vocabulary but not yet in the FAERS grid"
   },
   {
    "template": "faers_drug_screen",
@@ -141,14 +125,6 @@
    "papers": 31,
    "score": 514,
    "why": "257 FAERS reports name testosterone with a core PSSD reaction; named in 31 ingested papers"
-  },
-  {
-   "template": "faers_term_screen",
-   "value": "ERECTILE DYSFUNCTION",
-   "reports": 507,
-   "papers": 0,
-   "score": 507,
-   "why": "Reported together with genital hypoaesthesia in 507 FAERS reports"
   },
   {
    "template": "faers_drug_screen",
@@ -161,10 +137,10 @@
   {
    "template": "faers_drug_screen",
    "value": "zolpidem",
-   "reports": 249,
+   "reports": 248,
    "papers": 1,
-   "score": 498,
-   "why": "249 FAERS reports name zolpidem with a core PSSD reaction; named in 1 ingested paper"
+   "score": 496,
+   "why": "248 FAERS reports name zolpidem with a core PSSD reaction; named in 1 ingested paper"
   },
   {
    "template": "faers_drug_screen",
@@ -209,10 +185,10 @@
   {
    "template": "faers_drug_screen",
    "value": "atenolol",
-   "reports": 174,
+   "reports": 175,
    "papers": 1,
-   "score": 348,
-   "why": "174 FAERS reports name atenolol with a core PSSD reaction; named in 1 ingested paper"
+   "score": 350,
+   "why": "175 FAERS reports name atenolol with a core PSSD reaction; named in 1 ingested paper"
   },
   {
    "template": "faers_term_screen",
@@ -265,10 +241,10 @@
   {
    "template": "faers_drug_screen",
    "value": "levetiracetam",
-   "reports": 148,
+   "reports": 149,
    "papers": 1,
-   "score": 296,
-   "why": "148 FAERS reports name levetiracetam with a core PSSD reaction; named in 1 ingested paper"
+   "score": 298,
+   "why": "149 FAERS reports name levetiracetam with a core PSSD reaction; named in 1 ingested paper"
   },
   {
    "template": "faers_drug_screen",
@@ -289,42 +265,42 @@
   {
    "template": "faers_drug_screen",
    "value": "lisinopril",
-   "reports": 282,
+   "reports": 283,
    "papers": 0,
-   "score": 282,
-   "why": "282 FAERS reports name lisinopril with a core PSSD reaction"
+   "score": 283,
+   "why": "283 FAERS reports name lisinopril with a core PSSD reaction"
   },
   {
    "template": "faers_drug_screen",
    "value": "diazepam",
-   "reports": 275,
+   "reports": 276,
    "papers": 0,
-   "score": 275,
-   "why": "275 FAERS reports name diazepam with a core PSSD reaction"
+   "score": 276,
+   "why": "276 FAERS reports name diazepam with a core PSSD reaction"
   },
   {
    "template": "faers_drug_screen",
    "value": "ibupfrofen",
-   "reports": 245,
+   "reports": 246,
    "papers": 0,
-   "score": 245,
-   "why": "245 FAERS reports name ibupfrofen with a core PSSD reaction"
+   "score": 246,
+   "why": "246 FAERS reports name ibupfrofen with a core PSSD reaction"
   },
   {
    "template": "faers_drug_screen",
    "value": "ibuprofen capsule",
-   "reports": 245,
+   "reports": 246,
    "papers": 0,
-   "score": 245,
-   "why": "245 FAERS reports name ibuprofen capsule with a core PSSD reaction"
+   "score": 246,
+   "why": "246 FAERS reports name ibuprofen capsule with a core PSSD reaction"
   },
   {
    "template": "faers_drug_screen",
    "value": "ibuprofen oral",
-   "reports": 245,
+   "reports": 246,
    "papers": 0,
-   "score": 245,
-   "why": "245 FAERS reports name ibuprofen oral with a core PSSD reaction"
+   "score": 246,
+   "why": "246 FAERS reports name ibuprofen oral with a core PSSD reaction"
   },
   {
    "template": "faers_drug_screen",
@@ -345,10 +321,10 @@
   {
    "template": "faers_drug_screen",
    "value": "diazepam oral",
-   "reports": 197,
+   "reports": 198,
    "papers": 0,
-   "score": 197,
-   "why": "197 FAERS reports name diazepam oral with a core PSSD reaction"
+   "score": 198,
+   "why": "198 FAERS reports name diazepam oral with a core PSSD reaction"
   },
   {
    "template": "faers_term_screen",

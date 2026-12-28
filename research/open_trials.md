@@ -1,6 +1,6 @@
 # Open clinical trials across target areas
 
-Queried ClinicalTrials.gov v2 API (`https://clinicaltrials.gov/api/v2/studies`) on **2026-12-21**.
+Queried ClinicalTrials.gov v2 API (`https://clinicaltrials.gov/api/v2/studies`) on **2026-12-28**.
 Open statuses included: `RECRUITING,NOT_YET_RECRUITING,ENROLLING_BY_INVITATION` (plus explicit lookup for `NCT03463239`).
 
 ## Query hit counts
@@ -9,8 +9,8 @@ Open statuses included: `RECRUITING,NOT_YET_RECRUITING,ENROLLING_BY_INVITATION` 
 |---|---:|
 | `post_drug_sd` | 0 |
 | `peyronie` | 16 |
-| `penile_tissue` | 24 |
-| `small_fiber_neuropathy` | 28 |
+| `penile_tissue` | 23 |
+| `small_fiber_neuropathy` | 29 |
 | **Unique trials total (incl. explicit lookup)** | **67** |
 
 ## Explicit lookup: NCT03463239
@@ -75,7 +75,6 @@ Exclusion Criteria:
 | [NCT07707505](https://clinicaltrials.gov/study/NCT07707505) | penile_tissue | NOT_YET_RECRUITING | Intracavernosal Exosomes vs. Rectal Ozone for Post-RARP Erectile Dysfunction | Medipol University | 2026-08-01 -> 2027-04-01 | BIOLOGICAL: Urine-Derived Exosomes (USC-Exos); PROCEDURE: Rectal Medical Ozone Insufflation; DRUG: Daily Phosphodiestera | Turkey (Türkiye) |
 | [NCT07757828](https://clinicaltrials.gov/study/NCT07757828) | penile_tissue | NOT_YET_RECRUITING | Efficacy of PRF in Hypospadias Repair | Ain Shams University | 2026-08-01 -> 2027-10-01 | PROCEDURE: Tubularized Incised Plate urethroplasty with intraoperative placement of autologous PRF onto the urethral pla | Egypt |
 | [NCT07783347](https://clinicaltrials.gov/study/NCT07783347) | penile_tissue | NOT_YET_RECRUITING | Platelet-Rich Plasma Alone Versus PRP Plus Low-Intensity Shock Wave Therapy for Erectile Dysfunction | Benha University | 2026-09-01 -> 2027-03-01 | BIOLOGICAL: Platelet-Rich Plasma; DEVICE: Low-Intensity Extracorporeal Shock Wave Therapy | Egypt |
-| [NCT07916779](https://clinicaltrials.gov/study/NCT07916779) | penile_tissue | NOT_YET_RECRUITING | Erectile Function PRESERVation in Definitive Radiotherapy for Prostate Cancer by MRI-Enhanced Adaptive Sparing of the Neurovascular Bundle | University of Zurich | 2026-12-01 -> 2033-12-01 | RADIATION: Daily Adaptive MR-Enhanced SBRT with Neurovascular Bundle Sparing | Switzerland |
 | [NCT07983989](https://clinicaltrials.gov/study/NCT07983989) | penile_tissue | NOT_YET_RECRUITING | Transverse Corporotomies for Inflatable Penile Prosthesis Implantation | Osama Kamal Shaeer | 2027-01-01 -> 2028-01-01 | PROCEDURE: Transverse Corporotomy with Sutured Closure; PROCEDURE: Transverse Corporotomy with Tie-Over Closure; PROCEDU | Egypt |
 | [NCT04064671](https://clinicaltrials.gov/study/NCT04064671) | penile_tissue | RECRUITING | ZEPHYR: A Study Evaluating Surgical Outcome After Implantation of the Zephyr ZSI 475 FTM Inflatable Penile Implant in the Neophallus After Female-to-male Sex Reassignment Surgery | University Hospital, Ghent | 2017-09-19 -> 2029-12 | OTHER: Implantation of the Zephyr ZSI 475 FTM erectile implant | Belgium |
 | [NCT04861194](https://clinicaltrials.gov/study/NCT04861194) | penile_tissue | RECRUITING | EREctile Function Preservation for Prostate Cancer Radiation Therapy (ERECT) | UMC Utrecht | 2021-07-14 -> 2027-08-10 | RADIATION: Neurovascular-sparing | Netherlands |
@@ -84,9 +83,9 @@ Exclusion Criteria:
 | [NCT07124871](https://clinicaltrials.gov/study/NCT07124871) | penile_tissue | RECRUITING | PRP Exosomes Therapy for Erectile Dysfunction | Institute for the Study of Urological Diseases, Greece | 2025-06-20 -> 2026-05 | BIOLOGICAL: PRP-derived exosomes injection | Greece |
 | [NCT07171567](https://clinicaltrials.gov/study/NCT07171567) | penile_tissue | RECRUITING | Vacuum Therapy for the Treatment of Penile Numbness/Sensory Changes | Ottawa Hospital Research Institute | 2025-10-01 -> 2027-10-01 | DEVICE: Vacuum erection device | Canada |
 | [NCT07188064](https://clinicaltrials.gov/study/NCT07188064) | penile_tissue | RECRUITING | A Study Looking at a New Nerve Surgery to Help Men Regain Erections After Prostate Cancer Surgery | Sir Mortimer B. Davis - Jewish General Hospital | 2026-01-30 -> 2028-12 | PROCEDURE: Post radical prostatectomy nerve restoration procedure (PRP-NR) | Canada |
-| [NCT07480161](https://clinicaltrials.gov/study/NCT07480161) | penile_tissue | RECRUITING | Mesenchymal Stem Cell and Exosome Therapy for Diabetic Erectile Dysfunction | Ankara City Hospital Bilkent | 2025-12-29 -> 2028-12-29 | BIOLOGICAL: Umbilical Cord-Derived Mesenchymal Stem Cells; BIOLOGICAL: Umblical Cord-Derived Mesenchymal Stem Cell-Deriv | Turkey (Türkiye) |
 | [NCT07820748](https://clinicaltrials.gov/study/NCT07820748) | penile_tissue | RECRUITING | Linear Piezoelectric Low Intensity Shockwave Treatment (LI-SWT) for the Treatment of Erectile Dysfunction in PDE5i Non Responder | The University of Hong Kong | 2026-01-07 -> 2027-03-31 | DEVICE: low-intensity shockwave therapy; DEVICE: Sham low-intensity shockwave therapy | Hong Kong |
 | [NCT07863388](https://clinicaltrials.gov/study/NCT07863388) | penile_tissue | RECRUITING | Platelet-Rich Plasma for Erectile Dysfunction After Radical Prostatectomy | Herlev and Gentofte Hospital | 2026-11-10 -> 2029-11 | OTHER: Autologous Platelet Rich Plasma; OTHER: saline solution (placebo) | Denmark |
+| [NCT07916779](https://clinicaltrials.gov/study/NCT07916779) | penile_tissue | RECRUITING | Erectile Function PRESERVation in Definitive Radiotherapy for Prostate Cancer by MRI-Enhanced Adaptive Sparing of the Neurovascular Bundle | University of Zurich | 2026-12-17 -> 2033-12-01 | RADIATION: Daily Adaptive MR-Enhanced SBRT with Neurovascular Bundle Sparing | Switzerland |
 | [NCT03463239](https://clinicaltrials.gov/study/NCT03463239) | penile_tissue; explicit_lookup | NOT_YET_RECRUITING | Bioengineered Penile Tissue Constructs for Irreversibly Damaged Penile Corpora | Wake Forest University Health Sciences | 2027-01 -> 2030-12 | BIOLOGICAL: Autologous tissue engineered corpora | United States |
 | [NCT04932902](https://clinicaltrials.gov/study/NCT04932902) | peyronie | ENROLLING_BY_INVITATION | ManAgement of pRiapiSm and Its Impact on Outcomes | Policlinic Hospital "G. Rodolico" | 2021-06-01 -> 2027-12-31 |  | Italy, Portugal |
 | [NCT07128420](https://clinicaltrials.gov/study/NCT07128420) | peyronie | ENROLLING_BY_INVITATION | Microneedle Treatment of Chronic Phase Peyronie's Disease: A Pilot Clinical Trial | Ottawa Hospital Research Institute | 2025-09-01 -> 2027-09 | DEVICE: Application of 3 sessions of microneedle therapy | Canada |
@@ -132,3 +131,4 @@ Exclusion Criteria:
 | [NCT07805057](https://clinicaltrials.gov/study/NCT07805057) | small_fiber_neuropathy | RECRUITING | Magnetic Brain Stimulation in Small Fiber Neuropathy | Maastricht University Medical Center | 2026-11-23 -> 2028-09 | DEVICE: Transcranial Magnetic Stimulation; DEVICE: Transcranial Magnetic Stimulation Sham | Netherlands |
 | [NCT07911007](https://clinicaltrials.gov/study/NCT07911007) | small_fiber_neuropathy | RECRUITING | Differentiating Heart Disease Between Adult-onset Autoimmune and Type 2 Diabetes | University of Roma La Sapienza | 2024-06-20 -> 2029-03 | DIAGNOSTIC_TEST: Cardiac Magnetic Resonance | Italy |
 | [NCT07917442](https://clinicaltrials.gov/study/NCT07917442) | small_fiber_neuropathy | RECRUITING | Evaluation of the Prevalence, and Immunological Characteristics of Small Fiber Neuropathy in Patients With Primary Sjögren's Syndrome | Centre Hospitalier Universitaire, Amiens | 2026-03-31 -> 2027-09 | DIAGNOSTIC_TEST: Sudoscan testing | France |
+| [NCT08011536](https://clinicaltrials.gov/study/NCT08011536) | small_fiber_neuropathy | RECRUITING | Sleep Quality in People With and Without Diabetic Peripheral Neuropathy | Aalborg University Hospital | 2027-01 -> 2028-03 |  | Denmark |

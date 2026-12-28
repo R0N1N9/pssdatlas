@@ -9,6 +9,17 @@
   "ran": "2026-12-14T17:54:43+00:00",
   "sources": {}
  },
+ "auto_drug_gabapentin": {
+  "inputs": {},
+  "outputs": {
+   "research/auto/faers_drug_gabapentin.json": "8bd4ff11190b26b0",
+   "research/auto/faers_drug_gabapentin.md": "4b54a750d4a1d6a8"
+  },
+  "ran": "2026-12-28T15:54:26+00:00",
+  "sources": {
+   "openfda": "2026-10-28"
+  }
+ },
  "auto_drug_levonorgestrel": {
   "inputs": {},
   "outputs": {
@@ -31,6 +42,17 @@
    "openfda": "2026-10-28"
   }
  },
+ "auto_drug_paliperidone_palmitate": {
+  "inputs": {},
+  "outputs": {
+   "research/auto/faers_drug_paliperidone_palmitate.json": "65bdd66e822e4b74",
+   "research/auto/faers_drug_paliperidone_palmitate.md": "0f69d447fae514ff"
+  },
+  "ran": "2026-12-28T15:54:26+00:00",
+  "sources": {
+   "openfda": "2026-10-28"
+  }
+ },
  "auto_term_erectile_dysfunction": {
   "inputs": {},
   "outputs": {
@@ -38,6 +60,17 @@
    "research/auto/faers_term_erectile_dysfunction.md": "a81b0d8a5a508ab6"
   },
   "ran": "2026-12-21T14:37:18+00:00",
+  "sources": {
+   "openfda": "2026-10-28"
+  }
+ },
+ "auto_term_loss_of_libido": {
+  "inputs": {},
+  "outputs": {
+   "research/auto/faers_term_loss_of_libido.json": "da473d1131394cc6",
+   "research/auto/faers_term_loss_of_libido.md": "6cfb11a95ccfaf4c"
+  },
+  "ran": "2026-12-28T15:54:26+00:00",
   "sources": {
    "openfda": "2026-10-28"
   }
@@ -182,12 +215,12 @@
  "open_trials": {
   "inputs": {},
   "outputs": {
-   "research/open_trials.csv": "136f0d52558be5e5",
-   "research/open_trials.md": "ecafe89a1e7327a3"
+   "research/open_trials.csv": "26f6d48468931e59",
+   "research/open_trials.md": "15f88f0f2f1d4173"
   },
-  "ran": "2026-12-21T14:37:18+00:00",
+  "ran": "2026-12-28T15:54:26+00:00",
   "sources": {
-   "ctgov": "2026-W52"
+   "ctgov": "2026-W53"
   }
  },
  "sim_bundle": {
@@ -221,16 +254,16 @@
  },
  "trial_candidates": {
   "inputs": {
-   "data/papers.json": "0507c4f0bbb80cde",
+   "data/papers.json": "885db0ac55cad4bd",
    "data/targets.json": "be16e27415c67285",
    "data/trials.json": "d253b63e233149f1",
    "pssd/vocab/vocab.toml": "c137da9af7314754"
   },
   "outputs": {
-   "research/trial_candidates.csv": "b9c863c1c710af48",
-   "research/trial_candidates.md": "8251ec51f2b5c6f6"
+   "research/trial_candidates.csv": "4a0db4655423663e",
+   "research/trial_candidates.md": "8961efa8d00d6ba6"
   },
-  "ran": "2026-12-21T14:37:18+00:00",
+  "ran": "2026-12-28T15:54:26+00:00",
   "sources": {}
  },
  "verify_proposal": {
