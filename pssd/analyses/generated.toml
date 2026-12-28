@@ -40,3 +40,42 @@ param = "oxycodone"
 origin = "rule"
 added = "2026-12-21"
 why = "565 FAERS reports name oxycodone with a core PSSD reaction; named in 1 ingested paper"
+
+[[analysis]]
+id = "auto_drug_paliperidone_palmitate"
+title = "Auto-screen: paliperidone palmitate in FAERS against the PSSD endpoints (ROR and Bayesian IC)"
+run = "python research/templates/faers_drug_screen.py --drug 'paliperidone palmitate'"
+cadence = "auto"
+sources = ["openfda"]
+outputs = ["research/auto/faers_drug_paliperidone_palmitate.json", "research/auto/faers_drug_paliperidone_palmitate.md"]
+template = "faers_drug_screen"
+param = "paliperidone palmitate"
+origin = "rule"
+added = "2026-12-28"
+why = "552 FAERS reports name paliperidone palmitate with a core PSSD reaction; named in 1 ingested paper"
+
+[[analysis]]
+id = "auto_term_loss_of_libido"
+title = "Auto-screen: 'LOSS OF LIBIDO' reports across the focus drugs (ROR and Bayesian IC)"
+run = "python research/templates/faers_term_screen.py --term 'LOSS OF LIBIDO'"
+cadence = "auto"
+sources = ["openfda"]
+outputs = ["research/auto/faers_term_loss_of_libido.json", "research/auto/faers_term_loss_of_libido.md"]
+template = "faers_term_screen"
+param = "LOSS OF LIBIDO"
+origin = "rule"
+added = "2026-12-28"
+why = "Reported together with genital hypoaesthesia in 327 FAERS reports"
+
+[[analysis]]
+id = "auto_drug_gabapentin"
+title = "Auto-screen: gabapentin in FAERS against the PSSD endpoints (ROR and Bayesian IC)"
+run = "python research/templates/faers_drug_screen.py --drug gabapentin"
+cadence = "auto"
+sources = ["openfda"]
+outputs = ["research/auto/faers_drug_gabapentin.json", "research/auto/faers_drug_gabapentin.md"]
+template = "faers_drug_screen"
+param = "gabapentin"
+origin = "rule"
+added = "2026-12-28"
+why = "520 FAERS reports name gabapentin with a core PSSD reaction; named in 1 ingested paper"

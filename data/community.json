@@ -1,19 +1,63 @@
 [
  {
-  "community": "PSSD Network: media",
-  "date": "2026-11-30",
-  "drugs": [],
-  "id": "blog:www.pssdnetwork.org:media/healthline-2026-pssd",
+  "community": "RxISK",
+  "date": "2026-12-22",
+  "drugs": [
+   "fluoxetine",
+   "paroxetine",
+   "finasteride",
+   "isotretinoin"
+  ],
+  "id": "blog:rxisk.org:16603",
   "partitions": [
-   "all"
+   "all",
+   "ssri_snri",
+   "ap_mirt"
+  ],
+  "recovery": false,
+  "replies": 0,
+  "source": "blog",
+  "symptoms": [
+   "blunting",
+   "sensory",
+   "tissue_change"
+  ],
+  "title": "A MIE-Too Movement",
+  "treatments": [
+   {
+    "id": "physio",
+    "outcome": "better"
+   }
+  ],
+  "url": "https://rxisk.org/a-mie-too-movement/"
+ },
+ {
+  "community": "David Healy",
+  "date": "2026-12-22",
+  "drugs": [
+   "fluoxetine",
+   "paroxetine",
+   "finasteride",
+   "dutasteride",
+   "isotretinoin"
+  ],
+  "id": "blog:davidhealy.org:14088",
+  "partitions": [
+   "all",
+   "ssri_snri"
   ],
   "recovery": false,
   "replies": 0,
   "source": "blog",
   "symptoms": [],
-  "title": "HealthLine: The Long-Term Effects of Antidepressants, What to Expect",
-  "treatments": [],
-  "url": "https://www.pssdnetwork.org/media/healthline-2026-pssd"
+  "title": "The Invention of Sacraments",
+  "treatments": [
+   {
+    "id": "antibiotics",
+    "outcome": "better"
+   }
+  ],
+  "url": "https://davidhealy.org/the-invention-of-sacraments/"
  },
  {
   "community": "RxISK",
@@ -146,22 +190,6 @@
   "url": "https://rxisk.org/mhra-announces-new-warnings-for-suicide-and-pssd/"
  },
  {
-  "community": "PSSD Network: media",
-  "date": "2026-10-16",
-  "drugs": [],
-  "id": "blog:www.pssdnetwork.org:media/nursingtimes-pssd",
-  "partitions": [
-   "all"
-  ],
-  "recovery": false,
-  "replies": 0,
-  "source": "blog",
-  "symptoms": [],
-  "title": "Nursing Times: New warnings on suicide risk from antidepressant medications",
-  "treatments": [],
-  "url": "https://www.pssdnetwork.org/media/nursingtimes-pssd"
- },
- {
   "community": "Mad in America",
   "date": "2026-08-31",
   "drugs": [],
@@ -177,58 +205,6 @@
   "title": "Antidepressants and PSSD: Risky Sexuality in Adolescents and Adults",
   "treatments": [],
   "url": "https://www.madinamerica.com/2026/08/antidepressants-and-pssd-risky-sexuality-in-adolescents-and-adults/"
- },
- {
-  "community": "PSSD Network: media",
-  "date": "2026-08-26",
-  "drugs": [],
-  "id": "blog:www.pssdnetwork.org:media/scienceblog-pssd",
-  "partitions": [
-   "all"
-  ],
-  "recovery": false,
-  "replies": 0,
-  "source": "blog",
-  "symptoms": [],
-  "title": "Science Blog: Seven drug regulators, including the EU, UK, and Canada, have warned that antidepressant-linked sexual side effects can persist for years after the drug is stopped. The US hasn't.",
-  "treatments": [],
-  "url": "https://www.pssdnetwork.org/media/scienceblog-pssd"
- },
- {
-  "community": "PSSD Network: media",
-  "date": "2026-07-31",
-  "drugs": [],
-  "id": "blog:www.pssdnetwork.org:media/politifact-antidepressants-pssd",
-  "partitions": [
-   "all",
-   "ssri_snri"
-  ],
-  "recovery": false,
-  "replies": 0,
-  "source": "blog",
-  "symptoms": [],
-  "title": "PolitiFact: What we know about sexual function after antidepressants",
-  "treatments": [],
-  "url": "https://www.pssdnetwork.org/media/politifact-antidepressants-pssd"
- },
- {
-  "community": "PSSD Network: media",
-  "date": "2026-07-30",
-  "drugs": [],
-  "id": "blog:www.pssdnetwork.org:media/dailysignal-antidepressants-pssd",
-  "partitions": [
-   "all",
-   "ssri_snri"
-  ],
-  "recovery": false,
-  "replies": 0,
-  "source": "blog",
-  "symptoms": [
-   "cognitive"
-  ],
-  "title": "The Daily Signal: The problem of Post-SSRI Sexual Dysfunction",
-  "treatments": [],
-  "url": "https://www.pssdnetwork.org/media/dailysignal-antidepressants-pssd"
  },
  {
   "community": "RxISK",
@@ -339,42 +315,6 @@
   "url": "https://davidhealy.org/can-stealing-be-regulated/"
  },
  {
-  "community": "PSSD Network: media",
-  "date": "2026-07-27",
-  "drugs": [],
-  "id": "blog:www.pssdnetwork.org:media/reachlink-antidepressants-pssd",
-  "partitions": [
-   "all"
-  ],
-  "recovery": false,
-  "replies": 0,
-  "source": "blog",
-  "symptoms": [
-   "cognitive"
-  ],
-  "title": "ReachLink: What nobody tells you about Antidepressants and PSSD",
-  "treatments": [],
-  "url": "https://www.pssdnetwork.org/media/reachlink-antidepressants-pssd"
- },
- {
-  "community": "PSSD Network: media",
-  "date": "2026-07-14",
-  "drugs": [],
-  "id": "blog:www.pssdnetwork.org:media/dailymail-lauren-friedman-pssd",
-  "partitions": [
-   "all"
-  ],
-  "recovery": false,
-  "replies": 0,
-  "source": "blog",
-  "symptoms": [
-   "genital_numbness"
-  ],
-  "title": "Daily Mail: I may never enjoy sex because a pill that millions take has left me with completely numb genitals. By the time I learned about this devastating side effect, it was too late",
-  "treatments": [],
-  "url": "https://www.pssdnetwork.org/media/dailymail-lauren-friedman-pssd"
- },
- {
   "community": "RxISK",
   "date": "2026-07-13",
   "drugs": [
@@ -480,25 +420,6 @@
   "url": "https://davidhealy.org/the-black-hole-of-modernity/"
  },
  {
-  "community": "PSSD Network: media",
-  "date": "2026-07-02",
-  "drugs": [],
-  "id": "blog:www.pssdnetwork.org:media/bluechew-pssd-treatment",
-  "partitions": [
-   "all",
-   "ssri_snri"
-  ],
-  "recovery": false,
-  "replies": 0,
-  "source": "blog",
-  "symptoms": [
-   "erectile"
-  ],
-  "title": "BlueChew: How to Get Help for Post-SSRI Sexual Dysfunction",
-  "treatments": [],
-  "url": "https://www.pssdnetwork.org/media/bluechew-pssd-treatment"
- },
- {
   "community": "David Healy",
   "date": "2026-06-20",
   "drugs": [
@@ -547,24 +468,6 @@
   "url": "https://rxisk.org/fda-responds-to-isotretinoin-petiton/"
  },
  {
-  "community": "PSSD Network: media",
-  "date": "2026-06-09",
-  "drugs": [],
-  "id": "blog:www.pssdnetwork.org:media/el-pais-pssd-antidepressants",
-  "partitions": [
-   "all"
-  ],
-  "recovery": false,
-  "replies": 0,
-  "source": "blog",
-  "symptoms": [
-   "libido"
-  ],
-  "title": "El Pais: PSSD, when you stop taking antidepressants but attraction and libido do not return",
-  "treatments": [],
-  "url": "https://www.pssdnetwork.org/media/el-pais-pssd-antidepressants"
- },
- {
   "community": "Mad in America",
   "date": "2026-06-06",
   "drugs": [
@@ -587,24 +490,6 @@
   "title": "Approving a Drug for Children and Adolescents That Is More Likely to Induce Suicidality Than Relieve Anxiety Is Concerning",
   "treatments": [],
   "url": "https://www.madinamerica.com/2026/06/approving-a-drug-for-children-and-adolescents-that-is-more-likely-to-induce-suicidality-than-relieve-anxiety-is-concerning/"
- },
- {
-  "community": "PSSD Network: media",
-  "date": "2026-06-03",
-  "drugs": [],
-  "id": "blog:www.pssdnetwork.org:media/usatoday-pssd-what-is-it",
-  "partitions": [
-   "all"
-  ],
-  "recovery": false,
-  "replies": 0,
-  "source": "blog",
-  "symptoms": [
-   "cognitive"
-  ],
-  "title": "USA Today: A 23-year-old got candid about how medication ruined her sex life. How common is that?",
-  "treatments": [],
-  "url": "https://www.pssdnetwork.org/media/usatoday-pssd-what-is-it"
  },
  {
   "community": "RxISK",
@@ -662,25 +547,6 @@
    }
   ],
   "url": "https://davidhealy.org/grasping-the-gene-genie/"
- },
- {
-  "community": "PSSD Network: media",
-  "date": "2026-05-07",
-  "drugs": [],
-  "id": "blog:www.pssdnetwork.org:media/unilad-pssd-lauren-speech",
-  "partitions": [
-   "all",
-   "ssri_snri"
-  ],
-  "recovery": false,
-  "replies": 0,
-  "source": "blog",
-  "symptoms": [
-   "cognitive"
-  ],
-  "title": "Unilad: Woman reveals bizarre genital side effect after coming off SSRI drug prescribed to millions every year",
-  "treatments": [],
-  "url": "https://www.pssdnetwork.org/media/unilad-pssd-lauren-speech"
  },
  {
   "community": "David Healy",
@@ -824,24 +690,6 @@
   "url": "https://rxisk.org/no-sex-were-on-antidepressants/"
  },
  {
-  "community": "PSSD Network: media",
-  "date": "2026-03-12",
-  "drugs": [],
-  "id": "blog:www.pssdnetwork.org:media/https/wwwesquirecom/lifestyle/health/a70611558/ssri-genital-numbness-men",
-  "partitions": [
-   "all"
-  ],
-  "recovery": false,
-  "replies": 0,
-  "source": "blog",
-  "symptoms": [
-   "cognitive"
-  ],
-  "title": "Esquire: Uncomfortably Numb — My Life with a desensitized Penis",
-  "treatments": [],
-  "url": "https://www.pssdnetwork.org/media/https/wwwesquirecom/lifestyle/health/a70611558/ssri-genital-numbness-men"
- },
- {
   "community": "RxISK",
   "date": "2026-02-22",
   "drugs": [
@@ -959,22 +807,6 @@
   "url": "https://rxisk.org/guilty-until-proven-innocent-prima-facie/"
  },
  {
-  "community": "PSSD Network: media",
-  "date": "2026-01-17",
-  "drugs": [],
-  "id": "blog:www.pssdnetwork.org:media/https/wwwiltalehtifi/shockingsymptomspssd/a/f3a303ff-c92d-41d6-b8c2-419891c30853-rjbmm",
-  "partitions": [
-   "all"
-  ],
-  "recovery": false,
-  "replies": 0,
-  "source": "blog",
-  "symptoms": [],
-  "title": "ILTalehti: The Shocking Symptoms Began",
-  "treatments": [],
-  "url": "https://www.pssdnetwork.org/media/https/wwwiltalehtifi/shockingsymptomspssd/a/f3a303ff-c92d-41d6-b8c2-419891c30853-rjbmm"
- },
- {
   "community": "RxISK",
   "date": "2026-01-12",
   "drugs": [
@@ -1057,22 +889,6 @@
   "url": "https://www.madinamerica.com/2026/01/adhd-diagnoses-withdrawal-pssd-risks-ect-harms-robert-whitaker-reader-questions/"
  },
  {
-  "community": "PSSD Network: media",
-  "date": "2025-12-23",
-  "drugs": [],
-  "id": "blog:www.pssdnetwork.org:media/sharyl-attkisson-pssd",
-  "partitions": [
-   "all"
-  ],
-  "recovery": false,
-  "replies": 0,
-  "source": "blog",
-  "symptoms": [],
-  "title": "Full Measure: Epigenetics with Antonei Csoka",
-  "treatments": [],
-  "url": "https://www.pssdnetwork.org/media/sharyl-attkisson-pssd"
- },
- {
   "community": "Mad in America",
   "date": "2025-12-18",
   "drugs": [],
@@ -1101,23 +917,6 @@
    }
   ],
   "url": "https://www.madinamerica.com/2025/12/we-must-stop-the-adhd-prescribing-cascade-not-perpetuate-it/"
- },
- {
-  "community": "PSSD Network: media",
-  "date": "2025-12-04",
-  "drugs": [],
-  "id": "blog:www.pssdnetwork.org:media/the-sun-uk-pssd",
-  "partitions": [
-   "all",
-   "ssri_snri"
-  ],
-  "recovery": false,
-  "replies": 0,
-  "source": "blog",
-  "symptoms": [],
-  "title": "The Sun: 'TRAUMATISED' Common drugs have destroyed my sex life — I feel like I’ve got a dead piece of meat in my pants",
-  "treatments": [],
-  "url": "https://www.pssdnetwork.org/media/the-sun-uk-pssd"
  },
  {
   "community": "David Healy",
@@ -1227,44 +1026,6 @@
   "url": "https://rxisk.org/visual-balance-and-erotic-sensory-shocks/"
  },
  {
-  "community": "PSSD Network: media",
-  "date": "2025-11-18",
-  "drugs": [],
-  "id": "blog:www.pssdnetwork.org:media/washington-examiner-pssd-new-york-times-magazine",
-  "partitions": [
-   "all"
-  ],
-  "recovery": false,
-  "replies": 0,
-  "source": "blog",
-  "symptoms": [],
-  "title": "Washington Examiner: What have antidepressants done to Gen Z’s interest in relationships?",
-  "treatments": [],
-  "url": "https://www.pssdnetwork.org/media/washington-examiner-pssd-new-york-times-magazine"
- },
- {
-  "community": "PSSD Network: media",
-  "date": "2025-11-12",
-  "drugs": [],
-  "id": "blog:www.pssdnetwork.org:media/new-york-times-magazine-pssd",
-  "partitions": [
-   "all",
-   "ssri_snri"
-  ],
-  "recovery": false,
-  "replies": 0,
-  "source": "blog",
-  "symptoms": [
-   "genital_numbness",
-   "libido",
-   "orgasm",
-   "blunting"
-  ],
-  "title": "The New York Times Magazine: More Teens Are Taking Antidepressants. It Could Disrupt Their Sex Lives for Years.",
-  "treatments": [],
-  "url": "https://www.pssdnetwork.org/media/new-york-times-magazine-pssd"
- },
- {
   "community": "RxISK",
   "date": "2025-11-10",
   "drugs": [],
@@ -1341,23 +1102,6 @@
   "url": "https://rxisk.org/back-to-the-future-of-personal-care/"
  },
  {
-  "community": "PSSD Network: media",
-  "date": "2025-08-29",
-  "drugs": [],
-  "id": "blog:www.pssdnetwork.org:media/tucker-carlson-pssd",
-  "partitions": [
-   "all",
-   "ssri_snri"
-  ],
-  "recovery": false,
-  "replies": 0,
-  "source": "blog",
-  "symptoms": [],
-  "title": "Tucker Carlson: SSRIs and School Shootings, FDA Corruption, and Why Everyone on Anti-Depressants Is Totally Unhappy",
-  "treatments": [],
-  "url": "https://www.pssdnetwork.org/media/tucker-carlson-pssd"
- },
- {
   "community": "RxISK",
   "date": "2025-08-12",
   "drugs": [
@@ -1387,44 +1131,6 @@
    }
   ],
   "url": "https://rxisk.org/lonesome-heroes-can-work-miracles/"
- },
- {
-  "community": "PSSD Network: media",
-  "date": "2025-07-09",
-  "drugs": [],
-  "id": "blog:www.pssdnetwork.org:media/npr-pssd-and-antidepressant-withdrawal",
-  "partitions": [
-   "all"
-  ],
-  "recovery": false,
-  "replies": 0,
-  "source": "blog",
-  "symptoms": [
-   "genital_numbness",
-   "blunting"
-  ],
-  "title": "NPR: After quitting antidepressants, some people suffer surprising, lingering symptoms",
-  "treatments": [],
-  "url": "https://www.pssdnetwork.org/media/npr-pssd-and-antidepressant-withdrawal"
- },
- {
-  "community": "PSSD Network: media",
-  "date": "2025-07-09",
-  "drugs": [],
-  "id": "blog:www.pssdnetwork.org:media/medshadow-pssd",
-  "partitions": [
-   "all",
-   "ssri_snri"
-  ],
-  "recovery": false,
-  "replies": 0,
-  "source": "blog",
-  "symptoms": [
-   "blunting"
-  ],
-  "title": "Medshadow: Blunted Before They Can Bloom — How Antidepressants Might Disrupt Sexual Development in Youth",
-  "treatments": [],
-  "url": "https://www.pssdnetwork.org/media/medshadow-pssd"
  },
  {
   "community": "Mad in America",

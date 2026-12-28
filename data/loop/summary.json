@@ -1,22 +1,21 @@
 {
- "week": "2026-W52",
+ "week": "2026-W53",
  "changed": true,
- "headline": "13 new agenda items.",
- "report": "reports/2026-W52.md",
+ "headline": "1 new paper; 1 newly quoted sentences; 12 new agenda items.",
+ "report": "reports/2026-W53.md",
  "opened": [
-  "review:auto_drug_oxycodone:oxycodone|EMOTIONAL POVERTY",
-  "review:auto_drug_oxycodone:oxycodone|SEXUAL DYSFUNCTION",
-  "review:auto_term_erectile_dysfunction:mirtazapine|ERECTILE DYSFUNCTION",
-  "review:auto_term_erectile_dysfunction:aripiprazole|ERECTILE DYSFUNCTION",
-  "review:auto_term_erectile_dysfunction:olanzapine|ERECTILE DYSFUNCTION",
-  "review:auto_term_erectile_dysfunction:quetiapine|ERECTILE DYSFUNCTION",
-  "review:auto_term_erectile_dysfunction:risperidone|ERECTILE DYSFUNCTION",
-  "review:auto_term_erectile_dysfunction:bupropion|ERECTILE DYSFUNCTION",
-  "review:auto_term_erectile_dysfunction:lamotrigine|ERECTILE DYSFUNCTION",
-  "review:auto_term_erectile_dysfunction:lithium|ERECTILE DYSFUNCTION",
-  "review:auto_term_erectile_dysfunction:metformin|ERECTILE DYSFUNCTION",
-  "review:auto_term_erectile_dysfunction:atorvastatin|ERECTILE DYSFUNCTION",
-  "review:auto_term_erectile_dysfunction:omeprazole|ERECTILE DYSFUNCTION"
+  "review:auto_drug_gabapentin:gabapentin|GENITAL NUMBNESS (composite)",
+  "review:auto_drug_gabapentin:gabapentin|GENITAL HYPOAESTHESIA",
+  "review:auto_drug_gabapentin:gabapentin|SEXUAL DYSFUNCTION",
+  "review:auto_drug_paliperidone_palmitate:paliperidone palmitate|EMOTIONAL POVERTY",
+  "review:auto_drug_paliperidone_palmitate:paliperidone palmitate|SEXUAL DYSFUNCTION",
+  "review:auto_term_loss_of_libido:mirtazapine|LOSS OF LIBIDO",
+  "review:auto_term_loss_of_libido:aripiprazole|LOSS OF LIBIDO",
+  "review:auto_term_loss_of_libido:olanzapine|LOSS OF LIBIDO",
+  "review:auto_term_loss_of_libido:quetiapine|LOSS OF LIBIDO",
+  "review:auto_term_loss_of_libido:risperidone|LOSS OF LIBIDO",
+  "review:auto_term_loss_of_libido:bupropion|LOSS OF LIBIDO",
+  "review:auto_term_loss_of_libido:lamotrigine|LOSS OF LIBIDO"
  ],
  "closed": []
 }
