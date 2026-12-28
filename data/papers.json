@@ -1,5 +1,46 @@
 [
  {
+  "abstract": "OBJECTIVES: To investigate the association between 5-Alpha-reductase inhibitor (5ARI) use and the risk of Post-Finasteride Syndrome (PFS) related adverse outcomes in a real-world population. METHODS: This study utilized the UK Biobank cohort. Exposure to 5ARIs post-baseline was identified through primary care prescription records. Outcomes encompassed symptoms in three clinical domains (sexual dysfunction, neuropsychiatric disorders, and physical symptoms). An exploratory PFS-related composite outcome was defined as two distinct symptom clusters. Cox proportional hazards models were employed to estimate hazard ratios over a 10-year follow-up period. RESULTS: Among 62,931 male participants followed for 10 years, 2,521 were identified as 5ARI users (2,116 finasteride, 572 dutasteride). In fully adjusted models, 5ARI use was associated with a higher hazard of sexual dysfunction (HR=1.63, 95% CI: 1.34-1.99), neuropsychiatric disorders (HR=1.62, 95% CI: 1.38-1.90), and physical symptoms (HR=1.42, 95% CI: 1.22-1.65). Overall 5ARI exposure was associated with elevated PFS risk (HR=1.83, 95% CI: 1.46-2.28). Dutasteride exhibited a higher risk compared to finasteride. Findings remained robust across sensitivity analyses excluding short-term users and utilizing stricter PFS criteria. Subgroup analyses demonstrated that younger men (<55 years) experienced a higher risk of sexual dysfunction than older men (p for interaction=0.003). CONCLUSIONS: This study provides real-world evidence consistent with an association between 5ARI use and a cluster of PFS-related outcomes, calling for cautious prescription in clinical practices. However, the results should be validated through future mechanistic studies and rigorously designed trials.",
+  "authors": [
+   "Pan X",
+   "Liu D",
+   "He J",
+   "Zhou L",
+   "Wang L"
+  ],
+  "date": "2026-12-22",
+  "doi": "10.1016/j.urology.2026.12.015",
+  "drugs": [
+   "finasteride",
+   "dutasteride"
+  ],
+  "first_seen": "2026-12-28",
+  "hypotheses": [
+   "neurosteroid",
+   "epidemiology"
+  ],
+  "id": "PMID:43228276",
+  "interventions": [],
+  "journal": "Urology",
+  "mesh": [],
+  "partitions": [
+   "all"
+  ],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "queries": [
+   "sister"
+  ],
+  "scope": "related",
+  "source": "pubmed",
+  "study_type": "observational",
+  "symptoms": [],
+  "title": "The Post-Finasteride Syndrome: Real-World Evidence from the UK Biobank.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43228276/",
+  "year": 2026
+ },
+ {
   "abstract": "Post-SSRI Sexual Dysfunction (PSSD) is a persistent and often debilitating condition that follows the discontinuation of selective serotonin reuptake inhibitors (SSRIs). It is characterized by long-term sexual dysfunction symptoms. Although there are currently no established, evidence-based treatments for this condition, its impact on patients can be substantial and warrants clinical attention. It is therefore important to explore potentially effective therapeutic approaches, including modalities such as transcranial magnetic stimulation (TMS), which may be of interest due to its targeted influence on neural circuit functioning, its capacity to induce neuroplastic processes, and its modulatory effects on neurotransmission. TMS may address the core neurobiological deficits identified in persistent post-SSRI dysfunction, leading to better sexual functions. In this publication, we aim to examine the possible effects of such interventions and propose a non-invasive neuromodulatory approach as a potential avenue for therapeutic exploration, as well as explore pathophysiology and neural correlates of PSSD.",
   "authors": [
    "Paczyńska M",

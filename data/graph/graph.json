@@ -32,6 +32,19 @@
    "tier": "review"
   },
   {
+   "id": "class:5ari>out:sexual_function",
+   "kind": "text",
+   "mixed": false,
+   "o": "out:sexual_function",
+   "papers": 1,
+   "relation": "worsens",
+   "s": "class:5ari",
+   "statements": [
+    "sfbaf23f151a9"
+   ],
+   "tier": "observational"
+  },
+  {
    "id": "class:antidepressant>mol:serotonin",
    "kind": "text",
    "mixed": false,
@@ -2752,20 +2765,20 @@
    ]
   }
  ],
- "generated": "2026-12-21",
+ "generated": "2026-12-28",
  "ledger": {
   "fda_reports": 18811292,
   "gold_checked": 82,
   "gold_correct": 79,
-  "last_checked": "2026-12-15",
-  "papers": 524,
-  "papers_quoted": 63,
+  "last_checked": "2026-12-28",
+  "papers": 525,
+  "papers_quoted": 64,
   "rejected": 0,
-  "statements": 79,
-  "statements_read": 82,
+  "statements": 80,
+  "statements_read": 83,
   "title_only": 57,
   "trials": 13,
-  "verified": 467
+  "verified": 468
  },
  "nodes": [
   {
@@ -2959,7 +2972,7 @@
    "url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1175/"
   },
   {
-   "atlas_papers": 20,
+   "atlas_papers": 21,
    "group": "5-ARI / retinoid",
    "id": "drug:dutasteride",
    "label": "Dutasteride",
@@ -2979,7 +2992,7 @@
    "url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1508/"
   },
   {
-   "atlas_papers": 95,
+   "atlas_papers": 96,
    "group": "5-ARI / retinoid",
    "id": "drug:finasteride",
    "label": "Finasteride",
@@ -4314,6 +4327,20 @@
    "study_type": "animal",
    "title": "Humanin peptide ameliorates reproductive dysfunction and restores neuroendocrine mechanisms in SSRI-treated male rats.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42480246/",
+   "year": 2026
+  },
+  {
+   "authors": [
+    "Pan X",
+    "Liu D",
+    "He J"
+   ],
+   "id": "PMID:43228276",
+   "journal": "Urology",
+   "scope": "related",
+   "study_type": "observational",
+   "title": "The Post-Finasteride Syndrome: Real-World Evidence from the UK Biobank.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228276/",
    "year": 2026
   },
   {
@@ -5975,6 +6002,27 @@
    ],
    "subject": "class:antipsychotic",
    "tier": "review"
+  },
+  {
+   "context": "related",
+   "hedged": false,
+   "id": "sfbaf23f151a9",
+   "object": "out:sexual_function",
+   "paper": "PMID:43228276",
+   "quote": "In fully adjusted models, 5ARI use was associated with a higher hazard of sexual dysfunction (HR=1.63, 95% CI: 1.34-1.99), neuropsychiatric disorders (HR=1.62, 95% CI: 1.38-1.90), and physical symptoms (HR=1.42, 95% CI: 1.22-1.65).",
+   "relation": "worsens",
+   "spans": [
+    [
+     26,
+     30
+    ],
+    [
+     74,
+     92
+    ]
+   ],
+   "subject": "class:5ari",
+   "tier": "observational"
   },
   {
    "context": "on_treatment",
