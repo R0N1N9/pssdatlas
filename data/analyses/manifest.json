@@ -102,6 +102,17 @@
    "openfda": "2026-10-28"
   }
  },
+ "faers_ed_calibration": {
+  "inputs": {
+   "research/auto/faers_term_erectile_dysfunction.json": "29cb24b81807f33d"
+  },
+  "outputs": {
+   "research/faers_ed_calibration.json": "b72ae6d61ab03fe6",
+   "research/faers_ed_calibration.md": "2def69cb24933656"
+  },
+  "ran": "2026-12-28T09:51:06+00:00",
+  "sources": {}
+ },
  "faers_publication": {
   "inputs": {},
   "note": "baseline: outputs committed before the registry existed",

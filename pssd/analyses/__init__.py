@@ -58,6 +58,15 @@ class Registry:
                 return a
         raise KeyError(f"no analysis '{aid}'; known: {', '.join(a.id for a in self.analyses)}")
 
+    def upstream(self, a: Analysis) -> list[str]:
+        """`after`, plus any generated analysis that writes one of this one's inputs.
+
+        A hand-written analysis cannot name a generated one in `after`, because
+        generated entries can be retired; reading its output is enough.
+        """
+        made = [g.id for g in self.analyses if g.origin and set(g.outputs) & set(a.inputs)]
+        return a.after + [i for i in made if i not in a.after]
+
     def order(self, ids: list[str] | None = None) -> list[Analysis]:
         """Analyses in dependency order (upstream first)."""
         want = set(ids) if ids is not None else {a.id for a in self.analyses}
@@ -70,7 +79,7 @@ class Registry:
             if aid in visiting:
                 raise ValueError(f"dependency cycle at {aid}")
             visiting.add(aid)
-            for up in self.get(aid).after:
+            for up in self.upstream(self.get(aid)):
                 visit(up)
             visiting.discard(aid)
             done.append(aid)
@@ -181,7 +190,7 @@ def status(registry: Registry, manifest: dict, versions: dict[str, str | None],
                 cur, old = versions.get(s), rec.get("sources", {}).get(s)
                 if cur is not None and old is not None and cur != old:
                     why.append(f"new {s} data ({old} -> {cur})")
-            for up in a.after:
+            for up in registry.upstream(a):
                 if reasons.get(up) or manifest.get(up, {}).get("ran", "") > rec.get("ran", ""):
                     why.append(f"upstream {up} is newer")
         reasons[a.id] = why
