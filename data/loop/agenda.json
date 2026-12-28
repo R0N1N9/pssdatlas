@@ -1,4 +1,34 @@
 {
+ "review:auto_drug_gabapentin:gabapentin|GENITAL HYPOAESTHESIA": {
+  "closed": "",
+  "id": "review:auto_drug_gabapentin:gabapentin|GENITAL HYPOAESTHESIA",
+  "kind": "event",
+  "opened": "2026-12-28",
+  "priority": "high",
+  "status": "open",
+  "title": "Review auto-screen signal: gabapentin / genital hypoaesthesia",
+  "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_drug_gabapentin.md, check the case reports, and either promote it to a hand-written analysis or close it."
+ },
+ "review:auto_drug_gabapentin:gabapentin|GENITAL NUMBNESS (composite)": {
+  "closed": "",
+  "id": "review:auto_drug_gabapentin:gabapentin|GENITAL NUMBNESS (composite)",
+  "kind": "event",
+  "opened": "2026-12-28",
+  "priority": "high",
+  "status": "open",
+  "title": "Review auto-screen signal: gabapentin / genital numbness (composite)",
+  "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_drug_gabapentin.md, check the case reports, and either promote it to a hand-written analysis or close it."
+ },
+ "review:auto_drug_gabapentin:gabapentin|SEXUAL DYSFUNCTION": {
+  "closed": "",
+  "id": "review:auto_drug_gabapentin:gabapentin|SEXUAL DYSFUNCTION",
+  "kind": "event",
+  "opened": "2026-12-28",
+  "priority": "high",
+  "status": "open",
+  "title": "Review auto-screen signal: gabapentin / sexual dysfunction",
+  "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_drug_gabapentin.md, check the case reports, and either promote it to a hand-written analysis or close it."
+ },
  "review:auto_drug_oxycodone:oxycodone|EMOTIONAL POVERTY": {
   "closed": "",
   "id": "review:auto_drug_oxycodone:oxycodone|EMOTIONAL POVERTY",
@@ -18,6 +48,26 @@
   "status": "open",
   "title": "Review auto-screen signal: oxycodone / sexual dysfunction",
   "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_drug_oxycodone.md, check the case reports, and either promote it to a hand-written analysis or close it."
+ },
+ "review:auto_drug_paliperidone_palmitate:paliperidone palmitate|EMOTIONAL POVERTY": {
+  "closed": "",
+  "id": "review:auto_drug_paliperidone_palmitate:paliperidone palmitate|EMOTIONAL POVERTY",
+  "kind": "event",
+  "opened": "2026-12-28",
+  "priority": "high",
+  "status": "open",
+  "title": "Review auto-screen signal: paliperidone palmitate / emotional poverty",
+  "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_drug_paliperidone_palmitate.md, check the case reports, and either promote it to a hand-written analysis or close it."
+ },
+ "review:auto_drug_paliperidone_palmitate:paliperidone palmitate|SEXUAL DYSFUNCTION": {
+  "closed": "",
+  "id": "review:auto_drug_paliperidone_palmitate:paliperidone palmitate|SEXUAL DYSFUNCTION",
+  "kind": "event",
+  "opened": "2026-12-28",
+  "priority": "high",
+  "status": "open",
+  "title": "Review auto-screen signal: paliperidone palmitate / sexual dysfunction",
+  "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_drug_paliperidone_palmitate.md, check the case reports, and either promote it to a hand-written analysis or close it."
  },
  "review:auto_term_erectile_dysfunction:aripiprazole|ERECTILE DYSFUNCTION": {
   "closed": "",
@@ -128,6 +178,76 @@
   "status": "open",
   "title": "Review auto-screen signal: risperidone / erectile dysfunction",
   "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_erectile_dysfunction.md, check the case reports, and either promote it to a hand-written analysis or close it."
+ },
+ "review:auto_term_loss_of_libido:aripiprazole|LOSS OF LIBIDO": {
+  "closed": "",
+  "id": "review:auto_term_loss_of_libido:aripiprazole|LOSS OF LIBIDO",
+  "kind": "event",
+  "opened": "2026-12-28",
+  "priority": "high",
+  "status": "open",
+  "title": "Review auto-screen signal: aripiprazole / loss of libido",
+  "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_loss_of_libido.md, check the case reports, and either promote it to a hand-written analysis or close it."
+ },
+ "review:auto_term_loss_of_libido:bupropion|LOSS OF LIBIDO": {
+  "closed": "",
+  "id": "review:auto_term_loss_of_libido:bupropion|LOSS OF LIBIDO",
+  "kind": "event",
+  "opened": "2026-12-28",
+  "priority": "high",
+  "status": "open",
+  "title": "Review auto-screen signal: bupropion / loss of libido",
+  "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_loss_of_libido.md, check the case reports, and either promote it to a hand-written analysis or close it."
+ },
+ "review:auto_term_loss_of_libido:lamotrigine|LOSS OF LIBIDO": {
+  "closed": "",
+  "id": "review:auto_term_loss_of_libido:lamotrigine|LOSS OF LIBIDO",
+  "kind": "event",
+  "opened": "2026-12-28",
+  "priority": "high",
+  "status": "open",
+  "title": "Review auto-screen signal: lamotrigine / loss of libido",
+  "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_loss_of_libido.md, check the case reports, and either promote it to a hand-written analysis or close it."
+ },
+ "review:auto_term_loss_of_libido:mirtazapine|LOSS OF LIBIDO": {
+  "closed": "",
+  "id": "review:auto_term_loss_of_libido:mirtazapine|LOSS OF LIBIDO",
+  "kind": "event",
+  "opened": "2026-12-28",
+  "priority": "high",
+  "status": "open",
+  "title": "Review auto-screen signal: mirtazapine / loss of libido",
+  "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_loss_of_libido.md, check the case reports, and either promote it to a hand-written analysis or close it."
+ },
+ "review:auto_term_loss_of_libido:olanzapine|LOSS OF LIBIDO": {
+  "closed": "",
+  "id": "review:auto_term_loss_of_libido:olanzapine|LOSS OF LIBIDO",
+  "kind": "event",
+  "opened": "2026-12-28",
+  "priority": "high",
+  "status": "open",
+  "title": "Review auto-screen signal: olanzapine / loss of libido",
+  "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_loss_of_libido.md, check the case reports, and either promote it to a hand-written analysis or close it."
+ },
+ "review:auto_term_loss_of_libido:quetiapine|LOSS OF LIBIDO": {
+  "closed": "",
+  "id": "review:auto_term_loss_of_libido:quetiapine|LOSS OF LIBIDO",
+  "kind": "event",
+  "opened": "2026-12-28",
+  "priority": "high",
+  "status": "open",
+  "title": "Review auto-screen signal: quetiapine / loss of libido",
+  "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_loss_of_libido.md, check the case reports, and either promote it to a hand-written analysis or close it."
+ },
+ "review:auto_term_loss_of_libido:risperidone|LOSS OF LIBIDO": {
+  "closed": "",
+  "id": "review:auto_term_loss_of_libido:risperidone|LOSS OF LIBIDO",
+  "kind": "event",
+  "opened": "2026-12-28",
+  "priority": "high",
+  "status": "open",
+  "title": "Review auto-screen signal: risperidone / loss of libido",
+  "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_term_loss_of_libido.md, check the case reports, and either promote it to a hand-written analysis or close it."
  },
  "sim-faers-check": {
   "closed": "",

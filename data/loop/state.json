@@ -5,6 +5,11 @@
    "ran": "2026-12-14T17:54:43+00:00",
    "stale": []
   },
+  "auto_drug_gabapentin": {
+   "cadence": "auto",
+   "ran": "2026-12-28T15:54:26+00:00",
+   "stale": []
+  },
   "auto_drug_levonorgestrel": {
    "cadence": "auto",
    "ran": "2026-12-21T14:37:18+00:00",
@@ -15,9 +20,19 @@
    "ran": "2026-12-21T14:37:18+00:00",
    "stale": []
   },
+  "auto_drug_paliperidone_palmitate": {
+   "cadence": "auto",
+   "ran": "2026-12-28T15:54:26+00:00",
+   "stale": []
+  },
   "auto_term_erectile_dysfunction": {
    "cadence": "auto",
    "ran": "2026-12-21T14:37:18+00:00",
+   "stale": []
+  },
+  "auto_term_loss_of_libido": {
+   "cadence": "auto",
+   "ran": "2026-12-28T15:54:26+00:00",
    "stale": []
   },
   "cellgemma": {
@@ -72,7 +87,7 @@
   },
   "open_trials": {
    "cadence": "auto",
-   "ran": "2026-12-21T14:37:18+00:00",
+   "ran": "2026-12-28T15:54:26+00:00",
    "stale": []
   },
   "sim_bundle": {
@@ -87,7 +102,7 @@
   },
   "trial_candidates": {
    "cadence": "auto",
-   "ran": "2026-12-21T14:37:18+00:00",
+   "ran": "2026-12-28T15:54:26+00:00",
    "stale": []
   },
   "verify_proposal": {
@@ -97,6 +112,19 @@
   }
  },
  "auto": {
+  "auto_drug_gabapentin": {
+   "added": "2026-12-28",
+   "origin": "rule",
+   "ran": "2026-12-28",
+   "report": "research/auto/faers_drug_gabapentin.md",
+   "signals": [
+    "gabapentin|GENITAL NUMBNESS (composite)",
+    "gabapentin|GENITAL HYPOAESTHESIA",
+    "gabapentin|SEXUAL DYSFUNCTION"
+   ],
+   "title": "Auto-screen: gabapentin in FAERS against the PSSD endpoints (ROR and Bayesian IC)",
+   "why": "520 FAERS reports name gabapentin with a core PSSD reaction; named in 1 ingested paper"
+  },
   "auto_drug_levonorgestrel": {
    "added": "2026-12-21",
    "origin": "rule",
@@ -118,6 +146,18 @@
    "title": "Auto-screen: oxycodone in FAERS against the PSSD endpoints (ROR and Bayesian IC)",
    "why": "565 FAERS reports name oxycodone with a core PSSD reaction; named in 1 ingested paper"
   },
+  "auto_drug_paliperidone_palmitate": {
+   "added": "2026-12-28",
+   "origin": "rule",
+   "ran": "2026-12-28",
+   "report": "research/auto/faers_drug_paliperidone_palmitate.md",
+   "signals": [
+    "paliperidone palmitate|EMOTIONAL POVERTY",
+    "paliperidone palmitate|SEXUAL DYSFUNCTION"
+   ],
+   "title": "Auto-screen: paliperidone palmitate in FAERS against the PSSD endpoints (ROR and Bayesian IC)",
+   "why": "552 FAERS reports name paliperidone palmitate with a core PSSD reaction; named in 1 ingested paper"
+  },
   "auto_term_erectile_dysfunction": {
    "added": "2026-12-21",
    "origin": "rule",
@@ -138,6 +178,23 @@
    ],
    "title": "Auto-screen: 'ERECTILE DYSFUNCTION' reports across the focus drugs (ROR and Bayesian IC)",
    "why": "Reported together with genital hypoaesthesia in 507 FAERS reports"
+  },
+  "auto_term_loss_of_libido": {
+   "added": "2026-12-28",
+   "origin": "rule",
+   "ran": "2026-12-28",
+   "report": "research/auto/faers_term_loss_of_libido.md",
+   "signals": [
+    "mirtazapine|LOSS OF LIBIDO",
+    "aripiprazole|LOSS OF LIBIDO",
+    "olanzapine|LOSS OF LIBIDO",
+    "quetiapine|LOSS OF LIBIDO",
+    "risperidone|LOSS OF LIBIDO",
+    "bupropion|LOSS OF LIBIDO",
+    "lamotrigine|LOSS OF LIBIDO"
+   ],
+   "title": "Auto-screen: 'LOSS OF LIBIDO' reports across the focus drugs (ROR and Bayesian IC)",
+   "why": "Reported together with genital hypoaesthesia in 327 FAERS reports"
   }
  },
  "faers": {
@@ -851,20 +908,20 @@
  ],
  "ledger": {
   "failed": [],
-  "papers": 524,
+  "papers": 525,
   "title_only": 57,
-  "verified": 467
+  "verified": 468
  },
  "meta": {
-  "atlas_generated": "2026-12-21",
+  "atlas_generated": "2026-12-28",
   "sources": {
-   "blogs": "2026-12-21",
+   "blogs": "2026-12-28",
    "faers": "2026-11-18",
-   "preprints": "2026-12-21",
-   "pubmed": "2026-12-21",
+   "preprints": "2026-12-28",
+   "pubmed": "2026-12-28",
    "reddit": "2026-11-17",
    "targets": "2026-11-18",
-   "trials": "2026-12-21"
+   "trials": "2026-12-28"
   }
  },
  "papers": {
@@ -7714,6 +7771,22 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43178383/",
    "year": 2026
   },
+  "PMID:43228276": {
+   "design": "observational",
+   "drugs": [
+    "finasteride",
+    "dutasteride"
+   ],
+   "hypotheses": [
+    "neurosteroid",
+    "epidemiology"
+   ],
+   "interventions": [],
+   "scope": "related",
+   "title": "The Post-Finasteride Syndrome: Real-World Evidence from the UK Biobank.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228276/",
+   "year": 2026
+  },
   "PMID:6133619": {
    "design": "other",
    "drugs": [],
@@ -8973,6 +9046,13 @@
    "quote": "Antipsychotic medication can be often associated with sexual dysfunction (SD).",
    "relation": "worsens",
    "subject": "class:antipsychotic"
+  },
+  "sfbaf23f151a9": {
+   "object": "out:sexual_function",
+   "paper": "PMID:43228276",
+   "quote": "In fully adjusted models, 5ARI use was associated with a higher hazard of sexual dysfunction (HR=1.63, 95% CI: 1.34-1.99), neuropsychiatric disorders (HR=1.62, 95% CI: 1.38-1.90), and physical symptoms (HR=1.42, 95% CI: 1.22-1.65).",
+   "relation": "worsens",
+   "subject": "class:5ari"
   },
   "sfc8658e4761c": {
    "object": "out:sexual_function",
