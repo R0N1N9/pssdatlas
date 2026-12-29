@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-28",
+ "floor_non_psych": {
+  "drug": "atorvastatin",
+  "ic975": 0.08573811505945882
+ },
+ "floor_psych": {
+  "drug": "bupropion",
+  "ic975": 1.7775204472290154
+ },
+ "rows": [
+  {
+   "drug": "mirtazapine",
+   "a": 35,
+   "ic": 1.215100193713434,
+   "ic025": 0.697393152954853,
+   "verdict": "non_psych"
+  },
+  {
+   "drug": "aripiprazole",
+   "a": 131,
+   "ic": 2.516192686119822,
+   "ic025": 2.258450090515657,
+   "verdict": "both"
+  },
+  {
+   "drug": "olanzapine",
+   "a": 46,
+   "ic": 1.170120488598322,
+   "ic025": 0.7228989539471927,
+   "verdict": "non_psych"
+  },
+  {
+   "drug": "quetiapine",
+   "a": 104,
+   "ic": 1.6865235496582487,
+   "ic025": 1.395793233527928,
+   "verdict": "non_psych"
+  },
+  {
+   "drug": "risperidone",
+   "a": 72,
+   "ic": 1.4097590923807166,
+   "ic025": 1.057106489187703,
+   "verdict": "non_psych"
+  }
+ ]
+}

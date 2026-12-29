@@ -146,6 +146,18 @@
   "ran": "2026-12-28T09:51:06+00:00",
   "sources": {}
  },
+ "faers_libido_calibration": {
+  "inputs": {
+   "research/auto/faers_term_loss_of_libido.json": "da473d1131394cc6",
+   "research/faers_ed_calibration.py": "6bcd1ec9f2172632"
+  },
+  "outputs": {
+   "research/faers_libido_calibration.json": "c1442d041b6643a8",
+   "research/faers_libido_calibration.md": "8d1ab5f32f9fa737"
+  },
+  "ran": "2026-12-29T09:50:11+00:00",
+  "sources": {}
+ },
  "faers_publication": {
   "inputs": {},
   "note": "baseline: outputs committed before the registry existed",

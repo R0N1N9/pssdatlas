@@ -18,6 +18,7 @@
 | `faers_stratified.py`, `faers_stratified.csv`, `faers_stratified.json`, `faers_stratified.md` | Primary-Suspect and Male/Female sex-stratified FAERS sensitivity analysis (`0/8` comparators signal in men vs. `4/4` focus drugs) |
 | `faers_bayesian.py`, `faers_bayesian.csv`, `faers_bayesian.json`, `faers_bayesian.md` | Bayesian shrinkage (BCPNN information component, Norén 2013) on the same counts; olanzapine and quetiapine only marginal |
 | `faers_ed_calibration.py`, `faers_ed_calibration.json`, `faers_ed_calibration.md` | Erectile dysfunction auto-screen signals compared with non-psychiatric comparator drugs; offline |
+| `faers_libido_calibration.py`, `faers_libido_calibration.json`, `faers_libido_calibration.md` | Loss of libido auto-screen signals compared with non-psychiatric and psychiatric comparator drugs; offline |
 | `preprint_checklist.md` | What is left before submitting `manuscript_faers.md` to medRxiv |
 | `ehr_cohort_protocol.md` | Longitudinal SSRI-naive new-user EHR cohort protocol (RxNorm / ICD-10-CM) for NIH *All of Us*, TriNetX, or UK Biobank |
 | `build_pssdsim_bundle.py`, `pssdsim_data_bundle.json` | Unified machine-readable JSON bundle consolidating ChEMBL `pKi`, GTEx neural TPMs, FAERS RORs, AlphaGenome priors, and CellGemma leads for downstream modeling (`pssdsim`) |
