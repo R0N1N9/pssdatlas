@@ -136,3 +136,15 @@ jobs:
             gh issue create --title "Research report $week: $head" --body-file /tmp/issue.md --label "weekly-report" \
               || gh issue create --title "Research report $week: $head" --body-file /tmp/issue.md
           fi
+
+      # Aggregate case-report counts for the open review items, so a person or the
+      # daily research step can judge them. A failure never holds back anything above.
+      - name: Case-report audit of open review items
+        continue-on-error: true
+        run: |
+          python research/templates/faers_case_audit.py || true
+          git add research/audits/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: case-report audit ($(date -u +%Y-%m-%d))"
+            git push
+          fi
