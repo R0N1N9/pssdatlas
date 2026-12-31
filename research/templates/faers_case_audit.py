@@ -26,8 +26,8 @@ from pssd.core import Client  # noqa: E402
 fp = _faers.fp
 AGENDA = _faers.REPO_ROOT / "data" / "loop" / "agenda.json"
 OUT_DIR = _faers.RESEARCH / "audits"
-PAGE = 1000          # openFDA's largest page
-MAX_REPORTS = 3000   # per signal; larger sets are summarised from the first MAX_REPORTS returned
+PAGE = 100           # openFDA refuses a page of 1,000 without an API key (403 API_KEY_MISSING)
+MAX_REPORTS = 2000   # per signal (keeps under the keyless daily limit); larger sets use the first returned
 REPORTER = {"1": "physician", "2": "pharmacist", "3": "other health professional",
             "4": "lawyer", "5": "consumer"}
 NOTE = ("Counts from spontaneous reports, which cannot show causation, incidence or persistence. "
