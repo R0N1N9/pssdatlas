@@ -1,0 +1,4562 @@
+{
+ "note": "Counts from spontaneous reports, which cannot show causation, incidence or persistence. Not reviewed by a person. Not medical advice.",
+ "signals": {
+  "aripiprazole|ERECTILE DYSFUNCTION": {
+   "co_drugs": [
+    [
+     "olanzapine",
+     59
+    ],
+    [
+     "quetiapine",
+     58
+    ],
+    [
+     "risperidone",
+     49
+    ],
+    [
+     "diazepam",
+     43
+    ],
+    [
+     "diazepam oral",
+     40
+    ],
+    [
+     "diazepam oral solution (concentrate)",
+     40
+    ],
+    [
+     "olanzapine pamoate",
+     31
+    ],
+    [
+     "clonazepam",
+     30
+    ]
+   ],
+   "co_reactions": [
+    [
+     "INSOMNIA",
+     70
+    ],
+    [
+     "WEIGHT INCREASED",
+     69
+    ],
+    [
+     "LIBIDO DECREASED",
+     44
+    ],
+    [
+     "ANXIETY",
+     42
+    ],
+    [
+     "PAIN",
+     40
+    ],
+    [
+     "SUICIDAL IDEATION",
+     40
+    ],
+    [
+     "DEPRESSION",
+     39
+    ],
+    [
+     "HEADACHE",
+     38
+    ],
+    [
+     "SEXUAL DYSFUNCTION",
+     38
+    ],
+    [
+     "FATIGUE",
+     37
+    ]
+   ],
+   "date": "2026-12-31",
+   "indications": [
+    [
+     "PRODUCT USED FOR UNKNOWN INDICATION",
+     82
+    ],
+    [
+     "SCHIZOPHRENIA",
+     60
+    ],
+    [
+     "PSYCHOTIC DISORDER",
+     25
+    ],
+    [
+     "BIPOLAR DISORDER",
+     22
+    ],
+    [
+     "DEPRESSION",
+     13
+    ],
+    [
+     "BRAIN CONTUSION",
+     10
+    ],
+    [
+     "SCHIZOAFFECTIVE DISORDER",
+     8
+    ],
+    [
+     "OBSESSIVE-COMPULSIVE DISORDER",
+     7
+    ]
+   ],
+   "only_drug": 77,
+   "primary_suspect": 247,
+   "reporter": [
+    [
+     "consumer",
+     180
+    ],
+    [
+     "physician",
+     46
+    ],
+    [
+     "other health professional",
+     45
+    ],
+    [
+     "not stated",
+     11
+    ],
+    [
+     "lawyer",
+     10
+    ],
+    [
+     "pharmacist",
+     4
+    ]
+   ],
+   "reports_read": 296,
+   "reports_total": 296,
+   "sex": [
+    [
+     "male",
+     276
+    ],
+    [
+     "unknown",
+     19
+    ],
+    [
+     "female",
+     1
+    ]
+   ],
+   "terms": [
+    "ERECTILE DYSFUNCTION"
+   ],
+   "years": [
+    [
+     "2004",
+     1
+    ],
+    [
+     "2005",
+     7
+    ],
+    [
+     "2006",
+     2
+    ],
+    [
+     "2007",
+     5
+    ],
+    [
+     "2009",
+     12
+    ],
+    [
+     "2010",
+     8
+    ],
+    [
+     "2011",
+     10
+    ],
+    [
+     "2012",
+     11
+    ],
+    [
+     "2013",
+     5
+    ],
+    [
+     "2014",
+     7
+    ],
+    [
+     "2015",
+     9
+    ],
+    [
+     "2016",
+     10
+    ],
+    [
+     "2017",
+     23
+    ],
+    [
+     "2018",
+     12
+    ],
+    [
+     "2019",
+     14
+    ],
+    [
+     "2020",
+     24
+    ],
+    [
+     "2021",
+     31
+    ],
+    [
+     "2022",
+     25
+    ],
+    [
+     "2023",
+     32
+    ],
+    [
+     "2024",
+     12
+    ],
+    [
+     "2025",
+     26
+    ],
+    [
+     "2026",
+     10
+    ]
+   ]
+  },
+  "aripiprazole|LOSS OF LIBIDO": {
+   "co_drugs": [
+    [
+     "quetiapine",
+     62
+    ],
+    [
+     "clozapine",
+     61
+    ],
+    [
+     "fluvoxamine",
+     39
+    ],
+    [
+     "paliperidone",
+     39
+    ],
+    [
+     "luvox",
+     31
+    ],
+    [
+     "paliperidone palmitate",
+     24
+    ],
+    [
+     "quetiapine fumarate",
+     20
+    ],
+    [
+     "brexpiprazole",
+     14
+    ]
+   ],
+   "co_reactions": [
+    [
+     "APATHY",
+     73
+    ],
+    [
+     "WEIGHT INCREASED",
+     72
+    ],
+    [
+     "PSYCHOTIC DISORDER",
+     59
+    ],
+    [
+     "DEPRESSION",
+     38
+    ],
+    [
+     "SUICIDAL IDEATION",
+     38
+    ],
+    [
+     "SCHIZOPHRENIA",
+     36
+    ],
+    [
+     "DELIRIUM",
+     33
+    ],
+    [
+     "PERSECUTORY DELUSION",
+     33
+    ],
+    [
+     "SOCIAL AVOIDANT BEHAVIOUR",
+     33
+    ],
+    [
+     "ERECTILE DYSFUNCTION",
+     13
+    ]
+   ],
+   "date": "2026-12-31",
+   "indications": [
+    [
+     "PRODUCT USED FOR UNKNOWN INDICATION",
+     77
+    ],
+    [
+     "SCHIZOPHRENIA",
+     17
+    ],
+    [
+     "BIPOLAR DISORDER",
+     15
+    ],
+    [
+     "SCHIZOAFFECTIVE DISORDER",
+     3
+    ],
+    [
+     "ANXIETY",
+     2
+    ],
+    [
+     "DEPRESSION",
+     2
+    ],
+    [
+     "PSYCHOTIC DISORDER",
+     2
+    ],
+    [
+     "ADVERSE DRUG REACTION",
+     1
+    ]
+   ],
+   "only_drug": 28,
+   "primary_suspect": 119,
+   "reporter": [
+    [
+     "consumer",
+     61
+    ],
+    [
+     "other health professional",
+     46
+    ],
+    [
+     "physician",
+     23
+    ],
+    [
+     "not stated",
+     1
+    ]
+   ],
+   "reports_read": 131,
+   "reports_total": 131,
+   "sex": [
+    [
+     "male",
+     99
+    ],
+    [
+     "female",
+     18
+    ],
+    [
+     "unknown",
+     14
+    ]
+   ],
+   "terms": [
+    "LOSS OF LIBIDO"
+   ],
+   "years": [
+    [
+     "2006",
+     1
+    ],
+    [
+     "2007",
+     1
+    ],
+    [
+     "2009",
+     5
+    ],
+    [
+     "2013",
+     2
+    ],
+    [
+     "2014",
+     4
+    ],
+    [
+     "2015",
+     4
+    ],
+    [
+     "2016",
+     4
+    ],
+    [
+     "2017",
+     7
+    ],
+    [
+     "2018",
+     8
+    ],
+    [
+     "2019",
+     25
+    ],
+    [
+     "2020",
+     13
+    ],
+    [
+     "2021",
+     23
+    ],
+    [
+     "2022",
+     1
+    ],
+    [
+     "2023",
+     4
+    ],
+    [
+     "2024",
+     20
+    ],
+    [
+     "2025",
+     3
+    ],
+    [
+     "2026",
+     6
+    ]
+   ]
+  },
+  "bupropion|ERECTILE DYSFUNCTION": {
+   "co_drugs": [
+    [
+     "clonazepam",
+     28
+    ],
+    [
+     "lisinopril",
+     27
+    ],
+    [
+     "levitra",
+     26
+    ],
+    [
+     "quetiapine",
+     25
+    ],
+    [
+     "sildenafil citrate",
+     24
+    ],
+    [
+     "aspirin",
+     23
+    ],
+    [
+     "aspirin 325 mg",
+     21
+    ],
+    [
+     "aspirin 81 mg",
+     21
+    ]
+   ],
+   "co_reactions": [
+    [
+     "LIBIDO DECREASED",
+     25
+    ],
+    [
+     "ANXIETY",
+     23
+    ],
+    [
+     "DEPRESSION",
+     21
+    ],
+    [
+     "DRUG INEFFECTIVE",
+     21
+    ],
+    [
+     "FATIGUE",
+     20
+    ],
+    [
+     "DIZZINESS",
+     19
+    ],
+    [
+     "INSOMNIA",
+     19
+    ],
+    [
+     "HEADACHE",
+     17
+    ],
+    [
+     "SEXUAL DYSFUNCTION",
+     16
+    ],
+    [
+     "WEIGHT INCREASED",
+     16
+    ]
+   ],
+   "date": "2026-12-31",
+   "indications": [
+    [
+     "PRODUCT USED FOR UNKNOWN INDICATION",
+     54
+    ],
+    [
+     "DEPRESSION",
+     51
+    ],
+    [
+     "DRUG USE FOR UNKNOWN INDICATION",
+     11
+    ],
+    [
+     "MAJOR DEPRESSION",
+     9
+    ],
+    [
+     "ANXIETY",
+     7
+    ],
+    [
+     "WEIGHT CONTROL",
+     5
+    ],
+    [
+     "ILL-DEFINED DISORDER",
+     4
+    ],
+    [
+     "BIPOLAR DISORDER",
+     3
+    ]
+   ],
+   "only_drug": 45,
+   "primary_suspect": 111,
+   "reporter": [
+    [
+     "consumer",
+     164
+    ],
+    [
+     "physician",
+     40
+    ],
+    [
+     "not stated",
+     37
+    ],
+    [
+     "other health professional",
+     13
+    ],
+    [
+     "lawyer",
+     3
+    ],
+    [
+     "pharmacist",
+     3
+    ]
+   ],
+   "reports_read": 260,
+   "reports_total": 260,
+   "sex": [
+    [
+     "male",
+     235
+    ],
+    [
+     "unknown",
+     21
+    ],
+    [
+     "female",
+     4
+    ]
+   ],
+   "terms": [
+    "ERECTILE DYSFUNCTION"
+   ],
+   "years": [
+    [
+     "2004",
+     21
+    ],
+    [
+     "2005",
+     23
+    ],
+    [
+     "2006",
+     30
+    ],
+    [
+     "2007",
+     10
+    ],
+    [
+     "2008",
+     7
+    ],
+    [
+     "2009",
+     5
+    ],
+    [
+     "2010",
+     10
+    ],
+    [
+     "2011",
+     10
+    ],
+    [
+     "2012",
+     10
+    ],
+    [
+     "2013",
+     3
+    ],
+    [
+     "2014",
+     11
+    ],
+    [
+     "2015",
+     15
+    ],
+    [
+     "2016",
+     7
+    ],
+    [
+     "2017",
+     8
+    ],
+    [
+     "2018",
+     9
+    ],
+    [
+     "2019",
+     8
+    ],
+    [
+     "2020",
+     11
+    ],
+    [
+     "2021",
+     5
+    ],
+    [
+     "2022",
+     8
+    ],
+    [
+     "2023",
+     13
+    ],
+    [
+     "2024",
+     18
+    ],
+    [
+     "2025",
+     11
+    ],
+    [
+     "2026",
+     7
+    ]
+   ]
+  },
+  "bupropion|LOSS OF LIBIDO": {
+   "co_drugs": [
+    [
+     "testosterone",
+     8
+    ],
+    [
+     "alprazolam",
+     5
+    ],
+    [
+     "aripiprazole",
+     5
+    ],
+    [
+     "ergocalciferol",
+     5
+    ],
+    [
+     "amlodipine besylate",
+     4
+    ],
+    [
+     "cymbalta",
+     4
+    ],
+    [
+     "lamotrigine",
+     4
+    ],
+    [
+     "tadalafil",
+     4
+    ]
+   ],
+   "co_reactions": [
+    [
+     "DEPRESSION",
+     13
+    ],
+    [
+     "ASTHENIA",
+     11
+    ],
+    [
+     "ERECTILE DYSFUNCTION",
+     11
+    ],
+    [
+     "WEIGHT INCREASED",
+     11
+    ],
+    [
+     "ANXIETY",
+     9
+    ],
+    [
+     "DRUG INEFFECTIVE",
+     8
+    ],
+    [
+     "FATIGUE",
+     7
+    ],
+    [
+     "DIZZINESS",
+     6
+    ],
+    [
+     "NAUSEA",
+     6
+    ],
+    [
+     "IRRITABILITY",
+     5
+    ]
+   ],
+   "date": "2026-12-31",
+   "indications": [
+    [
+     "PRODUCT USED FOR UNKNOWN INDICATION",
+     15
+    ],
+    [
+     "DEPRESSION",
+     13
+    ],
+    [
+     "DRUG USE FOR UNKNOWN INDICATION",
+     6
+    ],
+    [
+     "ANXIETY",
+     5
+    ],
+    [
+     "EX-TOBACCO USER",
+     2
+    ],
+    [
+     "MAJOR DEPRESSION",
+     2
+    ],
+    [
+     "ATTENTION DEFICIT HYPERACTIVITY DISORDER",
+     1
+    ],
+    [
+     "ATTENTION DEFICIT/HYPERACTIVITY DISORDER",
+     1
+    ]
+   ],
+   "only_drug": 15,
+   "primary_suspect": 33,
+   "reporter": [
+    [
+     "consumer",
+     56
+    ],
+    [
+     "physician",
+     7
+    ],
+    [
+     "not stated",
+     3
+    ],
+    [
+     "other health professional",
+     2
+    ],
+    [
+     "lawyer",
+     1
+    ]
+   ],
+   "reports_read": 69,
+   "reports_total": 69,
+   "sex": [
+    [
+     "male",
+     36
+    ],
+    [
+     "female",
+     24
+    ],
+    [
+     "unknown",
+     9
+    ]
+   ],
+   "terms": [
+    "LOSS OF LIBIDO"
+   ],
+   "years": [
+    [
+     "2004",
+     2
+    ],
+    [
+     "2005",
+     6
+    ],
+    [
+     "2006",
+     3
+    ],
+    [
+     "2007",
+     6
+    ],
+    [
+     "2009",
+     3
+    ],
+    [
+     "2010",
+     2
+    ],
+    [
+     "2011",
+     2
+    ],
+    [
+     "2012",
+     1
+    ],
+    [
+     "2013",
+     6
+    ],
+    [
+     "2014",
+     3
+    ],
+    [
+     "2015",
+     7
+    ],
+    [
+     "2016",
+     3
+    ],
+    [
+     "2017",
+     2
+    ],
+    [
+     "2019",
+     3
+    ],
+    [
+     "2020",
+     4
+    ],
+    [
+     "2023",
+     1
+    ],
+    [
+     "2024",
+     8
+    ],
+    [
+     "2025",
+     5
+    ],
+    [
+     "2026",
+     2
+    ]
+   ]
+  },
+  "gabapentin|GENITAL HYPOAESTHESIA": {
+   "co_drugs": [
+    [
+     "dihydrocodeine tartrate",
+     6
+    ],
+    [
+     "esomeprazole",
+     6
+    ],
+    [
+     "esomeprazole magnesium",
+     6
+    ],
+    [
+     "esomeprazole magnesium capsule, delayed release",
+     6
+    ],
+    [
+     "esomeprazole magnesium delayed release capsules",
+     6
+    ],
+    [
+     "esomeprazole magnesium dihydrate",
+     6
+    ],
+    [
+     "carisoprodol",
+     2
+    ],
+    [
+     "metformin",
+     2
+    ]
+   ],
+   "co_reactions": [
+    [
+     "ERECTILE DYSFUNCTION",
+     14
+    ],
+    [
+     "INJURY",
+     7
+    ],
+    [
+     "MALE SEXUAL DYSFUNCTION",
+     7
+    ],
+    [
+     "SEXUAL DYSFUNCTION",
+     7
+    ],
+    [
+     "EJACULATION FAILURE",
+     6
+    ],
+    [
+     "HYPOAESTHESIA",
+     3
+    ],
+    [
+     "OFF LABEL USE",
+     2
+    ],
+    [
+     "PRODUCT USE IN UNAPPROVED INDICATION",
+     2
+    ],
+    [
+     "VISION BLURRED",
+     2
+    ],
+    [
+     "ANORGASMIA",
+     1
+    ]
+   ],
+   "date": "2026-12-31",
+   "indications": [
+    [
+     "PRODUCT USED FOR UNKNOWN INDICATION",
+     8
+    ],
+    [
+     "SCIATICA",
+     6
+    ],
+    [
+     "CONVULSION PROPHYLAXIS",
+     1
+    ],
+    [
+     "NEUROPATHY PERIPHERAL",
+     1
+    ],
+    [
+     "PAIN IN EXTREMITY",
+     1
+    ],
+    [
+     "PARAESTHESIA",
+     1
+    ]
+   ],
+   "only_drug": 8,
+   "primary_suspect": 14,
+   "reporter": [
+    [
+     "consumer",
+     14
+    ],
+    [
+     "other health professional",
+     3
+    ],
+    [
+     "not stated",
+     1
+    ]
+   ],
+   "reports_read": 18,
+   "reports_total": 18,
+   "sex": [
+    [
+     "male",
+     9
+    ],
+    [
+     "unknown",
+     6
+    ],
+    [
+     "female",
+     3
+    ]
+   ],
+   "terms": [
+    "GENITAL HYPOAESTHESIA"
+   ],
+   "years": [
+    [
+     "2010",
+     2
+    ],
+    [
+     "2012",
+     1
+    ],
+    [
+     "2014",
+     1
+    ],
+    [
+     "2019",
+     5
+    ],
+    [
+     "2020",
+     1
+    ],
+    [
+     "2023",
+     8
+    ]
+   ]
+  },
+  "gabapentin|GENITAL NUMBNESS (composite)": {
+   "co_drugs": [
+    [
+     "dihydrocodeine tartrate",
+     6
+    ],
+    [
+     "esomeprazole",
+     6
+    ],
+    [
+     "esomeprazole magnesium",
+     6
+    ],
+    [
+     "esomeprazole magnesium capsule, delayed release",
+     6
+    ],
+    [
+     "esomeprazole magnesium delayed release capsules",
+     6
+    ],
+    [
+     "esomeprazole magnesium dihydrate",
+     6
+    ],
+    [
+     "carisoprodol",
+     2
+    ],
+    [
+     "metformin",
+     2
+    ]
+   ],
+   "co_reactions": [
+    [
+     "ERECTILE DYSFUNCTION",
+     14
+    ],
+    [
+     "INJURY",
+     7
+    ],
+    [
+     "MALE SEXUAL DYSFUNCTION",
+     7
+    ],
+    [
+     "SEXUAL DYSFUNCTION",
+     7
+    ],
+    [
+     "EJACULATION FAILURE",
+     6
+    ],
+    [
+     "HYPOAESTHESIA",
+     3
+    ],
+    [
+     "OFF LABEL USE",
+     2
+    ],
+    [
+     "PRODUCT USE IN UNAPPROVED INDICATION",
+     2
+    ],
+    [
+     "VISION BLURRED",
+     2
+    ],
+    [
+     "ANORGASMIA",
+     1
+    ]
+   ],
+   "date": "2026-12-31",
+   "indications": [
+    [
+     "PRODUCT USED FOR UNKNOWN INDICATION",
+     8
+    ],
+    [
+     "SCIATICA",
+     6
+    ],
+    [
+     "CONVULSION PROPHYLAXIS",
+     1
+    ],
+    [
+     "NEUROPATHY PERIPHERAL",
+     1
+    ],
+    [
+     "PAIN IN EXTREMITY",
+     1
+    ],
+    [
+     "PARAESTHESIA",
+     1
+    ]
+   ],
+   "only_drug": 8,
+   "primary_suspect": 14,
+   "reporter": [
+    [
+     "consumer",
+     14
+    ],
+    [
+     "other health professional",
+     3
+    ],
+    [
+     "not stated",
+     1
+    ]
+   ],
+   "reports_read": 18,
+   "reports_total": 18,
+   "sex": [
+    [
+     "male",
+     9
+    ],
+    [
+     "unknown",
+     6
+    ],
+    [
+     "female",
+     3
+    ]
+   ],
+   "terms": [
+    "GENITAL HYPOAESTHESIA",
+    "GENITAL ANAESTHESIA"
+   ],
+   "years": [
+    [
+     "2010",
+     2
+    ],
+    [
+     "2012",
+     1
+    ],
+    [
+     "2014",
+     1
+    ],
+    [
+     "2019",
+     5
+    ],
+    [
+     "2020",
+     1
+    ],
+    [
+     "2023",
+     8
+    ]
+   ]
+  },
+  "gabapentin|SEXUAL DYSFUNCTION": {
+   "co_drugs": [
+    [
+     "cymbalta",
+     18
+    ],
+    [
+     "pregabalin",
+     17
+    ],
+    [
+     "ibuprofen",
+     15
+    ],
+    [
+     "oxycodone hydrochloride",
+     15
+    ],
+    [
+     "acetaminophen",
+     13
+    ],
+    [
+     "baclofen",
+     13
+    ],
+    [
+     "oxycodone hydrochloride and acetaminophen",
+     13
+    ],
+    [
+     "clonazepam",
+     12
+    ]
+   ],
+   "co_reactions": [
+    [
+     "DEPRESSION",
+     44
+    ],
+    [
+     "ANXIETY",
+     36
+    ],
+    [
+     "INSOMNIA",
+     34
+    ],
+    [
+     "FATIGUE",
+     33
+    ],
+    [
+     "PAIN",
+     31
+    ],
+    [
+     "ARTHRALGIA",
+     25
+    ],
+    [
+     "DYSPNOEA",
+     25
+    ],
+    [
+     "SOMNOLENCE",
+     25
+    ],
+    [
+     "VISION BLURRED",
+     25
+    ],
+    [
+     "CONFUSIONAL STATE",
+     23
+    ]
+   ],
+   "date": "2026-12-31",
+   "indications": [
+    [
+     "PRODUCT USED FOR UNKNOWN INDICATION",
+     43
+    ],
+    [
+     "PAIN",
+     16
+    ],
+    [
+     "NEURALGIA",
+     14
+    ],
+    [
+     "MERALGIA PARAESTHETICA",
+     8
+    ],
+    [
+     "FIBROMYALGIA",
+     7
+    ],
+    [
+     "BACK PAIN",
+     5
+    ],
+    [
+     "NEUROPATHY PERIPHERAL",
+     4
+    ],
+    [
+     "NECK PAIN",
+     3
+    ]
+   ],
+   "only_drug": 47,
+   "primary_suspect": 104,
+   "reporter": [
+    [
+     "consumer",
+     114
+    ],
+    [
+     "physician",
+     22
+    ],
+    [
+     "not stated",
+     17
+    ],
+    [
+     "other health professional",
+     16
+    ],
+    [
+     "lawyer",
+     10
+    ],
+    [
+     "pharmacist",
+     3
+    ]
+   ],
+   "reports_read": 182,
+   "reports_total": 182,
+   "sex": [
+    [
+     "male",
+     103
+    ],
+    [
+     "female",
+     54
+    ],
+    [
+     "unknown",
+     25
+    ]
+   ],
+   "terms": [
+    "SEXUAL DYSFUNCTION"
+   ],
+   "years": [
+    [
+     "2004",
+     6
+    ],
+    [
+     "2005",
+     2
+    ],
+    [
+     "2006",
+     7
+    ],
+    [
+     "2007",
+     4
+    ],
+    [
+     "2008",
+     1
+    ],
+    [
+     "2009",
+     2
+    ],
+    [
+     "2010",
+     5
+    ],
+    [
+     "2011",
+     5
+    ],
+    [
+     "2012",
+     6
+    ],
+    [
+     "2013",
+     5
+    ],
+    [
+     "2014",
+     8
+    ],
+    [
+     "2015",
+     6
+    ],
+    [
+     "2016",
+     7
+    ],
+    [
+     "2017",
+     12
+    ],
+    [
+     "2018",
+     16
+    ],
+    [
+     "2019",
+     7
+    ],
+    [
+     "2020",
+     28
+    ],
+    [
+     "2021",
+     17
+    ],
+    [
+     "2022",
+     4
+    ],
+    [
+     "2023",
+     13
+    ],
+    [
+     "2024",
+     5
+    ],
+    [
+     "2025",
+     8
+    ],
+    [
+     "2026",
+     8
+    ]
+   ]
+  },
+  "lamotrigine|LOSS OF LIBIDO": {
+   "co_drugs": [
+    [
+     "levetiracetam",
+     13
+    ],
+    [
+     "levetiracetam in sodium chloride",
+     10
+    ],
+    [
+     "levetiracetam injection",
+     10
+    ],
+    [
+     "levetiracetam oral",
+     10
+    ],
+    [
+     "lacosamide",
+     9
+    ],
+    [
+     "primidone",
+     9
+    ],
+    [
+     "valproate",
+     5
+    ],
+    [
+     "agomelatine",
+     4
+    ]
+   ],
+   "co_reactions": [
+    [
+     "INSOMNIA",
+     16
+    ],
+    [
+     "AGGRESSION",
+     13
+    ],
+    [
+     "ALOPECIA",
+     11
+    ],
+    [
+     "ANXIETY",
+     11
+    ],
+    [
+     "LIP HAEMORRHAGE",
+     11
+    ],
+    [
+     "AXILLARY PAIN",
+     10
+    ],
+    [
+     "HYPERSENSITIVITY",
+     10
+    ],
+    [
+     "INGROWN HAIR",
+     10
+    ],
+    [
+     "PETIT MAL EPILEPSY",
+     10
+    ],
+    [
+     "PRURITUS",
+     10
+    ]
+   ],
+   "date": "2026-12-31",
+   "indications": [
+    [
+     "PRODUCT USED FOR UNKNOWN INDICATION",
+     15
+    ],
+    [
+     "DEPRESSION",
+     6
+    ],
+    [
+     "BIPOLAR DISORDER",
+     5
+    ],
+    [
+     "EPILEPSY",
+     2
+    ],
+    [
+     "ANXIETY",
+     1
+    ],
+    [
+     "ATTENTION DEFICIT HYPERACTIVITY DISORDER",
+     1
+    ],
+    [
+     "BIPOLAR I DISORDER",
+     1
+    ],
+    [
+     "BIPOLAR II DISORDER",
+     1
+    ]
+   ],
+   "only_drug": 6,
+   "primary_suspect": 27,
+   "reporter": [
+    [
+     "consumer",
+     31
+    ],
+    [
+     "physician",
+     6
+    ],
+    [
+     "not stated",
+     2
+    ],
+    [
+     "other health professional",
+     2
+    ],
+    [
+     "lawyer",
+     1
+    ],
+    [
+     "pharmacist",
+     1
+    ]
+   ],
+   "reports_read": 43,
+   "reports_total": 43,
+   "sex": [
+    [
+     "male",
+     20
+    ],
+    [
+     "female",
+     19
+    ],
+    [
+     "unknown",
+     4
+    ]
+   ],
+   "terms": [
+    "LOSS OF LIBIDO"
+   ],
+   "years": [
+    [
+     "2006",
+     1
+    ],
+    [
+     "2008",
+     2
+    ],
+    [
+     "2009",
+     4
+    ],
+    [
+     "2010",
+     1
+    ],
+    [
+     "2011",
+     1
+    ],
+    [
+     "2013",
+     7
+    ],
+    [
+     "2014",
+     2
+    ],
+    [
+     "2015",
+     2
+    ],
+    [
+     "2016",
+     1
+    ],
+    [
+     "2017",
+     3
+    ],
+    [
+     "2018",
+     1
+    ],
+    [
+     "2019",
+     2
+    ],
+    [
+     "2020",
+     1
+    ],
+    [
+     "2022",
+     1
+    ],
+    [
+     "2023",
+     12
+    ],
+    [
+     "2024",
+     2
+    ]
+   ]
+  },
+  "lithium|ERECTILE DYSFUNCTION": {
+   "co_drugs": [
+    [
+     "quetiapine",
+     30
+    ],
+    [
+     "olanzapine",
+     28
+    ],
+    [
+     "clonazepam",
+     16
+    ],
+    [
+     "olanzapine pamoate",
+     15
+    ],
+    [
+     "risperidone",
+     15
+    ],
+    [
+     "paliperidone palmitate",
+     13
+    ],
+    [
+     "lamotrigine",
+     11
+    ],
+    [
+     "sildenafil citrate",
+     11
+    ]
+   ],
+   "co_reactions": [
+    [
+     "DYSPNOEA",
+     13
+    ],
+    [
+     "DRUG INEFFECTIVE",
+     11
+    ],
+    [
+     "INSOMNIA",
+     11
+    ],
+    [
+     "WEIGHT INCREASED",
+     11
+    ],
+    [
+     "PARKINSONISM",
+     10
+    ],
+    [
+     "FATIGUE",
+     9
+    ],
+    [
+     "TARDIVE DYSKINESIA",
+     9
+    ],
+    [
+     "THINKING ABNORMAL",
+     9
+    ],
+    [
+     "ANXIETY",
+     8
+    ],
+    [
+     "HYPERHIDROSIS",
+     8
+    ]
+   ],
+   "date": "2026-12-31",
+   "indications": [
+    [
+     "PRODUCT USED FOR UNKNOWN INDICATION",
+     26
+    ],
+    [
+     "BIPOLAR DISORDER",
+     15
+    ],
+    [
+     "BIPOLAR I DISORDER",
+     7
+    ],
+    [
+     "DEPRESSION",
+     6
+    ],
+    [
+     "AFFECTIVE DISORDER",
+     5
+    ],
+    [
+     "MANIA",
+     3
+    ],
+    [
+     "NERVOUS SYSTEM DISORDER",
+     3
+    ],
+    [
+     "DRUG THERAPY",
+     2
+    ]
+   ],
+   "only_drug": 3,
+   "primary_suspect": 40,
+   "reporter": [
+    [
+     "consumer",
+     59
+    ],
+    [
+     "physician",
+     28
+    ],
+    [
+     "not stated",
+     12
+    ],
+    [
+     "other health professional",
+     11
+    ],
+    [
+     "lawyer",
+     3
+    ],
+    [
+     "pharmacist",
+     1
+    ]
+   ],
+   "reports_read": 114,
+   "reports_total": 114,
+   "sex": [
+    [
+     "male",
+     109
+    ],
+    [
+     "unknown",
+     5
+    ]
+   ],
+   "terms": [
+    "ERECTILE DYSFUNCTION"
+   ],
+   "years": [
+    [
+     "2004",
+     6
+    ],
+    [
+     "2005",
+     4
+    ],
+    [
+     "2006",
+     4
+    ],
+    [
+     "2007",
+     1
+    ],
+    [
+     "2008",
+     4
+    ],
+    [
+     "2009",
+     6
+    ],
+    [
+     "2010",
+     10
+    ],
+    [
+     "2011",
+     3
+    ],
+    [
+     "2012",
+     11
+    ],
+    [
+     "2013",
+     2
+    ],
+    [
+     "2014",
+     1
+    ],
+    [
+     "2015",
+     6
+    ],
+    [
+     "2016",
+     5
+    ],
+    [
+     "2017",
+     2
+    ],
+    [
+     "2018",
+     9
+    ],
+    [
+     "2019",
+     4
+    ],
+    [
+     "2020",
+     6
+    ],
+    [
+     "2021",
+     11
+    ],
+    [
+     "2022",
+     4
+    ],
+    [
+     "2023",
+     2
+    ],
+    [
+     "2024",
+     6
+    ],
+    [
+     "2025",
+     3
+    ],
+    [
+     "2026",
+     4
+    ]
+   ]
+  },
+  "mirtazapine|LOSS OF LIBIDO": {
+   "co_drugs": [
+    [
+     "levothyroxine",
+     5
+    ],
+    [
+     "marvelon",
+     5
+    ],
+    [
+     "propranolol hydrochloride",
+     5
+    ],
+    [
+     "bisoprolol fumarate",
+     4
+    ],
+    [
+     "simvastatin",
+     4
+    ],
+    [
+     "bupropion",
+     2
+    ],
+    [
+     "paliperidone palmitate",
+     2
+    ],
+    [
+     "acetaminophen",
+     1
+    ]
+   ],
+   "co_reactions": [
+    [
+     "NAUSEA",
+     9
+    ],
+    [
+     "WEIGHT INCREASED",
+     9
+    ],
+    [
+     "ERECTILE DYSFUNCTION",
+     8
+    ],
+    [
+     "SEXUAL DYSFUNCTION",
+     8
+    ],
+    [
+     "ANXIETY",
+     7
+    ],
+    [
+     "INSOMNIA",
+     7
+    ],
+    [
+     "WITHDRAWAL SYNDROME",
+     7
+    ],
+    [
+     "DECREASED APPETITE",
+     6
+    ],
+    [
+     "DYSPEPSIA",
+     6
+    ],
+    [
+     "WEIGHT DECREASED",
+     6
+    ]
+   ],
+   "date": "2026-12-31",
+   "indications": [
+    [
+     "DEPRESSION",
+     11
+    ],
+    [
+     "PRODUCT USED FOR UNKNOWN INDICATION",
+     9
+    ],
+    [
+     "ANXIETY",
+     5
+    ],
+    [
+     "BIPOLAR DISORDER",
+     4
+    ],
+    [
+     "SLEEP DISORDER",
+     2
+    ],
+    [
+     "GENERALISED ANXIETY DISORDER",
+     1
+    ],
+    [
+     "INSOMNIA",
+     1
+    ],
+    [
+     "SEXUAL DYSFUNCTION",
+     1
+    ]
+   ],
+   "only_drug": 16,
+   "primary_suspect": 28,
+   "reporter": [
+    [
+     "consumer",
+     26
+    ],
+    [
+     "other health professional",
+     4
+    ],
+    [
+     "not stated",
+     2
+    ],
+    [
+     "physician",
+     2
+    ],
+    [
+     "lawyer",
+     1
+    ]
+   ],
+   "reports_read": 35,
+   "reports_total": 35,
+   "sex": [
+    [
+     "male",
+     22
+    ],
+    [
+     "female",
+     11
+    ],
+    [
+     "unknown",
+     2
+    ]
+   ],
+   "terms": [
+    "LOSS OF LIBIDO"
+   ],
+   "years": [
+    [
+     "2007",
+     1
+    ],
+    [
+     "2008",
+     4
+    ],
+    [
+     "2010",
+     1
+    ],
+    [
+     "2017",
+     4
+    ],
+    [
+     "2018",
+     1
+    ],
+    [
+     "2019",
+     5
+    ],
+    [
+     "2020",
+     3
+    ],
+    [
+     "2021",
+     1
+    ],
+    [
+     "2022",
+     2
+    ],
+    [
+     "2023",
+     10
+    ],
+    [
+     "2024",
+     1
+    ],
+    [
+     "2025",
+     2
+    ]
+   ]
+  },
+  "olanzapine|ERECTILE DYSFUNCTION": {
+   "co_drugs": [
+    [
+     "quetiapine",
+     76
+    ],
+    [
+     "risperidone",
+     67
+    ],
+    [
+     "aripiprazole",
+     59
+    ],
+    [
+     "diazepam",
+     40
+    ],
+    [
+     "diazepam oral",
+     36
+    ],
+    [
+     "diazepam oral solution (concentrate)",
+     36
+    ],
+    [
+     "clonazepam",
+     33
+    ],
+    [
+     "haloperidol",
+     28
+    ]
+   ],
+   "co_reactions": [
+    [
+     "WEIGHT INCREASED",
+     72
+    ],
+    [
+     "INSOMNIA",
+     49
+    ],
+    [
+     "CONSTIPATION",
+     41
+    ],
+    [
+     "MALAISE",
+     41
+    ],
+    [
+     "PAIN",
+     40
+    ],
+    [
+     "SUICIDAL IDEATION",
+     38
+    ],
+    [
+     "LIBIDO DECREASED",
+     34
+    ],
+    [
+     "DEPRESSION",
+     33
+    ],
+    [
+     "FATIGUE",
+     32
+    ],
+    [
+     "ANXIETY",
+     31
+    ]
+   ],
+   "date": "2026-12-31",
+   "indications": [
+    [
+     "PRODUCT USED FOR UNKNOWN INDICATION",
+     89
+    ],
+    [
+     "SCHIZOPHRENIA",
+     40
+    ],
+    [
+     "PSYCHOTIC DISORDER",
+     25
+    ],
+    [
+     "BIPOLAR DISORDER",
+     22
+    ],
+    [
+     "SCHIZOAFFECTIVE DISORDER",
+     11
+    ],
+    [
+     "ANXIETY",
+     10
+    ],
+    [
+     "DEPRESSION",
+     7
+    ],
+    [
+     "BIPOLAR I DISORDER",
+     6
+    ]
+   ],
+   "only_drug": 63,
+   "primary_suspect": 253,
+   "reporter": [
+    [
+     "consumer",
+     154
+    ],
+    [
+     "physician",
+     67
+    ],
+    [
+     "other health professional",
+     44
+    ],
+    [
+     "not stated",
+     19
+    ],
+    [
+     "lawyer",
+     15
+    ],
+    [
+     "pharmacist",
+     5
+    ]
+   ],
+   "reports_read": 304,
+   "reports_total": 304,
+   "sex": [
+    [
+     "male",
+     290
+    ],
+    [
+     "unknown",
+     14
+    ]
+   ],
+   "terms": [
+    "ERECTILE DYSFUNCTION"
+   ],
+   "years": [
+    [
+     "2004",
+     7
+    ],
+    [
+     "2005",
+     11
+    ],
+    [
+     "2006",
+     3
+    ],
+    [
+     "2007",
+     7
+    ],
+    [
+     "2008",
+     5
+    ],
+    [
+     "2009",
+     5
+    ],
+    [
+     "2010",
+     12
+    ],
+    [
+     "2011",
+     15
+    ],
+    [
+     "2012",
+     11
+    ],
+    [
+     "2013",
+     5
+    ],
+    [
+     "2014",
+     14
+    ],
+    [
+     "2015",
+     24
+    ],
+    [
+     "2016",
+     9
+    ],
+    [
+     "2017",
+     7
+    ],
+    [
+     "2018",
+     10
+    ],
+    [
+     "2019",
+     15
+    ],
+    [
+     "2020",
+     14
+    ],
+    [
+     "2021",
+     29
+    ],
+    [
+     "2022",
+     17
+    ],
+    [
+     "2023",
+     7
+    ],
+    [
+     "2024",
+     31
+    ],
+    [
+     "2025",
+     31
+    ],
+    [
+     "2026",
+     15
+    ]
+   ]
+  },
+  "olanzapine|LOSS OF LIBIDO": {
+   "co_drugs": [
+    [
+     "risperidone",
+     5
+    ],
+    [
+     "aripiprazole",
+     3
+    ],
+    [
+     "enoxaparin",
+     3
+    ],
+    [
+     "bupropion hydrochloride",
+     2
+    ],
+    [
+     "clonazepam",
+     2
+    ],
+    [
+     "etonogestrel",
+     2
+    ],
+    [
+     "haldol",
+     2
+    ],
+    [
+     "lithium",
+     2
+    ]
+   ],
+   "co_reactions": [
+    [
+     "WEIGHT INCREASED",
+     20
+    ],
+    [
+     "AMENORRHOEA",
+     12
+    ],
+    [
+     "BLOOD PROLACTIN INCREASED",
+     12
+    ],
+    [
+     "VULVOVAGINAL DRYNESS",
+     11
+    ],
+    [
+     "FATIGUE",
+     9
+    ],
+    [
+     "ABNORMAL WEIGHT GAIN",
+     8
+    ],
+    [
+     "ANAEMIA",
+     8
+    ],
+    [
+     "APATHY",
+     8
+    ],
+    [
+     "CARBOHYDRATE ANTIGEN 125 INCREASED",
+     8
+    ],
+    [
+     "HAIR GROWTH ABNORMAL",
+     8
+    ]
+   ],
+   "date": "2026-12-31",
+   "indications": [
+    [
+     "PRODUCT USED FOR UNKNOWN INDICATION",
+     17
+    ],
+    [
+     "BIPOLAR I DISORDER",
+     3
+    ],
+    [
+     "BLOOD CANNABINOIDS",
+     3
+    ],
+    [
+     "SCHIZOPHRENIA",
+     3
+    ],
+    [
+     "MENTAL DISORDER",
+     2
+    ],
+    [
+     "BIPOLAR DISORDER",
+     1
+    ],
+    [
+     "NAUSEA",
+     1
+    ],
+    [
+     "RESTLESSNESS",
+     1
+    ]
+   ],
+   "only_drug": 21,
+   "primary_suspect": 38,
+   "reporter": [
+    [
+     "consumer",
+     34
+    ],
+    [
+     "other health professional",
+     3
+    ],
+    [
+     "pharmacist",
+     3
+    ],
+    [
+     "physician",
+     3
+    ],
+    [
+     "not stated",
+     2
+    ],
+    [
+     "lawyer",
+     1
+    ]
+   ],
+   "reports_read": 46,
+   "reports_total": 46,
+   "sex": [
+    [
+     "male",
+     24
+    ],
+    [
+     "female",
+     19
+    ],
+    [
+     "unknown",
+     3
+    ]
+   ],
+   "terms": [
+    "LOSS OF LIBIDO"
+   ],
+   "years": [
+    [
+     "2004",
+     1
+    ],
+    [
+     "2007",
+     1
+    ],
+    [
+     "2009",
+     2
+    ],
+    [
+     "2010",
+     1
+    ],
+    [
+     "2011",
+     2
+    ],
+    [
+     "2012",
+     1
+    ],
+    [
+     "2013",
+     1
+    ],
+    [
+     "2014",
+     1
+    ],
+    [
+     "2015",
+     6
+    ],
+    [
+     "2016",
+     1
+    ],
+    [
+     "2017",
+     2
+    ],
+    [
+     "2018",
+     10
+    ],
+    [
+     "2019",
+     2
+    ],
+    [
+     "2020",
+     2
+    ],
+    [
+     "2021",
+     1
+    ],
+    [
+     "2022",
+     5
+    ],
+    [
+     "2023",
+     1
+    ],
+    [
+     "2024",
+     4
+    ],
+    [
+     "2025",
+     2
+    ]
+   ]
+  },
+  "oxycodone|EMOTIONAL POVERTY": {
+   "co_drugs": [
+    [
+     "morphine sulfate",
+     13
+    ],
+    [
+     "hydromorphone hydrochloride",
+     11
+    ],
+    [
+     "hydrocodone bitartrate and acetaminophen",
+     9
+    ],
+    [
+     "cocaine",
+     8
+    ],
+    [
+     "mescaline",
+     7
+    ],
+    [
+     "nicotine",
+     7
+    ],
+    [
+     "nicotine polacrilex",
+     7
+    ],
+    [
+     "nicotine polacrilex mini",
+     7
+    ]
+   ],
+   "co_reactions": [
+    [
+     "DRUG DEPENDENCE",
+     30
+    ],
+    [
+     "DRUG WITHDRAWAL SYNDROME",
+     11
+    ],
+    [
+     "EUPHORIC MOOD",
+     11
+    ],
+    [
+     "NAUSEA",
+     11
+    ],
+    [
+     "FATIGUE",
+     10
+    ],
+    [
+     "ANTISOCIAL BEHAVIOUR",
+     9
+    ],
+    [
+     "HYPERHIDROSIS",
+     9
+    ],
+    [
+     "AGGRESSION",
+     8
+    ],
+    [
+     "DRUG ABUSE",
+     8
+    ],
+    [
+     "OVERDOSE",
+     8
+    ]
+   ],
+   "date": "2026-12-31",
+   "indications": [
+    [
+     "PRODUCT USED FOR UNKNOWN INDICATION",
+     20
+    ],
+    [
+     "PAIN",
+     10
+    ],
+    [
+     "BACK PAIN",
+     2
+    ],
+    [
+     "DRUG ABUSE",
+     2
+    ],
+    [
+     "ANALGESIC THERAPY",
+     1
+    ],
+    [
+     "ARTHRALGIA",
+     1
+    ],
+    [
+     "BREAKTHROUGH PAIN",
+     1
+    ],
+    [
+     "DRUG USE DISORDER",
+     1
+    ]
+   ],
+   "only_drug": 8,
+   "primary_suspect": 33,
+   "reporter": [
+    [
+     "consumer",
+     34
+    ],
+    [
+     "lawyer",
+     1
+    ]
+   ],
+   "reports_read": 35,
+   "reports_total": 35,
+   "sex": [
+    [
+     "female",
+     18
+    ],
+    [
+     "male",
+     16
+    ],
+    [
+     "unknown",
+     1
+    ]
+   ],
+   "terms": [
+    "EMOTIONAL POVERTY"
+   ],
+   "years": [
+    [
+     "2012",
+     1
+    ],
+    [
+     "2013",
+     1
+    ],
+    [
+     "2014",
+     1
+    ],
+    [
+     "2016",
+     1
+    ],
+    [
+     "2018",
+     3
+    ],
+    [
+     "2019",
+     5
+    ],
+    [
+     "2020",
+     12
+    ],
+    [
+     "2021",
+     9
+    ],
+    [
+     "2023",
+     1
+    ],
+    [
+     "2026",
+     1
+    ]
+   ]
+  },
+  "oxycodone|SEXUAL DYSFUNCTION": {
+   "co_drugs": [
+    [
+     "hydrocodone bitartrate and acetaminophen",
+     89
+    ],
+    [
+     "morphine sulfate",
+     88
+    ],
+    [
+     "hydromorphone hydrochloride",
+     67
+    ],
+    [
+     "vicodin",
+     28
+    ],
+    [
+     "buprenorphine",
+     27
+    ],
+    [
+     "hydrocodone bitartrate",
+     25
+    ],
+    [
+     "gabapentin",
+     24
+    ],
+    [
+     "fentanyl",
+     22
+    ]
+   ],
+   "co_reactions": [
+    [
+     "DRUG DEPENDENCE",
+     177
+    ],
+    [
+     "DEPRESSION",
+     92
+    ],
+    [
+     "PAIN",
+     71
+    ],
+    [
+     "ANXIETY",
+     65
+    ],
+    [
+     "INSOMNIA",
+     54
+    ],
+    [
+     "CONSTIPATION",
+     50
+    ],
+    [
+     "DRUG WITHDRAWAL SYNDROME",
+     49
+    ],
+    [
+     "EMOTIONAL DISTRESS",
+     49
+    ],
+    [
+     "OVERDOSE",
+     47
+    ],
+    [
+     "NAUSEA",
+     39
+    ]
+   ],
+   "date": "2026-12-31",
+   "indications": [
+    [
+     "PRODUCT USED FOR UNKNOWN INDICATION",
+     154
+    ],
+    [
+     "PAIN",
+     83
+    ],
+    [
+     "BACK PAIN",
+     20
+    ],
+    [
+     "SURGERY",
+     10
+    ],
+    [
+     "PAIN MANAGEMENT",
+     6
+    ],
+    [
+     "ARTHRALGIA",
+     4
+    ],
+    [
+     "BACK INJURY",
+     4
+    ],
+    [
+     "BREAKTHROUGH PAIN",
+     4
+    ]
+   ],
+   "only_drug": 36,
+   "primary_suspect": 234,
+   "reporter": [
+    [
+     "consumer",
+     215
+    ],
+    [
+     "lawyer",
+     37
+    ],
+    [
+     "physician",
+     16
+    ],
+    [
+     "other health professional",
+     11
+    ],
+    [
+     "not stated",
+     8
+    ],
+    [
+     "pharmacist",
+     2
+    ]
+   ],
+   "reports_read": 289,
+   "reports_total": 289,
+   "sex": [
+    [
+     "male",
+     231
+    ],
+    [
+     "female",
+     41
+    ],
+    [
+     "unknown",
+     17
+    ]
+   ],
+   "terms": [
+    "SEXUAL DYSFUNCTION"
+   ],
+   "years": [
+    [
+     "2004",
+     2
+    ],
+    [
+     "2005",
+     5
+    ],
+    [
+     "2006",
+     5
+    ],
+    [
+     "2007",
+     5
+    ],
+    [
+     "2008",
+     4
+    ],
+    [
+     "2009",
+     4
+    ],
+    [
+     "2010",
+     3
+    ],
+    [
+     "2011",
+     6
+    ],
+    [
+     "2012",
+     2
+    ],
+    [
+     "2013",
+     5
+    ],
+    [
+     "2014",
+     3
+    ],
+    [
+     "2015",
+     2
+    ],
+    [
+     "2016",
+     4
+    ],
+    [
+     "2017",
+     2
+    ],
+    [
+     "2018",
+     3
+    ],
+    [
+     "2019",
+     5
+    ],
+    [
+     "2020",
+     102
+    ],
+    [
+     "2021",
+     74
+    ],
+    [
+     "2022",
+     20
+    ],
+    [
+     "2023",
+     24
+    ],
+    [
+     "2024",
+     3
+    ],
+    [
+     "2025",
+     6
+    ]
+   ]
+  },
+  "paliperidone palmitate|EMOTIONAL POVERTY": {
+   "co_drugs": [
+    [
+     "aripiprazole",
+     7
+    ],
+    [
+     "aripiprazole oral",
+     6
+    ],
+    [
+     "aripiprazole orally disintegrating",
+     6
+    ],
+    [
+     "paliperidone",
+     4
+    ],
+    [
+     "olanzapine",
+     3
+    ],
+    [
+     "risperidone",
+     3
+    ],
+    [
+     "benztropine",
+     2
+    ],
+    [
+     "lorazepam",
+     2
+    ]
+   ],
+   "co_reactions": [
+    [
+     "DEPRESSION",
+     12
+    ],
+    [
+     "FEELING ABNORMAL",
+     12
+    ],
+    [
+     "INSOMNIA",
+     12
+    ],
+    [
+     "WEIGHT INCREASED",
+     12
+    ],
+    [
+     "AKATHISIA",
+     11
+    ],
+    [
+     "APATHY",
+     11
+    ],
+    [
+     "ANHEDONIA",
+     9
+    ],
+    [
+     "COGNITIVE DISORDER",
+     9
+    ],
+    [
+     "LOSS OF LIBIDO",
+     9
+    ],
+    [
+     "ANXIETY",
+     8
+    ]
+   ],
+   "date": "2026-12-31",
+   "indications": [
+    [
+     "PRODUCT USED FOR UNKNOWN INDICATION",
+     19
+    ],
+    [
+     "SCHIZOPHRENIA",
+     12
+    ],
+    [
+     "PSYCHOTIC DISORDER",
+     7
+    ],
+    [
+     "BIPOLAR DISORDER",
+     6
+    ],
+    [
+     "SCHIZOAFFECTIVE DISORDER",
+     5
+    ],
+    [
+     "DELUSIONAL DISORDER, UNSPECIFIED TYPE",
+     1
+    ],
+    [
+     "POST-TRAUMATIC STRESS DISORDER",
+     1
+    ],
+    [
+     "PRODUCT USE IN UNAPPROVED INDICATION",
+     1
+    ]
+   ],
+   "only_drug": 32,
+   "primary_suspect": 50,
+   "reporter": [
+    [
+     "consumer",
+     42
+    ],
+    [
+     "physician",
+     5
+    ],
+    [
+     "other health professional",
+     4
+    ]
+   ],
+   "reports_read": 51,
+   "reports_total": 51,
+   "sex": [
+    [
+     "male",
+     28
+    ],
+    [
+     "female",
+     21
+    ],
+    [
+     "unknown",
+     2
+    ]
+   ],
+   "terms": [
+    "EMOTIONAL POVERTY"
+   ],
+   "years": [
+    [
+     "2015",
+     2
+    ],
+    [
+     "2016",
+     1
+    ],
+    [
+     "2017",
+     4
+    ],
+    [
+     "2018",
+     6
+    ],
+    [
+     "2019",
+     8
+    ],
+    [
+     "2020",
+     5
+    ],
+    [
+     "2021",
+     2
+    ],
+    [
+     "2022",
+     9
+    ],
+    [
+     "2023",
+     7
+    ],
+    [
+     "2024",
+     4
+    ],
+    [
+     "2025",
+     3
+    ]
+   ]
+  },
+  "paliperidone palmitate|SEXUAL DYSFUNCTION": {
+   "co_drugs": [
+    [
+     "risperidone",
+     220
+    ],
+    [
+     "aripiprazole",
+     217
+    ],
+    [
+     "olanzapine",
+     206
+    ],
+    [
+     "clozapine",
+     205
+    ],
+    [
+     "olanzapine pamoate",
+     202
+    ],
+    [
+     "quetiapine",
+     200
+    ],
+    [
+     "lurasidone hydrochloride",
+     196
+    ],
+    [
+     "asenapine maleate",
+     192
+    ]
+   ],
+   "co_reactions": [
+    [
+     "DRUG INEFFECTIVE",
+     207
+    ],
+    [
+     "BLOOD PROLACTIN ABNORMAL",
+     206
+    ],
+    [
+     "DYSKINESIA",
+     204
+    ],
+    [
+     "BLOOD GLUCOSE INCREASED",
+     199
+    ],
+    [
+     "DISTURBANCE IN SOCIAL BEHAVIOUR",
+     199
+    ],
+    [
+     "SEDATION",
+     199
+    ],
+    [
+     "ANOSOGNOSIA",
+     198
+    ],
+    [
+     "METABOLIC DISORDER",
+     198
+    ],
+    [
+     "SUICIDE ATTEMPT",
+     193
+    ],
+    [
+     "DYSTONIA",
+     192
+    ]
+   ],
+   "date": "2026-12-31",
+   "indications": [
+    [
+     "SCHIZOPHRENIA",
+     236
+    ],
+    [
+     "PRODUCT USED FOR UNKNOWN INDICATION",
+     148
+    ],
+    [
+     "SCHIZOAFFECTIVE DISORDER",
+     12
+    ],
+    [
+     "BIPOLAR DISORDER",
+     8
+    ],
+    [
+     "PSYCHOTIC DISORDER",
+     6
+    ],
+    [
+     "SUBSTANCE-INDUCED PSYCHOTIC DISORDER",
+     3
+    ],
+    [
+     "SCHIZOAFFECTIVE DISORDER BIPOLAR TYPE",
+     2
+    ],
+    [
+     "AFFECTIVE DISORDER",
+     1
+    ]
+   ],
+   "only_drug": 111,
+   "primary_suspect": 375,
+   "reporter": [
+    [
+     "other health professional",
+     209
+    ],
+    [
+     "consumer",
+     104
+    ],
+    [
+     "physician",
+     57
+    ],
+    [
+     "not stated",
+     5
+    ],
+    [
+     "pharmacist",
+     3
+    ],
+    [
+     "lawyer",
+     2
+    ]
+   ],
+   "reports_read": 380,
+   "reports_total": 380,
+   "sex": [
+    [
+     "male",
+     197
+    ],
+    [
+     "female",
+     157
+    ],
+    [
+     "unknown",
+     26
+    ]
+   ],
+   "terms": [
+    "SEXUAL DYSFUNCTION"
+   ],
+   "years": [
+    [
+     "2010",
+     1
+    ],
+    [
+     "2011",
+     4
+    ],
+    [
+     "2012",
+     13
+    ],
+    [
+     "2013",
+     8
+    ],
+    [
+     "2014",
+     8
+    ],
+    [
+     "2015",
+     12
+    ],
+    [
+     "2016",
+     8
+    ],
+    [
+     "2017",
+     15
+    ],
+    [
+     "2018",
+     27
+    ],
+    [
+     "2019",
+     87
+    ],
+    [
+     "2020",
+     83
+    ],
+    [
+     "2021",
+     30
+    ],
+    [
+     "2022",
+     22
+    ],
+    [
+     "2023",
+     22
+    ],
+    [
+     "2024",
+     13
+    ],
+    [
+     "2025",
+     12
+    ],
+    [
+     "2026",
+     15
+    ]
+   ]
+  },
+  "quetiapine|ERECTILE DYSFUNCTION": {
+   "co_drugs": [
+    [
+     "olanzapine",
+     76
+    ],
+    [
+     "risperidone",
+     63
+    ],
+    [
+     "aripiprazole",
+     58
+    ],
+    [
+     "clonazepam",
+     45
+    ],
+    [
+     "olanzapine pamoate",
+     44
+    ],
+    [
+     "diazepam",
+     38
+    ],
+    [
+     "diazepam oral",
+     30
+    ],
+    [
+     "diazepam oral solution (concentrate)",
+     30
+    ]
+   ],
+   "co_reactions": [
+    [
+     "INSOMNIA",
+     64
+    ],
+    [
+     "WEIGHT INCREASED",
+     48
+    ],
+    [
+     "MALAISE",
+     39
+    ],
+    [
+     "LIBIDO DECREASED",
+     37
+    ],
+    [
+     "CONSTIPATION",
+     36
+    ],
+    [
+     "DIABETES MELLITUS",
+     36
+    ],
+    [
+     "ANXIETY",
+     35
+    ],
+    [
+     "TYPE 2 DIABETES MELLITUS",
+     34
+    ],
+    [
+     "VISION BLURRED",
+     32
+    ],
+    [
+     "PAIN",
+     31
+    ]
+   ],
+   "date": "2026-12-31",
+   "indications": [
+    [
+     "PRODUCT USED FOR UNKNOWN INDICATION",
+     73
+    ],
+    [
+     "BIPOLAR DISORDER",
+     38
+    ],
+    [
+     "SCHIZOPHRENIA",
+     33
+    ],
+    [
+     "DEPRESSION",
+     21
+    ],
+    [
+     "SLEEP DISORDER",
+     19
+    ],
+    [
+     "INSOMNIA",
+     15
+    ],
+    [
+     "MENTAL DISORDER",
+     11
+    ],
+    [
+     "ATTENTION DEFICIT HYPERACTIVITY DISORDER",
+     8
+    ]
+   ],
+   "only_drug": 66,
+   "primary_suspect": 260,
+   "reporter": [
+    [
+     "consumer",
+     156
+    ],
+    [
+     "not stated",
+     70
+    ],
+    [
+     "physician",
+     53
+    ],
+    [
+     "other health professional",
+     41
+    ],
+    [
+     "lawyer",
+     13
+    ],
+    [
+     "pharmacist",
+     3
+    ]
+   ],
+   "reports_read": 336,
+   "reports_total": 336,
+   "sex": [
+    [
+     "male",
+     315
+    ],
+    [
+     "unknown",
+     13
+    ],
+    [
+     "female",
+     8
+    ]
+   ],
+   "terms": [
+    "ERECTILE DYSFUNCTION"
+   ],
+   "years": [
+    [
+     "2004",
+     3
+    ],
+    [
+     "2005",
+     4
+    ],
+    [
+     "2006",
+     6
+    ],
+    [
+     "2007",
+     7
+    ],
+    [
+     "2008",
+     10
+    ],
+    [
+     "2009",
+     15
+    ],
+    [
+     "2010",
+     46
+    ],
+    [
+     "2011",
+     27
+    ],
+    [
+     "2012",
+     18
+    ],
+    [
+     "2013",
+     1
+    ],
+    [
+     "2014",
+     7
+    ],
+    [
+     "2015",
+     14
+    ],
+    [
+     "2016",
+     5
+    ],
+    [
+     "2017",
+     9
+    ],
+    [
+     "2018",
+     6
+    ],
+    [
+     "2019",
+     9
+    ],
+    [
+     "2020",
+     22
+    ],
+    [
+     "2021",
+     29
+    ],
+    [
+     "2022",
+     16
+    ],
+    [
+     "2023",
+     26
+    ],
+    [
+     "2024",
+     18
+    ],
+    [
+     "2025",
+     25
+    ],
+    [
+     "2026",
+     13
+    ]
+   ]
+  },
+  "quetiapine|LOSS OF LIBIDO": {
+   "co_drugs": [
+    [
+     "aripiprazole",
+     62
+    ],
+    [
+     "clozapine",
+     53
+    ],
+    [
+     "aripiprazole oral",
+     38
+    ],
+    [
+     "aripiprazole orally disintegrating",
+     38
+    ],
+    [
+     "paliperidone",
+     38
+    ],
+    [
+     "fluvoxamine",
+     34
+    ],
+    [
+     "luvox",
+     28
+    ],
+    [
+     "paliperidone palmitate",
+     16
+    ]
+   ],
+   "co_reactions": [
+    [
+     "APATHY",
+     65
+    ],
+    [
+     "WEIGHT INCREASED",
+     63
+    ],
+    [
+     "PSYCHOTIC DISORDER",
+     56
+    ],
+    [
+     "DEPRESSION",
+     46
+    ],
+    [
+     "SUICIDAL IDEATION",
+     40
+    ],
+    [
+     "DELIRIUM",
+     29
+    ],
+    [
+     "PERSECUTORY DELUSION",
+     29
+    ],
+    [
+     "SCHIZOPHRENIA",
+     29
+    ],
+    [
+     "SOCIAL AVOIDANT BEHAVIOUR",
+     29
+    ],
+    [
+     "OFF LABEL USE",
+     14
+    ]
+   ],
+   "date": "2026-12-31",
+   "indications": [
+    [
+     "PRODUCT USED FOR UNKNOWN INDICATION",
+     40
+    ],
+    [
+     "SCHIZOPHRENIA",
+     24
+    ],
+    [
+     "BIPOLAR DISORDER",
+     11
+    ],
+    [
+     "INSOMNIA",
+     5
+    ],
+    [
+     "SLEEP DISORDER",
+     3
+    ],
+    [
+     "ANXIETY",
+     2
+    ],
+    [
+     "DEPRESSED MOOD",
+     2
+    ],
+    [
+     "PANIC ATTACK",
+     2
+    ]
+   ],
+   "only_drug": 11,
+   "primary_suspect": 88,
+   "reporter": [
+    [
+     "other health professional",
+     46
+    ],
+    [
+     "consumer",
+     35
+    ],
+    [
+     "physician",
+     18
+    ],
+    [
+     "not stated",
+     5
+    ]
+   ],
+   "reports_read": 104,
+   "reports_total": 104,
+   "sex": [
+    [
+     "male",
+     80
+    ],
+    [
+     "female",
+     17
+    ],
+    [
+     "unknown",
+     7
+    ]
+   ],
+   "terms": [
+    "LOSS OF LIBIDO"
+   ],
+   "years": [
+    [
+     "2004",
+     1
+    ],
+    [
+     "2006",
+     1
+    ],
+    [
+     "2007",
+     4
+    ],
+    [
+     "2009",
+     2
+    ],
+    [
+     "2010",
+     3
+    ],
+    [
+     "2012",
+     2
+    ],
+    [
+     "2013",
+     2
+    ],
+    [
+     "2014",
+     2
+    ],
+    [
+     "2015",
+     6
+    ],
+    [
+     "2016",
+     1
+    ],
+    [
+     "2017",
+     2
+    ],
+    [
+     "2018",
+     7
+    ],
+    [
+     "2019",
+     22
+    ],
+    [
+     "2020",
+     10
+    ],
+    [
+     "2021",
+     20
+    ],
+    [
+     "2022",
+     3
+    ],
+    [
+     "2023",
+     3
+    ],
+    [
+     "2024",
+     8
+    ],
+    [
+     "2025",
+     4
+    ],
+    [
+     "2026",
+     1
+    ]
+   ]
+  },
+  "risperidone|ERECTILE DYSFUNCTION": {
+   "co_drugs": [
+    [
+     "olanzapine",
+     67
+    ],
+    [
+     "quetiapine",
+     63
+    ],
+    [
+     "aripiprazole",
+     49
+    ],
+    [
+     "paliperidone palmitate",
+     46
+    ],
+    [
+     "olanzapine pamoate",
+     39
+    ],
+    [
+     "clonazepam",
+     36
+    ],
+    [
+     "haloperidol",
+     29
+    ],
+    [
+     "haloperidol lactate",
+     29
+    ]
+   ],
+   "co_reactions": [
+    [
+     "GYNAECOMASTIA",
+     91
+    ],
+    [
+     "WEIGHT INCREASED",
+     87
+    ],
+    [
+     "DEPRESSION",
+     50
+    ],
+    [
+     "INSOMNIA",
+     49
+    ],
+    [
+     "ANXIETY",
+     47
+    ],
+    [
+     "LIBIDO DECREASED",
+     44
+    ],
+    [
+     "FATIGUE",
+     40
+    ],
+    [
+     "SUICIDAL IDEATION",
+     36
+    ],
+    [
+     "HEADACHE",
+     33
+    ],
+    [
+     "RESTLESSNESS",
+     33
+    ]
+   ],
+   "date": "2026-12-31",
+   "indications": [
+    [
+     "PRODUCT USED FOR UNKNOWN INDICATION",
+     125
+    ],
+    [
+     "SCHIZOPHRENIA",
+     102
+    ],
+    [
+     "PSYCHOTIC DISORDER",
+     51
+    ],
+    [
+     "BIPOLAR DISORDER",
+     43
+    ],
+    [
+     "SCHIZOAFFECTIVE DISORDER",
+     12
+    ],
+    [
+     "ANXIETY",
+     11
+    ],
+    [
+     "DEPRESSION",
+     10
+    ],
+    [
+     "DRUG USE FOR UNKNOWN INDICATION",
+     8
+    ]
+   ],
+   "only_drug": 134,
+   "primary_suspect": 353,
+   "reporter": [
+    [
+     "consumer",
+     227
+    ],
+    [
+     "other health professional",
+     63
+    ],
+    [
+     "physician",
+     63
+    ],
+    [
+     "not stated",
+     26
+    ],
+    [
+     "lawyer",
+     16
+    ],
+    [
+     "pharmacist",
+     8
+    ]
+   ],
+   "reports_read": 403,
+   "reports_total": 403,
+   "sex": [
+    [
+     "male",
+     369
+    ],
+    [
+     "unknown",
+     29
+    ],
+    [
+     "female",
+     5
+    ]
+   ],
+   "terms": [
+    "ERECTILE DYSFUNCTION"
+   ],
+   "years": [
+    [
+     "2004",
+     6
+    ],
+    [
+     "2005",
+     4
+    ],
+    [
+     "2006",
+     7
+    ],
+    [
+     "2007",
+     5
+    ],
+    [
+     "2008",
+     13
+    ],
+    [
+     "2009",
+     11
+    ],
+    [
+     "2010",
+     20
+    ],
+    [
+     "2011",
+     25
+    ],
+    [
+     "2012",
+     5
+    ],
+    [
+     "2013",
+     10
+    ],
+    [
+     "2014",
+     16
+    ],
+    [
+     "2015",
+     51
+    ],
+    [
+     "2016",
+     39
+    ],
+    [
+     "2017",
+     32
+    ],
+    [
+     "2018",
+     10
+    ],
+    [
+     "2019",
+     22
+    ],
+    [
+     "2020",
+     29
+    ],
+    [
+     "2021",
+     29
+    ],
+    [
+     "2022",
+     21
+    ],
+    [
+     "2023",
+     23
+    ],
+    [
+     "2024",
+     11
+    ],
+    [
+     "2025",
+     11
+    ],
+    [
+     "2026",
+     3
+    ]
+   ]
+  },
+  "risperidone|LOSS OF LIBIDO": {
+   "co_drugs": [
+    [
+     "aripiprazole",
+     7
+    ],
+    [
+     "cholecalciferol",
+     6
+    ],
+    [
+     "alendronic acid",
+     5
+    ],
+    [
+     "lorazepam",
+     5
+    ],
+    [
+     "lymecycline",
+     5
+    ],
+    [
+     "olanzapine",
+     5
+    ],
+    [
+     "paliperidone",
+     5
+    ],
+    [
+     "temazepam",
+     5
+    ]
+   ],
+   "co_reactions": [
+    [
+     "ERECTILE DYSFUNCTION",
+     19
+    ],
+    [
+     "FATIGUE",
+     19
+    ],
+    [
+     "INSOMNIA",
+     15
+    ],
+    [
+     "WEIGHT INCREASED",
+     15
+    ],
+    [
+     "SUICIDAL IDEATION",
+     13
+    ],
+    [
+     "FEELING ABNORMAL",
+     11
+    ],
+    [
+     "DEPRESSION",
+     10
+    ],
+    [
+     "BLOOD TESTOSTERONE DECREASED",
+     8
+    ],
+    [
+     "TREMOR",
+     8
+    ],
+    [
+     "ANXIETY",
+     7
+    ]
+   ],
+   "date": "2026-12-31",
+   "indications": [
+    [
+     "PRODUCT USED FOR UNKNOWN INDICATION",
+     19
+    ],
+    [
+     "SCHIZOPHRENIA",
+     19
+    ],
+    [
+     "BIPOLAR DISORDER",
+     14
+    ],
+    [
+     "PSYCHOTIC DISORDER",
+     8
+    ],
+    [
+     "SCHIZOAFFECTIVE DISORDER",
+     4
+    ],
+    [
+     "ANGER",
+     1
+    ],
+    [
+     "ANXIETY",
+     1
+    ],
+    [
+     "DELUSION",
+     1
+    ]
+   ],
+   "only_drug": 25,
+   "primary_suspect": 72,
+   "reporter": [
+    [
+     "consumer",
+     55
+    ],
+    [
+     "other health professional",
+     9
+    ],
+    [
+     "physician",
+     5
+    ],
+    [
+     "not stated",
+     3
+    ]
+   ],
+   "reports_read": 72,
+   "reports_total": 72,
+   "sex": [
+    [
+     "male",
+     42
+    ],
+    [
+     "female",
+     18
+    ],
+    [
+     "unknown",
+     12
+    ]
+   ],
+   "terms": [
+    "LOSS OF LIBIDO"
+   ],
+   "years": [
+    [
+     "2004",
+     1
+    ],
+    [
+     "2006",
+     1
+    ],
+    [
+     "2007",
+     3
+    ],
+    [
+     "2008",
+     1
+    ],
+    [
+     "2010",
+     1
+    ],
+    [
+     "2011",
+     3
+    ],
+    [
+     "2012",
+     1
+    ],
+    [
+     "2013",
+     2
+    ],
+    [
+     "2014",
+     3
+    ],
+    [
+     "2015",
+     8
+    ],
+    [
+     "2016",
+     7
+    ],
+    [
+     "2017",
+     5
+    ],
+    [
+     "2018",
+     7
+    ],
+    [
+     "2019",
+     3
+    ],
+    [
+     "2020",
+     1
+    ],
+    [
+     "2021",
+     1
+    ],
+    [
+     "2022",
+     7
+    ],
+    [
+     "2023",
+     1
+    ],
+    [
+     "2024",
+     4
+    ],
+    [
+     "2025",
+     10
+    ],
+    [
+     "2026",
+     2
+    ]
+   ]
+  }
+ }
+}
