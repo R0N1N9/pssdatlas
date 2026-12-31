@@ -72,6 +72,14 @@ inputs = ["research/auto/faers_term_erectile_dysfunction.json"]
 outputs = ["research/faers_ed_calibration.json", "research/faers_ed_calibration.md"]
 cadence = "auto"
 
+[[analysis]]
+id = "faers_libido_calibration"
+title = "Loss of libido auto-screen signals against comparison drugs"
+run = "python research/faers_libido_calibration.py"
+inputs = ["research/auto/faers_term_loss_of_libido.json", "research/faers_ed_calibration.py"]
+outputs = ["research/faers_libido_calibration.json", "research/faers_libido_calibration.md"]
+cadence = "auto"
+
 # ---------------------------------------------------------------- Targets and trials
 [[analysis]]
 id = "trial_candidates"
