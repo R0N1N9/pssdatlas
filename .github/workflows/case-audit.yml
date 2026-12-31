@@ -21,6 +21,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Probe openFDA (temporary)
+        run: |
+          B='https://api.fda.gov/drug/event.json?search=patient.drug.openfda.generic_name:%22aripiprazole%22'
+          for q in 'limit=1' 'limit=100' 'limit=101' 'limit=1000' 'limit=100&skip=0' 'limit=100&skip=100' 'count=patient.patientsex'; do
+            for ua in 'pssd-research/0.2 (research evidence mapper)' 'pssd-atlas-research/0.1'; do
+              echo "$q | $ua | $(curl -s -o /tmp/o -w '%{http_code}' -A "$ua" "$B&$q") $(grep -m1 -o 'API_KEY[A-Z_]*' /tmp/o)"
+            done
+          done
       - name: Audit open review items
         run: python research/templates/faers_case_audit.py
       - name: Show the result
