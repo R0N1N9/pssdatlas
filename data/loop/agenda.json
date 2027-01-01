@@ -30,22 +30,24 @@
   "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_drug_gabapentin.md, check the case reports, and either promote it to a hand-written analysis or close it."
  },
  "review:auto_drug_oxycodone:oxycodone|EMOTIONAL POVERTY": {
-  "closed": "",
+  "closed": "2027-01-01",
+  "closed_by": "reviewed, not promoted: research/audits/review_oxycodone.md",
   "id": "review:auto_drug_oxycodone:oxycodone|EMOTIONAL POVERTY",
   "kind": "event",
   "opened": "2026-12-21",
   "priority": "high",
-  "status": "open",
+  "status": "closed",
   "title": "Review auto-screen signal: oxycodone / emotional poverty",
   "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_drug_oxycodone.md, check the case reports, and either promote it to a hand-written analysis or close it."
  },
  "review:auto_drug_oxycodone:oxycodone|SEXUAL DYSFUNCTION": {
-  "closed": "",
+  "closed": "2027-01-01",
+  "closed_by": "reviewed, not promoted: research/audits/review_oxycodone.md",
   "id": "review:auto_drug_oxycodone:oxycodone|SEXUAL DYSFUNCTION",
   "kind": "event",
   "opened": "2026-12-21",
   "priority": "high",
-  "status": "open",
+  "status": "closed",
   "title": "Review auto-screen signal: oxycodone / sexual dysfunction",
   "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_drug_oxycodone.md, check the case reports, and either promote it to a hand-written analysis or close it."
  },

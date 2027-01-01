@@ -68,6 +68,14 @@ class AgendaTests(unittest.TestCase):
         ag.close(agenda, "e", "2026-12-21")
         self.assertEqual(ag.ranked(agenda), [])
 
+    def test_a_reviewed_item_stays_closed_when_its_signal_is_raised_again(self):
+        agenda: dict = {}
+        item = {"id": "review:a:d|E", "title": "R", "why": "", "priority": "high", "kind": "event"}
+        ag.update(agenda, [item], "2026-12-21")
+        ag.close(agenda, item["id"], "2027-01-01", "reviewed, not promoted")
+        self.assertEqual(ag.update(agenda, [item], "2027-01-04")["opened"], [])
+        self.assertEqual(ag.ranked(agenda), [])
+
     def test_ranked_by_priority(self):
         agenda: dict = {}
         ag.update(agenda, [{"id": "l", "title": "L", "why": "", "priority": "low", "kind": "event"},
