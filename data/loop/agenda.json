@@ -20,12 +20,13 @@
   "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_drug_gabapentin.md, check the case reports, and either promote it to a hand-written analysis or close it."
  },
  "review:auto_drug_gabapentin:gabapentin|SEXUAL DYSFUNCTION": {
-  "closed": "",
+  "closed": "2027-01-02",
+  "closed_by": "reviewed, not promoted: research/audits/review_gabapentin_paliperidone.md",
   "id": "review:auto_drug_gabapentin:gabapentin|SEXUAL DYSFUNCTION",
   "kind": "event",
   "opened": "2026-12-28",
   "priority": "high",
-  "status": "open",
+  "status": "closed",
   "title": "Review auto-screen signal: gabapentin / sexual dysfunction",
   "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_drug_gabapentin.md, check the case reports, and either promote it to a hand-written analysis or close it."
  },
@@ -50,22 +51,24 @@
   "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_drug_oxycodone.md, check the case reports, and either promote it to a hand-written analysis or close it."
  },
  "review:auto_drug_paliperidone_palmitate:paliperidone palmitate|EMOTIONAL POVERTY": {
-  "closed": "",
+  "closed": "2027-01-02",
+  "closed_by": "reviewed, not promoted: research/audits/review_gabapentin_paliperidone.md",
   "id": "review:auto_drug_paliperidone_palmitate:paliperidone palmitate|EMOTIONAL POVERTY",
   "kind": "event",
   "opened": "2026-12-28",
   "priority": "high",
-  "status": "open",
+  "status": "closed",
   "title": "Review auto-screen signal: paliperidone palmitate / emotional poverty",
   "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_drug_paliperidone_palmitate.md, check the case reports, and either promote it to a hand-written analysis or close it."
  },
  "review:auto_drug_paliperidone_palmitate:paliperidone palmitate|SEXUAL DYSFUNCTION": {
-  "closed": "",
+  "closed": "2027-01-02",
+  "closed_by": "reviewed, not promoted: research/audits/review_gabapentin_paliperidone.md",
   "id": "review:auto_drug_paliperidone_palmitate:paliperidone palmitate|SEXUAL DYSFUNCTION",
   "kind": "event",
   "opened": "2026-12-28",
   "priority": "high",
-  "status": "open",
+  "status": "closed",
   "title": "Review auto-screen signal: paliperidone palmitate / sexual dysfunction",
   "why": "Bayesian IC025 > 0 in an auto-generated, unreviewed screen (rule). Read research/auto/faers_drug_paliperidone_palmitate.md, check the case reports, and either promote it to a hand-written analysis or close it."
  },
